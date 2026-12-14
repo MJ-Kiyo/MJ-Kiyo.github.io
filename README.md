@@ -152,7 +152,7 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/en/fee
 - **차트는 글 안에 인라인 SVG로 넣는다.** 수치는 본문과 같은 값만 쓰고, 막대 색은 CSS 변수(`--up`, `--down`, `--chart-bar`, `--chart-bar-2`)를 따르게 한다.
 - 언어 전환 링크는 모든 페이지 헤더에 둔다. 한쪽만 고치면 반대편에서 404가 난다.
 - **CSS를 고치면** 모든 HTML의 `style.css?v=YYYYMMDDx` 값을 함께 올린다. (브라우저·CDN 캐시 갱신)
-  현재 값: `?v=20261215-2`
+  현재 값: `?v=20261215-3`
 
 ## 광고(AdSense) 준비 상태
 
