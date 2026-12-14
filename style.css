@@ -170,6 +170,26 @@ img { max-width: 100%; height: auto; }
   background: var(--accent-soft);
 }
 
+/* 언어 전환 (KO / EN) */
+
+.nav .lang {
+  margin-left: 6px;
+  padding: 3px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+  line-height: 1.5;
+}
+
+.nav .lang:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: transparent;
+}
+
 /* ── 히어로 ───────────────────────────────────────────── */
 
 .hero {
@@ -709,6 +729,17 @@ td:first-child, th:first-child { white-space: nowrap; }
   .post-list time { grid-row: auto; }
   .prose { font-size: 1rem; line-height: 1.82; }
   .article-head { padding-top: 34px; }
+}
+
+@media (max-width: 470px) {
+  .header-inner {
+    flex-wrap: wrap;
+    min-height: 0;
+    padding-block: 9px;
+    gap: 6px 12px;
+  }
+  .nav { width: 100%; justify-content: flex-start; }
+  .nav .lang { margin-left: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

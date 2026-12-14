@@ -1,9 +1,10 @@
 # 월가 & 코인 데일리 (WallSt & Coin Daily)
 
-미국 증시 · 반도체 · 가상자산 데일리 브리핑 블로그입니다.
+미국 증시 · 반도체 · 가상자산 데일리 브리핑 블로그입니다. 한국어판과 영문판(`/en/`)을 함께 운영합니다.
 GitHub Pages(브랜치 `main`, 루트)로 배포됩니다.
 
-- 라이브: https://mj-kiyo.github.io/bloger/
+- 한국어: https://mj-kiyo.github.io/bloger/
+- English: https://mj-kiyo.github.io/bloger/en/
 - 호스팅: GitHub Pages (정적, 빌드 과정 없음)
 
 ## 파일 구조
@@ -12,9 +13,13 @@ GitHub Pages(브랜치 `main`, 루트)로 배포됩니다.
 index.html                                  홈 (최신 글 + 글 목록)
 about.html                                  소개 및 편집 원칙
 privacy.html                                개인정보처리방침
+posts/YYYY-MM-DD-<slug>.html                개별 글 (한국어)
+en/index.html                               영문 홈
+en/about.html                               영문 소개 및 편집 원칙
+en/privacy.html                             영문 개인정보처리방침
+en/posts/YYYY-MM-DD-<slug>.html             개별 글 (영문) — 한국어판과 같은 파일명
 404.html                                    없는 페이지 안내
-style.css                                   공통 스타일 (라이트/다크 자동)
-posts/YYYY-MM-DD-<slug>.html                개별 글
+style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
 robots.txt, sitemap.xml                     검색엔진용
 .nojekyll                                   Jekyll 처리 생략
 ```
@@ -27,23 +32,51 @@ robots.txt, sitemap.xml                     검색엔진용
    - `.card--featured` 블록을 새 글로 교체(가장 최근 글),
    - `.post-list`의 맨 위에 새 글 항목을 추가,
    - 히어로의 `.eyebrow` 날짜를 오늘 날짜로 바꾼다.
-3. `sitemap.xml`에 새 글 URL을 추가하고, `index.html`의 `lastmod`를 갱신한다.
+3. `sitemap.xml`에 새 글 URL(한국어·영문 각각)을 추가하고, `index.html`의 `lastmod`를 갱신한다.
 4. 커밋 후 `main`에 푸시한다. Pages가 1~2분 안에 자동 반영한다.
+
+## 영문판(`/en/`) 발행 절차
+
+영문판은 별도 빌드 없이 같은 파일을 손으로 맞춘다. 한국어 글 하나에 영문 글 하나가 짝을 이룬다.
+
+1. 한국어 글을 먼저 발행하고, 같은 파일명으로 `en/posts/YYYY-MM-DD-<slug>.html`을 만든다.
+   파일명을 같게 두면 나중에 언어별 URL을 기계적으로 맞추기 쉽다.
+2. 영문 글에는 **한국어 글과 똑같은 수치**만 쓴다. 새 숫자를 만들지 않는다.
+   기준 시각(장중/종가, 시간대)을 영문으로 옮겨 적고, 통화는 `won`·`dollar`를 붙여 단위를 분명히 한다.
+3. 두 글의 머리말에 서로를 가리키는 `hreflang` 3줄을 넣는다.
+
+   ```html
+   <link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html">
+   <link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html">
+   <link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html">
+   ```
+
+4. 헤더의 언어 전환 링크를 서로 맞춘다.
+   - 한국어 페이지: `<a class="lang" href="./en/" …>EN</a>` (글에서는 `../en/posts/<slug>.html`)
+   - 영문 페이지: `<a class="lang" href="../index.html" …>KR</a>` (글에서는 `../../posts/<slug>.html`)
+5. `en/index.html`에서도 `.card--featured`, `.post-list`, `.eyebrow`를 한국어판과 같은 순서로 갱신한다.
+6. `sitemap.xml`에 영문 URL을 추가하고 `xhtml:link` 대체 링크를 붙인다.
+7. 정적 페이지(`about`, `privacy`) 내용을 고칠 때는 한국어판과 영문판을 같은 날 함께 고치고,
+   두 페이지 하단의 최종 수정일도 같이 바꾼다.
 
 ## 지켜야 할 규칙
 
-- **모든 내부 링크와 자산 경로는 상대 경로만 쓴다.** (`./style.css`, `../index.html`, `./posts/…`)
+- **모든 내부 링크와 자산 경로는 상대 경로만 쓴다.** (`./style.css`, `../index.html`, `./posts/…`, `../en/about.html`)
   나중에 저장소 이름을 `MJ-Kiyo.github.io`로 바꿔도 링크가 깨지지 않게 하기 위함이다.
+  예외는 `canonical`, `og:url`, `hreflang`, `sitemap.xml`의 절대 URL이며, 저장소 이름을 바꾸면 이 값들을 함께 고친다.
 - **확인하지 않은 숫자를 쓰지 않는다.** 모든 수치에는 기준 시각(장중/종가, 시간대)을 붙인다.
-- 글 하단의 투자 유의사항 블록은 빼지 않는다. (AdSense 심사에서 콘텐츠 신뢰성 항목)
+  영문판도 마찬가지이고, 한국어판에 없는 숫자를 영문판에 새로 넣지 않는다.
+- 글 하단의 투자 유의사항 블록은 빼지 않는다. (AdSense 심사에서 콘텐츠 신뢰성 항목) 영문판도 동일하다.
 - 글 제목 규칙: 사실을 담은 짧은 문장. 낚시성 표현 금지.
-- **CSS를 고치면** 모든 HTML의 `style.css?v=YYYYMMDD` 날짜를 함께 올린다. (브라우저·CDN 캐시 갱신)
+- 언어 전환 링크는 모든 페이지 헤더에 둔다. 한쪽만 고치면 반대편에서 404가 난다.
+- **CSS를 고치면** 모든 HTML의 `style.css?v=YYYYMMDDx` 값을 함께 올린다. (브라우저·CDN 캐시 갱신)
+  현재 값: `?v=20261214c`
 
 ## 광고(AdSense) 준비 상태
 
-- 갖춰진 것: 소개 및 편집 원칙, 개인정보처리방침(쿠키·제3자 광고 명시), 면책 고지, 고유 콘텐츠, sitemap, 404
+- 갖춰진 것: 소개 및 편집 원칙, 개인정보처리방침(쿠키·제3자 광고 명시), 면책 고지, 고유 콘텐츠, sitemap, 404, 한·영 이중 언어판
 - 남은 것
-  1. AdSense 계정 승인 후 발급되는 `ca-pub-…` 코드 삽입 (`</head>` 앞에 스크립트, 광고 슬롯 배치)
+  1. AdSense 계정 승인 후 발급되는 `ca-pub-…` 코드 삽입 (`</head>` 앞에 스크립트, 광고 슬롯 배치, 한국어·영문 페이지 모두)
   2. 루트에 `ads.txt` 추가 (`google.com, pub-…, DIRECT, f08c47fec0942fa0`)
   3. Google Search Console에 `https://mj-kiyo.github.io/bloger/sitemap.xml` 제출
      (프로젝트 페이지에서는 호스트 루트의 robots.txt가 우선이므로, 색인은 sitemap 제출로 관리)
@@ -53,3 +86,4 @@ robots.txt, sitemap.xml                     검색엔진용
 - `robots.txt`는 저장소 루트에 있지만, GitHub Pages 프로젝트 사이트에서는
   `https://mj-kiyo.github.io/robots.txt`(호스트 루트)가 크롤러의 기준이 된다.
   저장소를 `MJ-Kiyo.github.io`로 옮기면 이 파일이 그대로 유효해진다.
+- 영문판은 `/en/` 아래에 그대로 두면 저장소 이름을 바꿔도 URL 구조가 유지된다.
