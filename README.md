@@ -20,6 +20,7 @@ en/privacy.html                             영문 개인정보처리방침
 en/posts/YYYY-MM-DD-<slug>.html             개별 글 (영문) — 한국어판과 같은 파일명
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
+assets/images/                              글 커버·삽화 (8· 16:9)
 robots.txt, sitemap.xml                     검색엔진용
 .nojekyll                                   Jekyll 처리 생략
 ```
@@ -68,6 +69,11 @@ robots.txt, sitemap.xml                     검색엔진용
   영문판도 마찬가지이고, 한국어판에 없는 숫자를 영문판에 새로 넣지 않는다.
 - 글 하단의 투자 유의사항 블록은 빼지 않는다. (AdSense 심사에서 콘텐츠 신뢰성 항목) 영문판도 동일하다.
 - 글 제목 규칙: 사실을 담은 짧은 문장. 낚시성 표현 금지.
+- **디자인 토큰은 `style.css` 상단 `:root`에 모여 있다.** 네이비(`--navy`), 샴페인 골드(`--gold`), 아이보리 종이(`--paper`), 흑요석(`--paper` 다크) 한 쌍만 바꿔도 사이트 전체 톤이 따라온다.
+  제목은 `--font-serif`(Newsreader / Noto Serif KR), 본문은 `--font-sans`(Pretendard)를 쓴다.
+- **커버 이미지는 `assets/images/YYYY-MM-DD-cover.png` 하나를 두 언어판이 같이 쓴다.**
+  alt와 캡션만 언어별로 쓰고, AI가 만든 이미지는 캡션에 그 사실을 밝힌다.
+- **차트는 글 안에 인라인 SVG로 넣는다.** 수치는 본문과 같은 값만 쓰고, 막대 색은 CSS 변수(`--up`, `--down`, `--chart-bar`, `--chart-bar-2`)를 따르게 한다.
 - 언어 전환 링크는 모든 페이지 헤더에 둔다. 한쪽만 고치면 반대편에서 404가 난다.
 - **CSS를 고치면** 모든 HTML의 `style.css?v=YYYYMMDDx` 값을 함께 올린다. (브라우저·CDN 캐시 갱신)
   현재 값: `?v=20261214c`
