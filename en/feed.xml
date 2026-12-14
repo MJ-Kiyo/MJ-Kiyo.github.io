@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 14 Dec 2026 13:40:00 +0900</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:50:00 +0900</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/bloger/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
@@ -21,6 +21,32 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Nvidia at a 19-month low, and the S&amp;P 500 loses 7,000</title>
+      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html</guid>
+      <description>New York's three indices gave up an early rally on 14 December and closed more than 1% lower: the Dow at 48,499.55 (−1.01%), the S&amp;amp;P 500 at 6,984.58 (−1.15%), the Nasdaq at 23,308.75 (−1.18%) and the Philadelphia Semiconductor Index at 8,886.08 (−3.07%). Nvidia closed at $123.62, its lowest in 19 months. Oracle's cloud revenue rose 80% while its backlog fell to $638bn. KOSPI 5,131.24, bitcoin $46,289, and US November PPI due tonight.</description>
+      <content:encoded><![CDATA[<p>New York's three main indices gave up an early rally on 14 December and closed more than 1% lower. The Philadelphia Semiconductor Index handed back three quarters of the previous session's bounce, and Nvidia closed at its lowest level since May 2025. Korea's KOSPI rose to 5,131.24 the same day while foreigners sold for a seventh straight session.</p>
+<h3>Key points</h3>
+<ul>
+<li>Dow 48,499.55 (−1.01%), S&amp;P 500 6,984.58 (−1.15%) for its first close below 7,000 since 20 November, Nasdaq 23,308.75 (−1.18%), Philadelphia Semiconductor 8,886.08 (−3.07%).</li>
+<li>Nvidia $123.62 (−3.07%), its lowest since May 2025, with market value below $3 trillion. Four senators from both parties asked the Commerce Secretary to cancel or suspend export licences to China.</li>
+<li>Oracle beat with $14.3 billion of cloud revenue (+80%), but remaining performance obligations fell to $638 billion and free cash flow was −$24.4 billion.</li>
+<li>KOSPI 5,131.24 (+1.32%), KOSDAQ 734.17 (+3.71%), dollar-won at 1,322.3. Foreigners sold 964.3 billion won of KOSPI shares, a seventh straight session; SK Hynix's buyback may end on 15 December.</li>
+<li>Bitcoin $46,289 (−3.19%) with the Fear &amp; Greed index at 6. US spot bitcoin ETFs took in $571.3 million in the week to 11 December, the first weekly inflow in seven weeks.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily briefing</category>
+      <category>US equities</category>
+      <category>Nvidia</category>
+      <category>Oracle earnings</category>
+      <category>KOSPI</category>
+      <category>Bitcoin</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-cover.png" type="image/png" length="2323045"/>
+    </item>
     <item>
       <title>Semiconductors recovered for a day. The hawkish Fed remains.</title>
       <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html</link>
