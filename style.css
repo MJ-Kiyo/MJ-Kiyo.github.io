@@ -392,6 +392,75 @@ img { max-width: 100%; height: auto; }
   text-transform: uppercase;
 }
 
+/* AI 브리핑 카테고리 배지 (월가·코인은 기본 .tag) */
+.tag--ai {
+  background: var(--gold-soft);
+  border-color: var(--gold-soft);
+  color: var(--gold-ink);
+}
+
+/* 오늘의 브리핑 두 편 나란히 */
+.featured-duo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.featured-duo .card--featured h2 {
+  font-size: clamp(1.18rem, 2.3vw, 1.5rem);
+  margin-bottom: 12px;
+}
+
+.featured-duo .card--featured p {
+  font-size: 0.93rem;
+  line-height: 1.72;
+}
+
+.featured-duo .more { margin-top: 16px; }
+
+/* 카테고리 필터 탭 */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+
+.filters button {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 7px 15px;
+  line-height: 1.4;
+  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.filters button:hover {
+  color: var(--gold-ink);
+  border-color: var(--gold);
+}
+
+.filters button[aria-pressed="true"] {
+  color: var(--header-ink);
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.filters-note {
+  margin: 0 0 14px;
+  font-size: 0.72rem;
+  color: var(--ink-3);
+}
+
 .card--featured h2 {
   margin: 0 0 14px;
   font-family: var(--font-serif);
@@ -491,6 +560,13 @@ img { max-width: 100%; height: auto; }
   color: var(--ink-2);
   line-height: 1.66;
 }
+
+.post-list .tag {
+  margin-right: 10px;
+  vertical-align: 2px;
+}
+
+.post-list li[hidden] { display: none; }
 
 /* ── 소개 블록 ─────────────────────────────────────────── */
 
@@ -798,6 +874,8 @@ td:first-child, th:first-child { white-space: nowrap; }
 .chart .bar-down { fill: var(--down); }
 .chart .bar { fill: var(--chart-bar); }
 .chart .bar-alt { fill: var(--chart-bar-2); }
+.chart .bar-hi { fill: var(--chart-bar-2); }
+.chart .bar-muted { fill: var(--line-strong); }
 .chart .axis { stroke: var(--line-strong); stroke-width: 1; }
 .chart .grid { stroke: var(--chart-grid); stroke-width: 1; stroke-dasharray: 3 4; }
 .chart .lbl { fill: var(--ink-2); font-size: 12px; }

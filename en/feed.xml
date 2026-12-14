@@ -3,7 +3,7 @@
   <channel>
     <title>WallSt &amp; Coin Daily</title>
     <link>https://mj-kiyo.github.io/bloger/en/</link>
-    <description>A one-page daily briefing on US equities and semiconductors, the Fed's rate path and Treasury yields, the KOSPI and the dollar-won rate, and bitcoin and the GENIUS Act stablecoin rules.</description>
+    <description>A one-page daily briefing on US equities and semiconductors, the Fed's rate path and Treasury yields, the KOSPI and the dollar-won rate, bitcoin and the GENIUS Act stablecoin rules, and the latest Claude, GPT and Gemini models and agents.</description>
     <language>en</language>
     <copyright>© 2026 WallSt &amp; Coin Daily</copyright>
     <managingEditor>MJ-Kiyo@users.noreply.github.com (WallSt &amp; Coin Daily)</managingEditor>
@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 07:50:00 +0900</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0900</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/bloger/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
@@ -21,6 +21,31 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Google's Gemini agent reaches Korea first, and OpenAI's Skydive drives the Mac by voice</title>
+      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html</guid>
+      <description>Google opened a free Agent tab in the Gemini app on 14 December, starting in the US, Canada, Australia and South Korea. OpenAI's Skydive streams the whole desktop to the model and reacts 17 times faster, 26 times on its Fastest tier. Anthropic shipped Claude Home Screen widgets, an Auto model router and four Korean resellers, and DeepSeek released a 763B-parameter model under the MIT licence. Google's AI plan credits, and the conditions attached, explained.</description>
+      <content:encoded><![CDATA[<p>Three companies moved in the same direction on 14 December. Google opened a free Agent tab in the Gemini app and put South Korea in the first wave. OpenAI shipped Skydive, which feeds a live video of the Mac desktop to the model instead of taking screenshots. Anthropic made Claude build phone widgets, and DeepSeek released a 763B-parameter model under the MIT licence.</p>
+<h3>Key points</h3>
+<ul>
+<li>The Gemini agent starts free in the US, Canada, Australia and South Korea, with a morning rundown, schedule clashes, unpaid-invoice nudges, Gmail drafts, price comparisons and calls to businesses. Sending and paying wait for the user's approval.</li>
+<li>Gemini Live became an agent on Android and iOS in more than 70 languages on a new Gemini 4 Live model. Work continues after the call ends. The UK and the EEA are excluded from that upgrade.</li>
+<li>Skydive streams the desktop as live video and reacted 17 times faster with the same GPT-6.1 Terra model, 26 times on the Fastest tier. On OSWorld 2.1, average task time fell from about 11 minutes to about 2. ChatGPT and Codex now share one allowance.</li>
+<li>Anthropic opened a beta for Claude-made Home Screen widgets, an Auto model router for enterprises and a generally available Plugins API. Its Korean reseller partners are Samsung SDS, LG CNS, Megazone Cloud and SK AX.</li>
+<li>DeepSeek's V4.1-Flash-1214 ships under MIT. By its own model card, Terminal-Bench 4.1 success rose to 61.1% from 39.2%, still behind Kimi K3.1 Pro at 68.2% and Claude Opus 5.5 at 66.4%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Gemini agent</category>
+      <category>Skydive</category>
+      <category>DeepSeek V4.1</category>
+      <category>Gemini API credits</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
+    </item>
     <item>
       <title>Nvidia at a 19-month low, and the S&amp;P 500 loses 7,000</title>
       <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html</link>

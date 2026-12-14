@@ -10,7 +10,7 @@ GitHub Pages(브랜치 `main`, 루트)로 배포됩니다.
 ## 파일 구조
 
 ```
-index.html                                  홈 (최신 글 + 글 목록)
+index.html                                  홈 (오늘의 브리핑 2장 + 카테고리 필터가 붙은 글 목록)
 about.html                                  소개 및 편집 원칙
 privacy.html                                개인정보처리방침
 posts/YYYY-MM-DD-<slug>.html                개별 글 (한국어)
@@ -20,7 +20,7 @@ en/privacy.html                             영문 개인정보처리방침
 en/posts/YYYY-MM-DD-<slug>.html             개별 글 (영문) — 한국어판과 같은 파일명
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
-assets/images/                              글 커버·삽화 (16:9) — logo-512.png은 구조화 데이터 publisher 로고
+assets/images/                              글 커버·삽화 (16:9) — YYYY-MM-DD-cover.png(월가·코인), YYYY-MM-DD-ai-cover.png(AI 브리핑), logo-512.png은 구조화 데이터 publisher 로고
 feed.xml                                    RSS 2.0 피드 (한국어)
 en/feed.xml                                 RSS 2.0 피드 (영문)
 robots.txt, sitemap.xml                     검색엔진용
@@ -32,8 +32,9 @@ robots.txt, sitemap.xml                     검색엔진용
 1. `posts/YYYY-MM-DD-<slug>.html` 파일을 만든다. 기존 글(`posts/2026-12-14-global-market-brief.html`)을 복사해
    제목, `meta description`, `canonical`, `og:*`, JSON-LD, 본문만 바꾸면 된다.
 2. `index.html`에서
-   - `.card--featured` 블록을 새 글로 교체(가장 최근 글),
-   - `.post-list`의 맨 위에 새 글 항목을 추가,
+   - `.card--featured` 블록을 새 글로 교체(가장 최근 글). 하루에 두 편(월가·코인, AI 브리핑)이 올라가므로
+     `.featured-duo` 안의 카드 두 장을 각 주제 최신 글로 바꾼다,
+   - `.post-list`의 맨 위에 새 글 항목을 추가(`<li data-cat="market">` 또는 `data-cat="ai"`, `.t` 안에 `.tag` 배지),
    - 히어로의 `.eyebrow` 날짜를 오늘 날짜로 바꾼다.
    - 상단 `.snap`(마켓 스냅샷 스트립)의 8개 수치와 `snap-basis` 기준 시각을 새 글 기준으로 갱신한다.
      두 언어판(`index.html`, `en/index.html`)을 같은 값으로 맞춘다.
@@ -143,12 +144,15 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/en/fee
 - 글 제목 규칙: 사실을 담은 짧은 문장. 낚시성 표현 금지.
 - **디자인 토큰은 `style.css` 상단 `:root`에 모여 있다.** 네이비(`--navy`), 샴페인 골드(`--gold`), 아이보리 종이(`--paper`), 흑요석(`--paper` 다크) 한 쌍만 바꿔도 사이트 전체 톤이 따라온다.
   제목은 `--font-serif`(Newsreader / Noto Serif KR), 본문은 `--font-sans`(Pretendard)를 쓴다.
-- **커버 이미지는 `assets/images/YYYY-MM-DD-cover.png` 하나를 두 언어판이 같이 쓴다.**
-  alt와 캡션만 언어별로 쓰고, AI가 만든 이미지는 캡션에 그 사실을 밝힌다.
+- **커버 이미지는 `assets/images/YYYY-MM-DD-cover.png`(월가·코인)와 `YYYY-MM-DD-ai-cover.png`(AI 브리핑) 두 장을 쓴다.**
+  같은 주제의 한·영 두 판은 같은 이미지를 공유하고, alt와 캡션은 언어별로 쓴다. AI가 만든 이미지는 캡션에 그 사실을 밝힌다.
+- **카테고리**: 글 목록 항목에는 `data-cat="market"|"ai"`, 제목 앞에는 `<span class="tag">월가·코인</span>` 또는
+  `<span class="tag tag--ai">AI 브리핑</span>`(영문: `Markets &amp; Crypto` / `AI Briefing`)을 붙인다.
+  필터 탭(`.filters`)은 같은 `data-filter` 값으로 목록을 거르고, JS가 없으면 전부 보이게 둔다.
 - **차트는 글 안에 인라인 SVG로 넣는다.** 수치는 본문과 같은 값만 쓰고, 막대 색은 CSS 변수(`--up`, `--down`, `--chart-bar`, `--chart-bar-2`)를 따르게 한다.
 - 언어 전환 링크는 모든 페이지 헤더에 둔다. 한쪽만 고치면 반대편에서 404가 난다.
 - **CSS를 고치면** 모든 HTML의 `style.css?v=YYYYMMDDx` 값을 함께 올린다. (브라우저·CDN 캐시 갱신)
-  현재 값: `?v=20261214c`
+  현재 값: `?v=20261215-1`
 
 ## 광고(AdSense) 준비 상태
 

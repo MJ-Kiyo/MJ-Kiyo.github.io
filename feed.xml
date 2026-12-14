@@ -3,7 +3,7 @@
   <channel>
     <title>월가 &amp; 코인 데일리</title>
     <link>https://mj-kiyo.github.io/bloger/</link>
-    <description>미국 증시와 반도체, 연준 금리와 미국 국채금리, 코스피·코스닥과 원달러 환율, 비트코인과 GENIUS Act 스테이블코인 규제를 매일 한 장으로 정리하는 글로벌 자산시장 데일리 브리핑입니다.</description>
+    <description>미국 증시와 반도체, 연준 금리와 미국 국채금리, 코스피·코스닥과 원달러 환율, 비트코인과 GENIUS Act 스테이블코인 규제, 그리고 클로드·GPT·제미나이의 새 모델과 에이전트 소식을 매일 한 장으로 정리하는 데일리 브리핑입니다.</description>
     <language>ko</language>
     <copyright>© 2026 월가 &amp; 코인 데일리 (WallSt &amp; Coin Daily)</copyright>
     <managingEditor>MJ-Kiyo@users.noreply.github.com (월가 &amp; 코인 데일리)</managingEditor>
@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 07:50:00 +0900</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0900</lastBuildDate>
+    <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/bloger/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
@@ -21,6 +21,31 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>구글 제미나이 에이전트가 한국에 먼저 왔다, 오픈AI는 맥을 말로 조작한다</title>
+      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html</guid>
+      <description>구글이 12월 14일 제미나이 앱에 무료 '에이전트' 탭을 열고 1차 출시국에 한국을 넣었습니다. 오픈AI는 맥 데스크톱을 실시간 영상으로 받아 조작하는 스카이드라이브를 공개해 반응 속도가 17배, 가장 빠른 단계에서 26배 빨라졌습니다. 앤트로픽은 클로드 위젯과 기업용 Auto 라우터, 한국 리셀러 파트너 4곳을 발표했고, 딥시크는 763B 모델 가중치를 MIT 라이선스로 공개했습니다. 구글 AI 플랜 크레딧 조건과 확인된 API 단가도 정리했습니다.</description>
+      <content:encoded><![CDATA[<p>12월 14일 하루에 세 회사가 같은 방향으로 움직였습니다. 구글은 제미나이 앱에 무료 '에이전트' 탭을 열었고 1차 출시국에 한국을 넣었습니다. 오픈AI는 맥 화면을 실시간 영상으로 받아 조작하는 스카이드라이브를 내놨습니다. 앤트로픽은 클로드로 휴대폰 위젯을 만들게 했고, 딥시크는 763B 규모 모델 가중치를 MIT 라이선스로 풀었습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>구글 제미나이 에이전트는 미국·캐나다·호주·한국에서 무료로 시작합니다. 아침 브리핑, 일정 충돌, 미납 청구서 알림, Gmail 답장 초안, 가격 비교, 업체 전화까지 하고, 결제와 발송은 사용자 승인을 받습니다.</li>
+<li>제미나이 라이브도 새 Gemini 4 Live 모델로 70개 이상 언어에서 작업을 이어받습니다. 통화를 끊어도 백그라운드 작업이 계속되지만, 영국과 EEA는 이번 업그레이드에서 빠졌습니다.</li>
+<li>오픈AI 스카이드라이브는 스크린샷 대신 데스크톱 전체를 실시간 영상으로 보냅니다. 같은 GPT-6.1 테라로 반응이 17배, 가장 빠른 단계에서 26배 빨라졌고 OSWorld 2.1 평균 작업 시간은 약 11분에서 2분으로 줄었습니다. 챗GPT와 코덱스 사용량도 하나로 합쳐집니다.</li>
+<li>앤트로픽은 클로드 홈 화면 위젯 베타, 기업용 Auto 모델 라우터, 플러그인 API 정식 버전을 냈습니다. 리셀러 프로그램 한국 파트너는 삼성SDS·LG CNS·메가존클라우드·SK AX입니다.</li>
+<li>딥시크 V4.1-Flash-1214는 MIT 라이선스로 공개됐고, 자사 모델카드 기준 Terminal-Bench 4.1 성공률이 39.2%에서 61.1%로 올랐습니다. 같은 표에서 키미 K3.1 프로 68.2%, 클로드 오퍼스 5.5 66.4%보다는 낮습니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>제미나이 에이전트</category>
+      <category>스카이드라이브</category>
+      <category>딥시크 V4.1</category>
+      <category>Gemini API 크레딧</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
+    </item>
     <item>
       <title>엔비디아 19개월 최저, S&amp;P500은 7,000선을 내줬다</title>
       <link>https://mj-kiyo.github.io/bloger/posts/2026-12-15-market-brief.html</link>
