@@ -197,9 +197,9 @@ img { max-width: 100%; height: auto; }
 
 .hero .lede {
   margin: 18px 0 0;
-  max-width: 46ch;
+  max-width: 54ch;
   color: var(--ink-2);
-  font-size: 1.02rem;
+  font-size: 1.06rem;
   line-height: 1.72;
 }
 
@@ -254,6 +254,7 @@ img { max-width: 100%; height: auto; }
 
 .card--featured p {
   margin: 0;
+  max-width: 66ch;
   color: var(--ink-2);
   font-size: 1rem;
   line-height: 1.72;
