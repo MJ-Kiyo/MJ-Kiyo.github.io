@@ -562,8 +562,9 @@ img { max-width: 100%; height: auto; }
 }
 
 .post-list .tag {
-  margin-right: 10px;
-  vertical-align: 2px;
+  justify-self: start;
+  align-self: center;
+  margin-bottom: -2px;
 }
 
 .post-list li[hidden] { display: none; }
