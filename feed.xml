@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>월가 &amp; 코인 데일리</title>
+    <link>https://mj-kiyo.github.io/bloger/</link>
+    <description>미국 증시와 반도체, 연준 금리와 미국 국채금리, 코스피·코스닥과 원달러 환율, 비트코인과 GENIUS Act 스테이블코인 규제를 매일 한 장으로 정리하는 글로벌 자산시장 데일리 브리핑입니다.</description>
+    <language>ko</language>
+    <copyright>© 2026 월가 &amp; 코인 데일리 (WallSt &amp; Coin Daily)</copyright>
+    <managingEditor>MJ-Kiyo@users.noreply.github.com (월가 &amp; 코인 데일리)</managingEditor>
+    <webMaster>MJ-Kiyo@users.noreply.github.com (월가 &amp; 코인 데일리)</webMaster>
+    <generator>수동 편집 (정적 HTML)</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <ttl>60</ttl>
+    <lastBuildDate>Mon, 14 Dec 2026 13:40:00 +0900</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
+    <atom:link href="https://mj-kiyo.github.io/bloger/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://mj-kiyo.github.io/bloger/assets/images/2026-12-14-cover.png</url>
+      <title>월가 &amp; 코인 데일리</title>
+      <link>https://mj-kiyo.github.io/bloger/</link>
+      <width>1672</width>
+      <height>941</height>
+    </image>
+    <item>
+      <title>반도체가 되돌린 하루, 남은 것은 매파적 연준</title>
+      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html</guid>
+      <description>12월 11일 뉴욕 증시는 반도체 반등으로 혼조 마감했지만 S&amp;P500은 주간 3.2% 하락했습니다. 연준 금리는 4.00~4.25%로 인상되고 점도표는 내년 두 차례 추가 인상을 시사했습니다. 12월 14일 코스피 5,152.07(+1.73%), 원달러 환율 1,320.70원, 비트코인 4만7,241달러, GENIUS Act FDIC 최종규칙 연방관보 게재, 이번 주 마이크론 실적과 미국 생산자물가까지 정리했습니다.</description>
+      <content:encoded><![CDATA[<p>뉴욕 증시는 기술주 반등으로 혼조 마감했습니다. 다만 주간 기준으로는 2주 연속 큰 하락이었습니다. 12월 14일 코스피는 그 반등을 이어받아 장중 1%대 후반 올랐고, 원·달러 환율은 1,320원대로 내렸습니다. 유가 급락과 연준의 금리 경로, 내년 1월로 다가온 스테이블코인 규제까지 한 번에 짚습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>12월 11일 뉴욕 3대 지수는 혼조였습니다. 나스닥 +1.09%, S&amp;P500 +0.28%, 다우 -0.31%. 그러나 주간으로는 S&amp;P500 -3.2%, 나스닥 -2.5%, 다우 -3.5%로 2주 연속 하락했습니다.</li>
+<li>반도체지수는 하루에 4.24% 올랐지만 엔비디아는 주간 8% 넘게 빠졌습니다. 반등의 폭보다 매도가 먼저 시작된 자리가 더 큰 한 주였습니다.</li>
+<li>코스피는 14일 장중 5,152.07(+1.73%), 코스닥은 734.66(+3.78%)을 기록했습니다. 외국인은 코스피에서 팔고 코스닥에서 샀습니다.</li>
+<li>비트코인은 4만7,200달러대로 내렸고 공포탐욕지수는 6입니다. 2027년 1월 18일 시행을 앞둔 GENIUS 법의 FDIC 최종규칙이 14일 연방관보에 실렸습니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>데일리 브리핑</category>
+      <category>미국 증시</category>
+      <category>반도체</category>
+      <category>연준 금리</category>
+      <category>원달러 환율</category>
+      <category>비트코인</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
+    </item>
+  </channel>
+</rss>

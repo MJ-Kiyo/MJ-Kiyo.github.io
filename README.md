@@ -20,7 +20,9 @@ en/privacy.html                             영문 개인정보처리방침
 en/posts/YYYY-MM-DD-<slug>.html             개별 글 (영문) — 한국어판과 같은 파일명
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
-assets/images/                              글 커버·삽화 (8· 16:9)
+assets/images/                              글 커버·삽화 (16:9) — logo-512.png은 구조화 데이터 publisher 로고
+feed.xml                                    RSS 2.0 피드 (한국어)
+en/feed.xml                                 RSS 2.0 피드 (영문)
 robots.txt, sitemap.xml                     검색엔진용
 .nojekyll                                   Jekyll 처리 생략
 ```
@@ -36,7 +38,10 @@ robots.txt, sitemap.xml                     검색엔진용
    - 상단 `.snap`(마켓 스냅샷 스트립)의 8개 수치와 `snap-basis` 기준 시각을 새 글 기준으로 갱신한다.
      두 언어판(`index.html`, `en/index.html`)을 같은 값으로 맞춘다.
 3. `sitemap.xml`에 새 글 URL(한국어·영문 각각)을 추가하고, `index.html`의 `lastmod`를 갱신한다.
-4. 커밋 후 `main`에 푸시한다. Pages가 1~2분 안에 자동 반영한다.
+4. `feed.xml` 맨 위에 새 글 `<item>`을 추가하고 채널의 `lastBuildDate`·`pubDate`를 새 글 작성 시각으로 바꾼다.
+   항목은 최근 20개까지만 남기고, 20개를 넘으면 맨 아래 항목부터 지운다.
+5. 배포 전에 아래 **RSS·구조화 데이터 갱신 체크리스트**를 훑는다.
+6. 커밋 후 `main`에 푸시한다. Pages가 1~2분 안에 자동 반영한다.
 
 ## 영문판(`/en/`) 발행 절차
 
@@ -61,6 +66,71 @@ robots.txt, sitemap.xml                     검색엔진용
 6. `sitemap.xml`에 영문 URL을 추가하고 `xhtml:link` 대체 링크를 붙인다.
 7. 정적 페이지(`about`, `privacy`) 내용을 고칠 때는 한국어판과 영문판을 같은 날 함께 고치고,
    두 페이지 하단의 최종 수정일도 같이 바꾼다.
+
+## RSS·구조화 데이터 갱신 체크리스트 (매일 자동 발행 시)
+
+글 하나를 발행할 때 손대는 파일은 모두 7개다.
+`posts/…`, `en/posts/…`, `index.html`, `en/index.html`, `feed.xml`, `en/feed.xml`, `sitemap.xml`.
+
+### 1. 각 글 페이지 `<head>`에 반드시 들어갈 것
+
+| 항목 | 값 / 규칙 |
+| --- | --- |
+| `<title>` | 글 제목 + 검색어(반도체, 연준 금리, 원달러 환율, 마이크론 실적 등) + `\| 월가 & 코인 데일리` |
+| `<meta name="description">` | 120~160자, 핵심 수치·고유명사 포함. 영문판은 같은 내용을 영문으로 |
+| `<meta name="keywords">` | 본문에 실제로 나온 용어 6~8개. 없는 종목·지수는 넣지 않는다 |
+| `canonical`·`hreflang` 3줄 | 절대 URL. ko / en / x-default |
+| RSS 자동 발견 | `<link rel="alternate" type="application/rss+xml" … href="../feed.xml">` (영문 글은 그대로 `../feed.xml` = `/en/feed.xml`) |
+| `og:title`·`og:description`·`og:type=article`·`og:url` | og:title은 h1과 같은 문장 |
+| `og:image` | `https://mj-kiyo.github.io/bloger/assets/images/YYYY-MM-DD-cover.png` (절대 URL) |
+| `og:image:width`·`og:image:height` | 실제 PNG 픽셀 값. 현재 커버는 1672×941 |
+| `og:image:alt` | 커버 이미지를 설명하는 한 문장 |
+| `article:published_time`·`article:section`·`article:tag` | ISO 8601 (+09:00), 태그 3~4개 |
+| `twitter:card` | `summary_large_image` (고정) + `twitter:title`·`twitter:description`·`twitter:image`·`twitter:image:alt` |
+
+### 2. JSON-LD (글 페이지)
+
+`NewsArticle` 하나를 둔다. `BlogPosting`도 허용되지만, 구글 뉴스·디스커버 노출에는 `NewsArticle`이 맞다.
+
+- `@id`: 글 URL + `#article`, `mainEntityOfPage.@id`: 글 URL
+- `headline`: h1과 같은 문장, `description`: meta description과 같은 문장
+- `datePublished`·`dateModified`: `2026-12-14T13:40:00+09:00` 형식. 고치면 dateModified만 올린다
+- `inLanguage`: `ko-KR` / `en`
+- `image`: `ImageObject`로 URL·width·height를 함께 적는다 (문자열만 적으면 썸네일이 안 잡힌다)
+- `publisher`: 같은 페이지 안에 `Organization`을 풀어 쓴다. `logo`는 `/assets/images/logo-512.png`(512×512).
+  `@id`는 `https://mj-kiyo.github.io/bloger/#publisher`로 홈과 맞춘다
+- `isPartOf`: `https://mj-kiyo.github.io/bloger/#website` (영문 글도 같은 @id)
+- `keywords`·`about`: 본문 용어만
+
+홈(`index.html`, `en/index.html`)은 `@graph`로 `WebSite` + `Organization` + `ItemList`(최근 글 `BlogPosting`)를 둔다.
+새 글이 늘면 `ItemList`의 `numberOfItems`와 `itemListElement`도 함께 늘린다.
+
+### 3. 피드(`feed.xml`, `en/feed.xml`)
+
+- 채널: `title`·`link`·`description`(150~200자)·`language`·`lastBuildDate`·`atom:link rel="self"`·`image`
+- 항목: `title`(h1), `link`(절대 URL), `guid isPermaLink="true"`, `description`(핵심 수치를 담은 2~3문장),
+  `content:encoded`(핵심 요약 HTML + 전문 링크), `category` 3~6개, `pubDate`(RFC 822, `Mon, 14 Dec 2026 13:40:00 +0900`),
+  `enclosure`(커버 PNG, `length`는 바이트 수)
+- 두 피드는 같은 글을 각자의 언어로만 담는다. 한국어 피드에 영문 제목을 넣지 않는다.
+- `lastBuildDate`는 글 발행 시각보다 앞서면 안 된다.
+
+### 4. 배포 전 검증
+
+```bash
+python3 -c "import xml.etree.ElementTree as E,sys;[E.parse(f) for f in sys.argv[1:]]" feed.xml en/feed.xml sitemap.xml   # XML 문법
+python3 -c "import json,re,sys;[json.loads(b) for f in sys.argv[1:] for b in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>', open(f).read(), re.S)]" index.html en/index.html posts/*.html en/posts/*.html   # JSON-LD 파싱
+curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/feed.xml
+curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/en/feed.xml
+```
+
+배포 후 `feed.xml`, `en/feed.xml`, 홈·영문 홈, 두 글 URL이 모두 200인지 확인한다.
+`gh api repos/MJ-Kiyo/bloger/pages --jq .status`가 `built`인지도 본다 (푸시 직후에는 `building`).
+
+### 5. 최초 1회 제출(다시 하지 않아도 됨)
+
+- 네이버 서치어드바이저 → 사이트 `https://mj-kiyo.github.io/bloger/` 등록 → RSS 제출에 `feed.xml`
+- 구글 서치콘솔 → `sitemap.xml` 제출 (RSS는 보조)
+- Feedly 등 리더에 `https://mj-kiyo.github.io/bloger/feed.xml`, `…/en/feed.xml` 추가
 
 ## 지켜야 할 규칙
 

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>WallSt &amp; Coin Daily</title>
+    <link>https://mj-kiyo.github.io/bloger/en/</link>
+    <description>A one-page daily briefing on US equities and semiconductors, the Fed's rate path and Treasury yields, the KOSPI and the dollar-won rate, and bitcoin and the GENIUS Act stablecoin rules.</description>
+    <language>en</language>
+    <copyright>© 2026 WallSt &amp; Coin Daily</copyright>
+    <managingEditor>MJ-Kiyo@users.noreply.github.com (WallSt &amp; Coin Daily)</managingEditor>
+    <webMaster>MJ-Kiyo@users.noreply.github.com (WallSt &amp; Coin Daily)</webMaster>
+    <generator>Hand-edited static HTML</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <ttl>60</ttl>
+    <lastBuildDate>Mon, 14 Dec 2026 13:40:00 +0900</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
+    <atom:link href="https://mj-kiyo.github.io/bloger/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <image>
+      <url>https://mj-kiyo.github.io/bloger/assets/images/2026-12-14-cover.png</url>
+      <title>WallSt &amp; Coin Daily</title>
+      <link>https://mj-kiyo.github.io/bloger/en/</link>
+      <width>1672</width>
+      <height>941</height>
+    </image>
+    <item>
+      <title>Semiconductors recovered for a day. The hawkish Fed remains.</title>
+      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html</guid>
+      <description>New York closed mixed as semiconductors bounced on 11 December, yet the S&amp;P 500 fell 3.2% on the week. The Fed raised its policy rate to 4.00–4.25% and its dot plot implies two more increases in 2027. KOSPI at 5,152.07 (+1.73%), the dollar-won rate at 1,320.70, bitcoin at $47,241, the FDIC's final GENIUS Act rule in the Federal Register, and Micron and US PPI later this week.</description>
+      <content:encoded><![CDATA[<p>New York closed mixed as technology stocks bounced, but on the week the losses were large and it was the second straight week of them. Korea's KOSPI carried the bounce into 14 December and traded nearly 1.7% higher intraday while the won firmed to 1,320. Crude's collapse, the Fed's rate path and the stablecoin rulebook now due in January 2027 are below.</p>
+<h3>Key points</h3>
+<ul>
+<li>The three New York indices finished 11 December in different directions: Nasdaq +1.09%, S&amp;P 500 +0.28%, Dow −0.31%. Over the week the S&amp;P 500 lost 3.2%, the Nasdaq 2.5% and the Dow 3.5%, a second consecutive weekly decline.</li>
+<li>The Philadelphia Semiconductor Index rose 4.24% in a session, yet Nvidia fell more than 8% over the week. Selling started from a higher place than the bounce recovered.</li>
+<li>KOSPI traded at 5,152.07 (+1.73%) and KOSDAQ at 734.66 (+3.78%) at 13:20 on 14 December. Foreigners sold KOSPI and bought KOSDAQ.</li>
+<li>Bitcoin slipped to the high $47,000s with the Fear &amp; Greed index at 6. The FDIC's final rule under the GENIUS Act, which takes effect on 18 January 2027, was published in the Federal Register on 14 December.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily briefing</category>
+      <category>US equities</category>
+      <category>Semiconductors</category>
+      <category>Fed rate path</category>
+      <category>Dollar-won</category>
+      <category>Bitcoin</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
+    </item>
+  </channel>
+</rss>
