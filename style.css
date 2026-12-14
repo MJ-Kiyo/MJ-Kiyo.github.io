@@ -237,14 +237,16 @@ img { max-width: 100%; height: auto; }
 .snap-inner {
   display: flex;
   overflow-x: auto;
-  scrollbar-width: thin;
+  scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
 
+.snap-inner::-webkit-scrollbar { display: none; height: 0; }
+
 .snap-item {
-  flex: 0 0 auto;
-  min-width: 138px;
-  padding: 13px 20px 14px;
+  flex: 1 1 auto;
+  min-width: 118px;
+  padding: 13px 18px 14px;
   border-right: 1px solid var(--line);
 }
 
@@ -954,7 +956,11 @@ td:first-child, th:first-child { white-space: nowrap; }
   .brand-text { display: none; }
   .nav { font-size: 0.8rem; gap: 0; }
   .nav a { padding: 8px 8px; }
-  .snap-item { min-width: 124px; padding: 11px 16px; }
+  .snap-item { min-width: 122px; padding: 11px 16px; }
+  .snap-inner {
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+  }
   .post-list a { grid-template-columns: 1fr; gap: 4px; padding: 16px 2px; }
   .post-list time { grid-row: auto; }
   .prose { font-size: 1rem; line-height: 1.84; }
