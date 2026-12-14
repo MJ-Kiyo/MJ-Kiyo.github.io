@@ -33,6 +33,8 @@ robots.txt, sitemap.xml                     검색엔진용
    - `.card--featured` 블록을 새 글로 교체(가장 최근 글),
    - `.post-list`의 맨 위에 새 글 항목을 추가,
    - 히어로의 `.eyebrow` 날짜를 오늘 날짜로 바꾼다.
+   - 상단 `.snap`(마켓 스냅샷 스트립)의 8개 수치와 `snap-basis` 기준 시각을 새 글 기준으로 갱신한다.
+     두 언어판(`index.html`, `en/index.html`)을 같은 값으로 맞춘다.
 3. `sitemap.xml`에 새 글 URL(한국어·영문 각각)을 추가하고, `index.html`의 `lastmod`를 갱신한다.
 4. 커밋 후 `main`에 푸시한다. Pages가 1~2분 안에 자동 반영한다.
 
@@ -55,7 +57,7 @@ robots.txt, sitemap.xml                     검색엔진용
 4. 헤더의 언어 전환 링크를 서로 맞춘다.
    - 한국어 페이지: `<a class="lang" href="./en/" …>EN</a>` (글에서는 `../en/posts/<slug>.html`)
    - 영문 페이지: `<a class="lang" href="../index.html" …>KR</a>` (글에서는 `../../posts/<slug>.html`)
-5. `en/index.html`에서도 `.card--featured`, `.post-list`, `.eyebrow`를 한국어판과 같은 순서로 갱신한다.
+5. `en/index.html`에서도 `.card--featured`, `.post-list`, `.eyebrow`, `.snap`을 한국어판과 같은 순서·값으로 갱신한다.
 6. `sitemap.xml`에 영문 URL을 추가하고 `xhtml:link` 대체 링크를 붙인다.
 7. 정적 페이지(`about`, `privacy`) 내용을 고칠 때는 한국어판과 영문판을 같은 날 함께 고치고,
    두 페이지 하단의 최종 수정일도 같이 바꾼다.
