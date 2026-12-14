@@ -508,7 +508,8 @@ td {
   text-align: left;
   border-bottom: 1px solid var(--line);
   font-variant-numeric: tabular-nums;
-  white-space: nowrap;
+  white-space: normal;
+  word-break: keep-all;
 }
 
 thead th {
@@ -520,7 +521,9 @@ thead th {
 
 tbody tr:last-child td { border-bottom: 0; }
 
-td.num, th.num { text-align: right; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+
+td:first-child, th:first-child { white-space: nowrap; }
 
 .up { color: var(--up); }
 .down { color: var(--down); }
