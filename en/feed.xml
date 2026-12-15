@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0900</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0900</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/bloger/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Two decision models in one day: Gemini Decision 2, Nemotron 3.5, and Argon's quiet exit</title>
+      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-ai-brief.html</guid>
+      <description>Google released Gemini Decision 2 and Nvidia released Nemotron 3.5 Decision on 15 December. Both score a list of answers instead of writing text. Google charges $0.10 per million input tokens with no output charge and ties the top of the Artificial Analysis decision index at 79; Nvidia published 8.5B open weights under OpenMDW 1.1. Also that day: gemini-4-argon was retired and now routes to carbon, Claude opened Home Screen widgets and VS Code terminal reading, and ChatGPT dots got an email address.</description>
+      <content:encoded><![CDATA[<p>Google and Nvidia shipped decision models on the same day. They do not write sentences; they return a probability for each option in a fixed list, which is what an agent needs dozens of times per task. The same day, Gemini 4 Argon quietly retired and its API calls began landing on Carbon.</p>
+<h3>Key points</h3>
+<ul>
+<li>Gemini Decision 2 costs $0.10 per million input tokens and nothing for output. It ties the top of the Artificial Analysis decision index at 79 and answers in 120 to 170 ms.</li>
+<li>Nemotron 3.5 Decision is about 8.5B dense parameters with a 128K context under OpenMDW 1.1. It needs 4 to 6 GB in 4-bit and can score 512 questions with up to 256 options each per request.</li>
+<li>Gemini 4 Argon can no longer be selected in AI Studio from 15 December, and requests naming it route automatically to gemini-4-carbon at Carbon rates. Nothing errors; latency and thinking-token spend just change.</li>
+<li>Anthropic opened Home Screen widgets for Claude in beta and let its VS Code extension read recent terminal commands and open tabs. Claude Code shipped 2.1.348 on 15 December.</li>
+<li>OpenAI gave ChatGPT dots their own email addresses; on Plus, Pro and Business they can email other people on the user's behalf, and only the account owner can give instructions.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Gemini Decision 2</category>
+      <category>Nemotron 3.5 Decision</category>
+      <category>gemini-4-argon</category>
+      <category>Claude widgets</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
+    </item>
+    <item>
+      <title>The Dow falls 786 points and gives back its 2026 gain. Nvidia is half its peak.</title>
+      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-market-brief.html</guid>
+      <description>US stocks closed lower on 15 December. The Dow lost 786.04 points (1.62%) and turned negative for the year for the first time in 2026, the S&amp;amp;P 500 fell 1.30% to 6,893.46 and the Nasdaq 0.87% to 23,106.43. Nvidia closed at $119.22, 50.2% below its October peak, after reports it halted some China chip shipments. November PPI headline −0.1% and core +0.4%; KOSPI 5,010.04; USD/KRW 1,344.4; bitcoin $45,044.</description>
+      <content:encoded><![CDATA[<p>All three New York indexes opened higher on 15 December and gave it all back into the close. The Dow lost 786.04 points and turned negative for 2026 for the first time this year, while Nvidia closed at $119.22, half its October peak. Core producer prices rose twice as fast as forecast, and KOSPI held 5,000 at 5,010.04.</p>
+<h3>Key points</h3>
+<ul>
+<li>Dow 47,713.51 (−1.62%), S&amp;P 500 6,893.46 (−1.30%), Nasdaq 23,106.43 (−0.87%). Both the Dow and the Nasdaq are below their end-2025 levels.</li>
+<li>Nvidia $119.22 (−3.56%) and 50.2% below its peak after Reuters reported a halt to shipments of four China-compliant AI chips. Oracle rose 9.86%.</li>
+<li>November PPI fell 0.1% on the month with core up 0.4%. The December Empire State index hit 15.9 against a forecast of 10.0, and January hike odds rose to 82.7%.</li>
+<li>KOSPI 5,010.04 (−2.36%) after trading as low as 4,899.99; foreigners sold 2.80 trillion won for an eighth session; USD/KRW 1,344.4 (+22.1).</li>
+<li>Bitcoin $45,044 (−1.61%) and fear at 5. US spot bitcoin ETFs lost $293.1 million on 14 December.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily Brief</category>
+      <category>US equities</category>
+      <category>Nvidia</category>
+      <category>US producer prices</category>
+      <category>KOSPI</category>
+      <category>Bitcoin</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 16 Dec 2026 07:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
+    </item>
     <item>
       <title>Google's Gemini agent reaches Korea first, and OpenAI's Skydive drives the Mac by voice</title>
       <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html</link>

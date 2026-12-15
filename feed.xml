@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0900</lastBuildDate>
-    <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0900</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/bloger/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>결정 모델 경쟁이 열렸다: Gemini Decision 2와 Nemotron 3.5, 그리고 Argon의 조용한 은퇴</title>
+      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-16-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-16-ai-brief.html</guid>
+      <description>12월 15일 구글이 Gemini Decision 2를, 엔비디아가 Nemotron 3.5 Decision을 내놨습니다. 문장을 쓰지 않고 질문 목록의 확률만 돌려주는 결정 모델로, 구글은 출력 토큰 요금을 0원으로 두고 결정 인덱스 79점을 받았고 엔비디아는 8.5B 오픈웨이트를 공개했습니다. 같은 날 gemini-4-argon은 은퇴해 호출이 carbon으로 넘어갔고, 클로드 홈 화면 위젯과 VS Code 터미널 열람, ChatGPT dots 이메일도 열렸습니다.</description>
+      <content:encoded><![CDATA[<p>12월 15일 하루에 구글과 엔비디아가 나란히 '결정 모델'을 내놨습니다. 문장을 쓰지 않고 질문 목록에 대한 확률만 즉시 돌려주는 모델로, 에이전트가 하루에 수십 번 하는 작은 판단을 싸게 처리하는 것이 목적입니다. 같은 날 Gemini 4 Argon은 조용히 은퇴해 호출이 Carbon으로 넘어갔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>Gemini Decision 2는 입력 100만 토큰당 0.10달러, 출력 토큰은 0원입니다. Artificial Analysis 결정 인덱스 79점으로 공동 선두이고 응답 지연은 120~170ms입니다.</li>
+<li>Nemotron 3.5 Decision은 약 8.5B 덴스 모델로 128K 문맥, OpenMDW 1.1 라이선스입니다. 4비트 양자화에서 메모리 4~6GB면 돌아가고, 한 요청에 512개 질문을 채점합니다.</li>
+<li>Gemini 4 Argon은 12월 15일부터 AI Studio에서 선택할 수 없고 API 요청이 gemini-4-carbon으로 자동 전환됩니다. 오류 없이 모델만 바뀌어 지연과 사고 토큰 비용이 달라집니다.</li>
+<li>앤트로픽은 클로드 홈 화면 위젯 베타를 열고 VS Code 확장에 터미널 명령·열린 탭 열람을 추가했습니다. Claude Code는 12월 15일 2.1.348을 냈습니다.</li>
+<li>오픈AI는 ChatGPT dots에 이메일 주소를 줬습니다. Plus·Pro·Business에서 dots가 사용자를 대신해 메일을 보낼 수 있고, 지시는 계정 주인만 합니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-16-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Gemini Decision 2</category>
+      <category>Nemotron 3.5 Decision</category>
+      <category>gemini-4-argon</category>
+      <category>Claude 위젯</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
+    </item>
+    <item>
+      <title>다우 786포인트 폭락, 올해 상승분 반납…엔비디아는 고점 대비 반토막</title>
+      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-16-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-16-market-brief.html</guid>
+      <description>12월 15일 뉴욕에서 다우가 786.04포인트(1.62%) 급락해 2026년 상승분을 모두 반납했습니다. S&amp;amp;P500 6,893.46(−1.30%), 나스닥 23,106.43(−0.87%), 엔비디아는 중국향 칩 출하 중단 보도로 119.22달러까지 밀려 고점 대비 50.2%입니다. 11월 PPI는 헤드라인 −0.1%·근원 +0.4%, 코스피 5,010.04, 원·달러 1,344.4원, 비트코인 4만5,044달러를 정리했습니다.</description>
+      <content:encoded><![CDATA[<p>12월 15일 뉴욕 3대 지수는 장 초반 상승분을 마감 무렵 모두 내주고 하락했습니다. 다우는 786.04포인트 빠지며 2026년 들어 처음으로 연초 지수를 밑돌았고, 엔비디아는 119.22달러로 고점 대비 절반이 됐습니다. 11월 PPI 근원은 예상의 두 배였고, 코스피는 5,010.04로 5,000선을 지켰습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>다우 47,713.51(−1.62%), S&amp;P500 6,893.46(−1.30%), 나스닥 23,106.43(−0.87%). 다우와 나스닥은 올해 처음 마이너스 수익률로 돌아섰습니다.</li>
+<li>엔비디아 119.22달러(−3.56%)로 고점 대비 50.2%. 로이터가 L20·RTX Pro 5000·RTX Pro 6000D 등 4개 칩의 중국 출하 중단을 보도했습니다. 오라클은 9.86% 올랐습니다.</li>
+<li>11월 PPI는 전월 대비 −0.1%, 근원 +0.4%. 12월 엠파이어스테이트 지수는 15.9로 예상 10.0을 넘었고, 1월 인상 확률은 82.7%로 올랐습니다.</li>
+<li>코스피 5,010.04(−2.36%), 장중 4,899.99까지 하락. 외국인 2조8,029억원 순매도로 8거래일 연속, 원·달러 1,344.4원(+22.1원).</li>
+<li>비트코인 4만5,044달러(−1.61%), 공포탐욕지수 5. 12월 14일 미국 현물 ETF에서 2억9,310만 달러가 빠졌습니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-16-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>데일리 브리핑</category>
+      <category>미국 증시</category>
+      <category>엔비디아</category>
+      <category>미국 생산자물가</category>
+      <category>코스피</category>
+      <category>비트코인</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 16 Dec 2026 07:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
+    </item>
     <item>
       <title>구글 제미나이 에이전트가 한국에 먼저 왔다, 오픈AI는 맥을 말로 조작한다</title>
       <link>https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html</link>
