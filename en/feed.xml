@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0900</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Gemini Live Duplex 1 talks while it listens, and Anthropic lines up $17bn for Nvidia chips</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html</guid>
+      <description>Google released Gemini Live 1 and its first full-duplex voice model, Gemini Live Duplex 1, on 16 December. Live 1 reaches 88.0% on Tau-Bench 3.0 Voice and charges $0.005 and $0.018 a minute for audio in and out; Duplex 1 charges $0.09 a minute of session time. A cyber-defence model called Gemini Titanium also shipped, and Anthropic was reported to be negotiating about $17bn to buy Nvidia chips.</description>
+      <content:encoded><![CDATA[<p>Google's first full-duplex voice model listens and watches while it speaks. The generally available Live 1 covers 70-plus languages and 2,000-plus voices and scores 88.0% on Tau-Bench 3.0 Voice. The same day, Anthropic was reported to be raising about $17bn to buy Nvidia chips.</p>
+<h3>Key points</h3>
+<ul>
+<li>Live 1: Tau-Bench 3.0 Voice 88.0% (from 79.2%), implicit context caching with a 95% discount, 128K input and 64K output.</li>
+<li>Duplex 1: session billing at $0.09 a minute for audio and $0.105 with video, reachable only through the Live Interactions API.</li>
+<li>Gemini Titanium is a cyber-defence model at $6 per million input tokens and $30 per million output tokens, via the vetted Fairwind Beacon tier.</li>
+<li>Anthropic's roughly $17bn financing would be the first deal from Nvidia's $500bn platform, with Goldman Sachs, Apollo and Blackstone in talks.</li>
+<li>Claude for Outlook went GA on all paid plans, MCP tunnels reached Claude Enterprise, and OpenAI shipped SDK 3.70.0.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Gemini Live Duplex 1</category>
+      <category>Gemini Titanium</category>
+      <category>Anthropic Nvidia financing</category>
+      <category>Claude for Outlook</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png" type="image/png" length="2204909"/>
+    </item>
+    <item>
+      <title>Micron jumps 7.9% and chips 6%, lifting the Dow to 47,916</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html</guid>
+      <description>Apple's $8.5bn memory deal with Micron and Trump's remarks on expanding chip exports to China sent semiconductor shares sharply higher on 16 December. Dow 47,916.42 (+0.43%), S&amp;P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Philadelphia Semiconductor +5.99%, Nvidia $123.28. KOSPI 5,039.69, USD/KRW 1,350.0 and bitcoin at $44,009.</description>
+      <content:encoded><![CDATA[<p>US stocks ended two days of losses on 16 December as chipmakers rebounded on Apple's $8.5bn memory agreement with Micron and hopes for broader US chip exports to China. Yields, the dollar and oil rose, so the relief was not unqualified.</p>
+<h3>Key points</h3>
+<ul>
+<li>Dow 47,916.42 (+0.43%), S&amp;P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%). The Nasdaq returned to positive territory for the year.</li>
+<li>Micron $801.79 (+7.87%), AMD $454.45 (+9.30%), Philadelphia Semiconductor +5.99%, Nvidia $123.28 (+3.41%) after a 52-week low of $118.25.</li>
+<li>10-year Treasury 4.889% (+5.0bp), dollar index 106.65 intraday, WTI $78.34 (+2.97%), gold $3,638.80 (−2.7%).</li>
+<li>KOSPI 5,039.69 (+0.59%) after falling to 4,862.12 intraday; foreigners sold a ninth straight day (941.3bn won); USD/KRW 1,350.0.</li>
+<li>Bitcoin $44,009 (−2.6%), Fear and Greed at 6, spot bitcoin ETFs −$250.8m on 15 December.</li>
+</ul>
+<p>Tonight brings the Bank of England and ECB decisions and the Lutnick export-control hearing; Micron reports at 06:00 KST on 18 December.</p>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily Briefing</category>
+      <category>chip rally</category>
+      <category>Micron</category>
+      <category>Nvidia</category>
+      <category>KOSPI</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Thu, 17 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-cover.png" type="image/png" length="2201847"/>
+    </item>
     <item>
       <title>Two decision models in one day: Gemini Decision 2, Nemotron 3.5, and Argon's quiet exit</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html</link>

@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0900</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>말하면서 동시에 듣는다: Gemini Live Duplex 1과 앤트로픽의 170억 달러 칩 조달</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html</guid>
+      <description>구글이 12월 16일 첫 풀듀플렉스 음성 모델 Gemini Live Duplex 1과 정식판 Gemini Live 1을 공개했습니다. Live 1은 Tau-Bench 3.0 Voice 88.0%에 분당 0.005·0.018달러, Duplex 1은 세션 시간 분당 0.09달러입니다. 같은 날 사이버 방어 전용 Gemini Titanium이 나왔고, 앤트로픽이 엔비디아 칩 구매를 위해 170억 달러 조달을 협상 중이라는 보도가 나왔습니다.</description>
+      <content:encoded><![CDATA[<p>구글의 첫 풀듀플렉스 음성 모델은 말하는 동안에도 듣고 보며 끼어듭니다. 정식판 Live 1은 70개 이상 언어와 2,000개 이상 목소리, Tau-Bench 3.0 Voice 88.0%를 갖췄습니다. 같은 날 앤트로픽은 엔비디아 칩 구매 자금으로 170억 달러를 빌리는 협상을 진행 중이라는 보도가 나왔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>Gemini Live 1은 Tau-Bench 3.0 Voice 작업 완료율 88.0%(이전 79.2%), 암묵적 문맥 캐싱 95% 할인, 128K 입력·64K 출력입니다.</li>
+<li>Duplex 1은 세션 시간 과금으로 분당 0.09달러(오디오), 0.105달러(오디오+화상)이고 Live Interactions API로만 연결됩니다.</li>
+<li>Gemini Titanium은 사이버 방어 전용 모델로, Fairwind Beacon 등급을 통해 100만 토큰당 입력 6달러·출력 30달러에 제공됩니다.</li>
+<li>앤트로픽은 엔비디아 5,000억 달러 금융 플랫폼의 첫 거래로 약 170억 달러 조달을 협상 중입니다. 대주단은 골드만삭스·아폴로·블랙스톤입니다.</li>
+<li>클로드는 아웃룩 지원을 모든 유료 요금제에서 정식 출시했고, Claude Enterprise에 MCP 터널이 열렸습니다. 오픈AI는 SDK 3.70.0을 냈습니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Gemini Live Duplex 1</category>
+      <category>Gemini Titanium</category>
+      <category>앤트로픽 엔비디아 조달</category>
+      <category>Claude for Outlook</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png" type="image/png" length="2204909"/>
+    </item>
+    <item>
+      <title>마이크론 7.9%·필라델피아 반도체 6% 급등, 다우 47,916 회복</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html</guid>
+      <description>12월 16일 뉴욕에서 애플과 마이크론의 85억 달러 메모리 계약, 트럼프 대통령의 대중 반도체 수출 확대 발언에 반도체주가 급등했습니다. 다우 47,916.42(+0.43%), S&amp;P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%), 필라델피아 반도체 +5.99%, 엔비디아 123.28달러. 코스피 5,039.69, 원·달러 1,350.0원, 비트코인 4만4,009달러를 정리했습니다.</description>
+      <content:encoded><![CDATA[<p>12월 16일 뉴욕 3대 지수는 반도체주 반등에 힘입어 이틀간의 하락에서 벗어났습니다. 애플과 마이크론의 85억 달러 계약과 미·중 반도체 협력 기대가 재료였습니다. 국채 금리와 달러, 유가가 함께 오른 점은 부담으로 남았습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>다우 47,916.42(+0.43%), S&amp;P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%). 나스닥은 하루 만에 연초 대비 플러스로 복귀했습니다.</li>
+<li>마이크론 801.79달러(+7.87%), AMD 454.45달러(+9.30%), 필라델피아 반도체지수 +5.99%, 엔비디아 123.28달러(+3.41%).</li>
+<li>미 10년물 4.889%(+5.0bp), 달러인덱스 장중 106.65, WTI 78.34달러(+2.97%), 금 3,638.8달러(−2.7%).</li>
+<li>코스피 5,039.69(+0.59%), 장중 4,862.12까지 하락. 외국인 9거래일 연속 순매도(9,413억원), 원·달러 1,350.0원.</li>
+<li>비트코인 4만4,009달러(−2.6%), 공포탐욕지수 6, 현물 ETF 12월 15일 2억5,080만 달러 순유출.</li>
+</ul>
+<p>오늘 밤 영란은행·ECB 결정, 루트닉 상무장관 청문회가 열리고, 18일 새벽 6시 마이크론 실적이 나옵니다.</p>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>데일리 브리핑</category>
+      <category>반도체 반등</category>
+      <category>마이크론</category>
+      <category>엔비디아</category>
+      <category>코스피</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Thu, 17 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-cover.png" type="image/png" length="2201847"/>
+    </item>
     <item>
       <title>결정 모델 경쟁이 열렸다: Gemini Decision 2와 Nemotron 3.5, 그리고 Argon의 조용한 은퇴</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-16-ai-brief.html</link>
