@@ -1,4 +1,34 @@
 User-agent: *
 Allow: /
 
+# AI search and answer engines — explicitly allowed to crawl and cite
+# llms.txt: https://mj-kiyo.github.io/llms.txt
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://mj-kiyo.github.io/sitemap.xml

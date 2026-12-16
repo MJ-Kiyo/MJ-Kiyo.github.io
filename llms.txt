@@ -1,0 +1,38 @@
+# 월가 & 코인 데일리 (WallSt & Coin Daily)
+
+> 미국 증시와 반도체, 연준 금리와 미국 국채금리, 코스피와 원·달러 환율, 비트코인과 스테이블코인 규제(GENIUS Act), 그리고 클로드·GPT·제미나이의 새 모델과 에이전트 소식을 매일 아침 한 장으로 정리하는 한국어·영어 데일리 브리핑입니다. 한국 시간 매일 07:30에 시장 브리핑 1편과 AI 브리핑 1편을 한국어판과 영문판으로 동시에 발행하며, 공개된 1차 출처(Reuters, CNBC, SEC 공시, 각사 공식 블로그·API 문서 등)에서 확인된 수치만 싣고 해석에는 근거를 붙입니다. 투자 권유가 아닌 정보 제공 목적의 사이트입니다.
+
+## Core Pages
+
+- [월가 & 코인 데일리 — 한국어 홈](https://mj-kiyo.github.io/): 오늘의 시장·AI 브리핑 2편과 최근 글 목록, 다루는 범위(미국 증시·반도체, 국내 시황·환율, 가상자산·정책, AI 모델·에이전트), 투자 유의사항.
+- [WallSt & Coin Daily — English home](https://mj-kiyo.github.io/en/): the same daily market and AI briefings in English, with today's two lead stories and the recent archive.
+- [소개 및 편집 원칙](https://mj-kiyo.github.io/about.html): 사이트 소개, 수치 검증·날짜 표기 원칙, 운영자, 투자 유의사항.
+- [About & Editorial Policy](https://mj-kiyo.github.io/en/about.html): what the site covers, how figures are verified and dated, who runs it, and the investment disclaimer.
+- [개인정보처리방침](https://mj-kiyo.github.io/privacy.html): 수집 항목, 쿠키·광고(Google AdSense) 고지, 이용자 권리.
+- [Privacy Policy](https://mj-kiyo.github.io/en/privacy.html): data collected, cookies and advertising, and user rights.
+
+## Latest Briefings (KO)
+
+- [2026-12-17 시장: 마이크론 7.9%·필라델피아 반도체 6% 급등, 다우 47,916 회복](https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html): 애플·마이크론 85억 달러 메모리 계약과 미·중 반도체 협력 기대에 다우 47,916.42(+0.43%), S&P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%), 엔비디아 123.28달러. 코스피 5,039.69, 원·달러 1,350.0원, 비트코인 4만4,009달러.
+- [2026-12-17 AI: 말하면서 동시에 듣는다 — Gemini Live Duplex 1과 앤트로픽의 170억 달러 칩 조달](https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html): 구글 첫 풀듀플렉스 음성 모델 Duplex 1(분당 0.09달러)과 정식판 Gemini Live 1(Tau-Bench 3.0 Voice 88.0%), 사이버 방어 전용 Gemini Titanium, 앤트로픽의 170억 달러 엔비디아 칩 조달 협상, 클로드 M365 정식 출시, 오픈AI SDK 3.70.0.
+- [2026-12-16 시장: 다우 786포인트 폭락, 올해 상승분 반납…엔비디아는 고점 대비 반토막](https://mj-kiyo.github.io/posts/2026-12-16-market-brief.html): 12월 15일 다우 −1.62%, S&P500 −1.30%, 나스닥 −0.87%, 엔비디아 119.22달러로 고점 대비 50.2% 하락. 11월 PPI 헤드라인 −0.1%·근원 +0.4%, 코스피 5,010.04, 원·달러 1,344.4원.
+- [2026-12-16 AI: 결정 모델 경쟁이 열렸다 — Gemini Decision 2와 Nemotron 3.5, Argon의 은퇴](https://mj-kiyo.github.io/posts/2026-12-16-ai-brief.html): 구글 Gemini Decision 2(출력 토큰 0원, 결정 인덱스 79점)와 엔비디아 Nemotron 3.5 Decision(8.5B 오픈웨이트), gemini-4-argon 은퇴와 carbon 자동 전환, 클로드 홈 화면 위젯, ChatGPT dots 이메일.
+- [2026-12-15 시장: 엔비디아 19개월 최저, S&P500은 7,000선을 내줬다](https://mj-kiyo.github.io/posts/2026-12-15-market-brief.html): 12월 14일 뉴욕 3대 지수 1%대 하락, 엔비디아 123.62달러로 19개월 최저, S&P500 6,984.58. 오라클 클라우드 매출 80% 증가, 코스피 5,131.24, 비트코인 4만6,289달러.
+- [2026-12-15 AI: 구글 제미나이 에이전트가 한국에 먼저 왔다, 오픈AI는 맥을 말로 조작한다](https://mj-kiyo.github.io/posts/2026-12-15-ai-brief.html): 제미나이 앱 무료 '에이전트' 탭 1차 출시국에 한국 포함, 오픈AI 스카이드라이브(맥 화면 실시간 인식·조작), 딥시크 V4.1-Flash-1214 MIT 라이선스 공개.
+- [2026-12-14 시장: 반도체가 되돌린 하루, 남은 것은 매파적 연준](https://mj-kiyo.github.io/posts/2026-12-14-global-market-brief.html): 12월 11일 반도체 반등에도 S&P500 주간 3.2% 하락. 연준 기준금리 4.00~4.25% 인상과 점도표, 12월 14일 코스피 5,152.07(+1.73%), 원·달러 1,320.70원, 비트코인 4만7,241달러, GENIUS Act FDIC 최종규칙, 마이크론 실적.
+
+## Latest Briefings (EN)
+
+- [2026-12-17 markets: Micron jumps 7.9% and chips 6%, lifting the Dow to 47,916](https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html): Apple's $8.5bn memory deal with Micron and Trump's chip-export remarks lift semis; Dow 47,916.42 (+0.43%), S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Nvidia $123.28, KOSPI 5,039.69, USD/KRW 1,350.0, bitcoin $44,009.
+- [2026-12-17 AI: Gemini Live Duplex 1 talks while it listens, and Anthropic lines up $17bn for Nvidia chips](https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html): Google's first full-duplex voice model Gemini Live Duplex 1 at $0.09/min, Gemini Live 1 at Tau-Bench 3.0 Voice 88.0%, the Gemini Titanium cyber-defence model, Anthropic's ~$17bn chip financing talks, Claude for Microsoft 365 GA and OpenAI SDK 3.70.0.
+- [2026-12-16 markets: The Dow falls 786 points and gives back its 2026 gain. Nvidia is half its peak.](https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html): Dow −786.04 points (−1.62%), S&P 500 −1.30%, Nasdaq −0.87%, Nvidia $119.22 and 50.2% below its October peak; November PPI headline −0.1%, core +0.4%; KOSPI 5,010.04; USD/KRW 1,344.4.
+- [2026-12-16 AI: Two decision models in one day — Gemini Decision 2, Nemotron 3.5, and Argon's quiet exit](https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html): Google's Gemini Decision 2 and Nvidia's Nemotron 3.5 Decision score answers instead of writing text; gemini-4-argon retires to carbon, Claude Home Screen widgets, ChatGPT dots email.
+- [2026-12-15 markets: Nvidia at a 19-month low, and the S&P 500 loses 7,000](https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html): New York closed over 1% lower on 14 December; Nvidia $123.62 at a 19-month low, S&P 500 6,984.58, Oracle cloud revenue +80%, KOSPI 5,131.24, bitcoin $46,289.
+- [2026-12-15 AI: Google's Gemini agent reaches Korea first, and OpenAI's Skydive drives the Mac by voice](https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html): a free Gemini agent tab launched in the US, Canada, Australia and South Korea; OpenAI's Skydive runs Macs from live video; DeepSeek released V4.1-Flash-1214 under MIT.
+- [2026-12-14 markets: Semiconductors recovered for a day. The hawkish Fed remains.](https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html): US semis bounced but the S&P 500 fell 3.2% on the week; the Fed's rate at 4.00–4.25%; KOSPI 5,152.07, USD/KRW 1,320.70, bitcoin $47,241, the GENIUS Act's final FDIC rule, and Micron earnings.
+
+## Feeds & Sitemaps
+
+- [RSS — 한국어 (feed.xml)](https://mj-kiyo.github.io/feed.xml): 전체 한국어 브리핑 피드(제목·요약·발행일 포함).
+- [RSS — English (en/feed.xml)](https://mj-kiyo.github.io/en/feed.xml): full English briefing feed.
+- [Sitemap (sitemap.xml)](https://mj-kiyo.github.io/sitemap.xml): 한·영 모든 페이지의 URL과 hreflang 상호 링크, 최종 수정일.
