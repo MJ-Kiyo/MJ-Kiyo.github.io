@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>WallSt &amp; Coin Daily</title>
-    <link>https://mj-kiyo.github.io/bloger/en/</link>
+    <link>https://mj-kiyo.github.io/en/</link>
     <description>A one-page daily briefing on US equities and semiconductors, the Fed's rate path and Treasury yields, the KOSPI and the dollar-won rate, bitcoin and the GENIUS Act stablecoin rules, and the latest Claude, GPT and Gemini models and agents.</description>
     <language>en</language>
     <copyright>© 2026 WallSt &amp; Coin Daily</copyright>
@@ -13,18 +13,18 @@
     <ttl>60</ttl>
     <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0900</lastBuildDate>
     <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
-    <atom:link href="https://mj-kiyo.github.io/bloger/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
-      <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
+      <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
       <title>WallSt &amp; Coin Daily</title>
-      <link>https://mj-kiyo.github.io/bloger/en/</link>
+      <link>https://mj-kiyo.github.io/en/</link>
       <width>144</width>
       <height>144</height>
     </image>
     <item>
       <title>Two decision models in one day: Gemini Decision 2, Nemotron 3.5, and Argon's quiet exit</title>
-      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-ai-brief.html</guid>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html</guid>
       <description>Google released Gemini Decision 2 and Nvidia released Nemotron 3.5 Decision on 15 December. Both score a list of answers instead of writing text. Google charges $0.10 per million input tokens with no output charge and ties the top of the Artificial Analysis decision index at 79; Nvidia published 8.5B open weights under OpenMDW 1.1. Also that day: gemini-4-argon was retired and now routes to carbon, Claude opened Home Screen widgets and VS Code terminal reading, and ChatGPT dots got an email address.</description>
       <content:encoded><![CDATA[<p>Google and Nvidia shipped decision models on the same day. They do not write sentences; they return a probability for each option in a fixed list, which is what an agent needs dozens of times per task. The same day, Gemini 4 Argon quietly retired and its API calls began landing on Carbon.</p>
 <h3>Key points</h3>
@@ -35,7 +35,7 @@
 <li>Anthropic opened Home Screen widgets for Claude in beta and let its VS Code extension read recent terminal commands and open tabs. Claude Code shipped 2.1.348 on 15 December.</li>
 <li>OpenAI gave ChatGPT dots their own email addresses; on Plus, Pro and Business they can email other people on the user's behalf, and only the account owner can give instructions.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
       <category>AI Briefing</category>
       <category>Gemini Decision 2</category>
       <category>Nemotron 3.5 Decision</category>
@@ -44,12 +44,12 @@
       <dc:creator>WallSt &amp; Coin Daily</dc:creator>
       <dc:language>en</dc:language>
       <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
     </item>
     <item>
       <title>The Dow falls 786 points and gives back its 2026 gain. Nvidia is half its peak.</title>
-      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-market-brief.html</guid>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html</guid>
       <description>US stocks closed lower on 15 December. The Dow lost 786.04 points (1.62%) and turned negative for the year for the first time in 2026, the S&amp;amp;P 500 fell 1.30% to 6,893.46 and the Nasdaq 0.87% to 23,106.43. Nvidia closed at $119.22, 50.2% below its October peak, after reports it halted some China chip shipments. November PPI headline −0.1% and core +0.4%; KOSPI 5,010.04; USD/KRW 1,344.4; bitcoin $45,044.</description>
       <content:encoded><![CDATA[<p>All three New York indexes opened higher on 15 December and gave it all back into the close. The Dow lost 786.04 points and turned negative for 2026 for the first time this year, while Nvidia closed at $119.22, half its October peak. Core producer prices rose twice as fast as forecast, and KOSPI held 5,000 at 5,010.04.</p>
 <h3>Key points</h3>
@@ -60,7 +60,7 @@
 <li>KOSPI 5,010.04 (−2.36%) after trading as low as 4,899.99; foreigners sold 2.80 trillion won for an eighth session; USD/KRW 1,344.4 (+22.1).</li>
 <li>Bitcoin $45,044 (−1.61%) and fear at 5. US spot bitcoin ETFs lost $293.1 million on 14 December.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-16-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
       <category>Daily Brief</category>
       <category>US equities</category>
       <category>Nvidia</category>
@@ -70,12 +70,12 @@
       <dc:creator>WallSt &amp; Coin Daily</dc:creator>
       <dc:language>en</dc:language>
       <pubDate>Wed, 16 Dec 2026 07:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
     </item>
     <item>
       <title>Google's Gemini agent reaches Korea first, and OpenAI's Skydive drives the Mac by voice</title>
-      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html</guid>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html</guid>
       <description>Google opened a free Agent tab in the Gemini app on 14 December, starting in the US, Canada, Australia and South Korea. OpenAI's Skydive streams the whole desktop to the model and reacts 17 times faster, 26 times on its Fastest tier. Anthropic shipped Claude Home Screen widgets, an Auto model router and four Korean resellers, and DeepSeek released a 763B-parameter model under the MIT licence. Google's AI plan credits, and the conditions attached, explained.</description>
       <content:encoded><![CDATA[<p>Three companies moved in the same direction on 14 December. Google opened a free Agent tab in the Gemini app and put South Korea in the first wave. OpenAI shipped Skydive, which feeds a live video of the Mac desktop to the model instead of taking screenshots. Anthropic made Claude build phone widgets, and DeepSeek released a 763B-parameter model under the MIT licence.</p>
 <h3>Key points</h3>
@@ -86,7 +86,7 @@
 <li>Anthropic opened a beta for Claude-made Home Screen widgets, an Auto model router for enterprises and a generally available Plugins API. Its Korean reseller partners are Samsung SDS, LG CNS, Megazone Cloud and SK AX.</li>
 <li>DeepSeek's V4.1-Flash-1214 ships under MIT. By its own model card, Terminal-Bench 4.1 success rose to 61.1% from 39.2%, still behind Kimi K3.1 Pro at 68.2% and Claude Opus 5.5 at 66.4%.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
       <category>AI Briefing</category>
       <category>Gemini agent</category>
       <category>Skydive</category>
@@ -95,12 +95,12 @@
       <dc:creator>WallSt &amp; Coin Daily</dc:creator>
       <dc:language>en</dc:language>
       <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
     </item>
     <item>
       <title>Nvidia at a 19-month low, and the S&amp;P 500 loses 7,000</title>
-      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html</guid>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html</guid>
       <description>New York's three indices gave up an early rally on 14 December and closed more than 1% lower: the Dow at 48,499.55 (−1.01%), the S&amp;amp;P 500 at 6,984.58 (−1.15%), the Nasdaq at 23,308.75 (−1.18%) and the Philadelphia Semiconductor Index at 8,886.08 (−3.07%). Nvidia closed at $123.62, its lowest in 19 months. Oracle's cloud revenue rose 80% while its backlog fell to $638bn. KOSPI 5,131.24, bitcoin $46,289, and US November PPI due tonight.</description>
       <content:encoded><![CDATA[<p>New York's three main indices gave up an early rally on 14 December and closed more than 1% lower. The Philadelphia Semiconductor Index handed back three quarters of the previous session's bounce, and Nvidia closed at its lowest level since May 2025. Korea's KOSPI rose to 5,131.24 the same day while foreigners sold for a seventh straight session.</p>
 <h3>Key points</h3>
@@ -111,7 +111,7 @@
 <li>KOSPI 5,131.24 (+1.32%), KOSDAQ 734.17 (+3.71%), dollar-won at 1,322.3. Foreigners sold 964.3 billion won of KOSPI shares, a seventh straight session; SK Hynix's buyback may end on 15 December.</li>
 <li>Bitcoin $46,289 (−3.19%) with the Fear &amp; Greed index at 6. US spot bitcoin ETFs took in $571.3 million in the week to 11 December, the first weekly inflow in seven weeks.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-15-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
       <category>Daily briefing</category>
       <category>US equities</category>
       <category>Nvidia</category>
@@ -121,12 +121,12 @@
       <dc:creator>WallSt &amp; Coin Daily</dc:creator>
       <dc:language>en</dc:language>
       <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-cover.png" type="image/png" length="2323045"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-cover.png" type="image/png" length="2323045"/>
     </item>
     <item>
       <title>Semiconductors recovered for a day. The hawkish Fed remains.</title>
-      <link>https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html</guid>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html</guid>
       <description>New York closed mixed as semiconductors bounced on 11 December, yet the S&amp;amp;P 500 fell 3.2% on the week. The Fed raised its policy rate to 4.00–4.25% and its dot plot implies two more increases in 2027. KOSPI at 5,152.07 (+1.73%), the dollar-won rate at 1,320.70, bitcoin at $47,241, the FDIC's final GENIUS Act rule in the Federal Register, and Micron and US PPI later this week.</description>
       <content:encoded><![CDATA[<p>New York closed mixed as technology stocks bounced, but on the week the losses were large and it was the second straight week of them. Korea's KOSPI carried the bounce into 14 December and traded nearly 1.7% higher intraday while the won firmed to 1,320. Crude's collapse, the Fed's rate path and the stablecoin rulebook now due in January 2027 are below.</p>
 <h3>Key points</h3>
@@ -136,7 +136,7 @@
 <li>KOSPI traded at 5,152.07 (+1.73%) and KOSDAQ at 734.66 (+3.78%) at 13:20 on 14 December. Foreigners sold KOSPI and bought KOSDAQ.</li>
 <li>Bitcoin slipped to the high $47,000s with the Fear &amp; Greed index at 6. The FDIC's final rule under the GENIUS Act, which takes effect on 18 January 2027, was published in the Federal Register on 14 December.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
       <category>Daily briefing</category>
       <category>US equities</category>
       <category>Semiconductors</category>
@@ -146,7 +146,7 @@
       <dc:creator>WallSt &amp; Coin Daily</dc:creator>
       <dc:language>en</dc:language>
       <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
     </item>
   </channel>
 </rss>

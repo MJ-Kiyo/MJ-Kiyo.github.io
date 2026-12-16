@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>월가 &amp; 코인 데일리</title>
-    <link>https://mj-kiyo.github.io/bloger/</link>
+    <link>https://mj-kiyo.github.io/</link>
     <description>미국 증시와 반도체, 연준 금리와 미국 국채금리, 코스피·코스닥과 원달러 환율, 비트코인과 GENIUS Act 스테이블코인 규제, 그리고 클로드·GPT·제미나이의 새 모델과 에이전트 소식을 매일 한 장으로 정리하는 데일리 브리핑입니다.</description>
     <language>ko</language>
     <copyright>© 2026 월가 &amp; 코인 데일리 (WallSt &amp; Coin Daily)</copyright>
@@ -13,18 +13,18 @@
     <ttl>60</ttl>
     <lastBuildDate>Wed, 16 Dec 2026 09:40:00 +0900</lastBuildDate>
     <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
-    <atom:link href="https://mj-kiyo.github.io/bloger/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
-      <url>https://mj-kiyo.github.io/bloger/assets/images/logo-144.png</url>
+      <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
       <title>월가 &amp; 코인 데일리</title>
-      <link>https://mj-kiyo.github.io/bloger/</link>
+      <link>https://mj-kiyo.github.io/</link>
       <width>144</width>
       <height>144</height>
     </image>
     <item>
       <title>결정 모델 경쟁이 열렸다: Gemini Decision 2와 Nemotron 3.5, 그리고 Argon의 조용한 은퇴</title>
-      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-16-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-16-ai-brief.html</guid>
+      <link>https://mj-kiyo.github.io/posts/2026-12-16-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-16-ai-brief.html</guid>
       <description>12월 15일 구글이 Gemini Decision 2를, 엔비디아가 Nemotron 3.5 Decision을 내놨습니다. 문장을 쓰지 않고 질문 목록의 확률만 돌려주는 결정 모델로, 구글은 출력 토큰 요금을 0원으로 두고 결정 인덱스 79점을 받았고 엔비디아는 8.5B 오픈웨이트를 공개했습니다. 같은 날 gemini-4-argon은 은퇴해 호출이 carbon으로 넘어갔고, 클로드 홈 화면 위젯과 VS Code 터미널 열람, ChatGPT dots 이메일도 열렸습니다.</description>
       <content:encoded><![CDATA[<p>12월 15일 하루에 구글과 엔비디아가 나란히 '결정 모델'을 내놨습니다. 문장을 쓰지 않고 질문 목록에 대한 확률만 즉시 돌려주는 모델로, 에이전트가 하루에 수십 번 하는 작은 판단을 싸게 처리하는 것이 목적입니다. 같은 날 Gemini 4 Argon은 조용히 은퇴해 호출이 Carbon으로 넘어갔습니다.</p>
 <h3>핵심 요약</h3>
@@ -35,7 +35,7 @@
 <li>앤트로픽은 클로드 홈 화면 위젯 베타를 열고 VS Code 확장에 터미널 명령·열린 탭 열람을 추가했습니다. Claude Code는 12월 15일 2.1.348을 냈습니다.</li>
 <li>오픈AI는 ChatGPT dots에 이메일 주소를 줬습니다. Plus·Pro·Business에서 dots가 사용자를 대신해 메일을 보낼 수 있고, 지시는 계정 주인만 합니다.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-16-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-16-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
       <category>AI 브리핑</category>
       <category>Gemini Decision 2</category>
       <category>Nemotron 3.5 Decision</category>
@@ -44,12 +44,12 @@
       <dc:creator>월가 &amp; 코인 데일리</dc:creator>
       <dc:language>ko</dc:language>
       <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
     </item>
     <item>
       <title>다우 786포인트 폭락, 올해 상승분 반납…엔비디아는 고점 대비 반토막</title>
-      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-16-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-16-market-brief.html</guid>
+      <link>https://mj-kiyo.github.io/posts/2026-12-16-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-16-market-brief.html</guid>
       <description>12월 15일 뉴욕에서 다우가 786.04포인트(1.62%) 급락해 2026년 상승분을 모두 반납했습니다. S&amp;amp;P500 6,893.46(−1.30%), 나스닥 23,106.43(−0.87%), 엔비디아는 중국향 칩 출하 중단 보도로 119.22달러까지 밀려 고점 대비 50.2%입니다. 11월 PPI는 헤드라인 −0.1%·근원 +0.4%, 코스피 5,010.04, 원·달러 1,344.4원, 비트코인 4만5,044달러를 정리했습니다.</description>
       <content:encoded><![CDATA[<p>12월 15일 뉴욕 3대 지수는 장 초반 상승분을 마감 무렵 모두 내주고 하락했습니다. 다우는 786.04포인트 빠지며 2026년 들어 처음으로 연초 지수를 밑돌았고, 엔비디아는 119.22달러로 고점 대비 절반이 됐습니다. 11월 PPI 근원은 예상의 두 배였고, 코스피는 5,010.04로 5,000선을 지켰습니다.</p>
 <h3>핵심 요약</h3>
@@ -60,7 +60,7 @@
 <li>코스피 5,010.04(−2.36%), 장중 4,899.99까지 하락. 외국인 2조8,029억원 순매도로 8거래일 연속, 원·달러 1,344.4원(+22.1원).</li>
 <li>비트코인 4만5,044달러(−1.61%), 공포탐욕지수 5. 12월 14일 미국 현물 ETF에서 2억9,310만 달러가 빠졌습니다.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-16-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-16-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
       <category>데일리 브리핑</category>
       <category>미국 증시</category>
       <category>엔비디아</category>
@@ -70,12 +70,12 @@
       <dc:creator>월가 &amp; 코인 데일리</dc:creator>
       <dc:language>ko</dc:language>
       <pubDate>Wed, 16 Dec 2026 07:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
     </item>
     <item>
       <title>구글 제미나이 에이전트가 한국에 먼저 왔다, 오픈AI는 맥을 말로 조작한다</title>
-      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html</guid>
+      <link>https://mj-kiyo.github.io/posts/2026-12-15-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-15-ai-brief.html</guid>
       <description>구글이 12월 14일 제미나이 앱에 무료 '에이전트' 탭을 열고 1차 출시국에 한국을 넣었습니다. 오픈AI는 맥 데스크톱을 실시간 영상으로 받아 조작하는 스카이드라이브를 공개해 반응 속도가 17배, 가장 빠른 단계에서 26배 빨라졌습니다. 앤트로픽은 클로드 위젯과 기업용 Auto 라우터, 한국 리셀러 파트너 4곳을 발표했고, 딥시크는 763B 모델 가중치를 MIT 라이선스로 공개했습니다. 구글 AI 플랜 크레딧 조건과 확인된 API 단가도 정리했습니다.</description>
       <content:encoded><![CDATA[<p>12월 14일 하루에 세 회사가 같은 방향으로 움직였습니다. 구글은 제미나이 앱에 무료 '에이전트' 탭을 열었고 1차 출시국에 한국을 넣었습니다. 오픈AI는 맥 화면을 실시간 영상으로 받아 조작하는 스카이드라이브를 내놨습니다. 앤트로픽은 클로드로 휴대폰 위젯을 만들게 했고, 딥시크는 763B 규모 모델 가중치를 MIT 라이선스로 풀었습니다.</p>
 <h3>핵심 요약</h3>
@@ -86,7 +86,7 @@
 <li>앤트로픽은 클로드 홈 화면 위젯 베타, 기업용 Auto 모델 라우터, 플러그인 API 정식 버전을 냈습니다. 리셀러 프로그램 한국 파트너는 삼성SDS·LG CNS·메가존클라우드·SK AX입니다.</li>
 <li>딥시크 V4.1-Flash-1214는 MIT 라이선스로 공개됐고, 자사 모델카드 기준 Terminal-Bench 4.1 성공률이 39.2%에서 61.1%로 올랐습니다. 같은 표에서 키미 K3.1 프로 68.2%, 클로드 오퍼스 5.5 66.4%보다는 낮습니다.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-15-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-15-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
       <category>AI 브리핑</category>
       <category>제미나이 에이전트</category>
       <category>스카이드라이브</category>
@@ -95,12 +95,12 @@
       <dc:creator>월가 &amp; 코인 데일리</dc:creator>
       <dc:language>ko</dc:language>
       <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
     </item>
     <item>
       <title>엔비디아 19개월 최저, S&amp;P500은 7,000선을 내줬다</title>
-      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-15-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-15-market-brief.html</guid>
+      <link>https://mj-kiyo.github.io/posts/2026-12-15-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-15-market-brief.html</guid>
       <description>12월 14일 뉴욕 3대 지수는 장 초반 상승을 반납하고 1%대 하락했습니다. 다우 48,499.55(−1.01%), S&amp;amp;P500 6,984.58(−1.15%), 나스닥 23,308.75(−1.18%), 필라델피아 반도체 8,886.08(−3.07%). 엔비디아는 123.62달러로 19개월 만의 최저가입니다. 오라클 클라우드 매출은 80% 늘었지만 수주잔고는 6,380억 달러로 줄었고, 코스피는 5,131.24(+1.32%), 비트코인은 4만6,289달러, 오늘 밤 미국 11월 생산자물가가 발표됩니다.</description>
       <content:encoded><![CDATA[<p>12월 14일 뉴욕 3대 지수는 장 초반 상승분을 모두 반납하고 1%대 하락했습니다. 필라델피아 반도체지수는 하루 전 반등분의 4분의 3을 토해냈고, 엔비디아는 2025년 5월 이후 가장 낮은 종가를 기록했습니다. 같은 날 코스피는 5,131.24로 올랐지만 외국인은 7거래일 연속 팔았습니다.</p>
 <h3>핵심 요약</h3>
@@ -111,7 +111,7 @@
 <li>코스피 5,131.24(+1.32%), 코스닥 734.17(+3.71%), 원·달러 1,322.3원. 외국인 코스피 순매도 9,643억원으로 7거래일 연속, SK하이닉스 자사주 매입은 이르면 15일 종료됩니다.</li>
 <li>비트코인 4만6,289달러(−3.19%), 공포탐욕지수 6. 12월 7~11일 현물 ETF에 5억7,130만 달러 순유입으로 7주 만에 유출 행진이 끊겼습니다.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-15-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-15-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
       <category>데일리 브리핑</category>
       <category>미국 증시</category>
       <category>엔비디아</category>
@@ -121,12 +121,12 @@
       <dc:creator>월가 &amp; 코인 데일리</dc:creator>
       <dc:language>ko</dc:language>
       <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-15-cover.png" type="image/png" length="2323045"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-cover.png" type="image/png" length="2323045"/>
     </item>
     <item>
       <title>반도체가 되돌린 하루, 남은 것은 매파적 연준</title>
-      <link>https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html</guid>
+      <link>https://mj-kiyo.github.io/posts/2026-12-14-global-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-14-global-market-brief.html</guid>
       <description>12월 11일 뉴욕 증시는 반도체 반등으로 혼조 마감했지만 S&amp;amp;P500은 주간 3.2% 하락했습니다. 연준 금리는 4.00~4.25%로 인상되고 점도표는 내년 두 차례 추가 인상을 시사했습니다. 12월 14일 코스피 5,152.07(+1.73%), 원달러 환율 1,320.70원, 비트코인 4만7,241달러, GENIUS Act FDIC 최종규칙 연방관보 게재, 이번 주 마이크론 실적과 미국 생산자물가까지 정리했습니다.</description>
       <content:encoded><![CDATA[<p>뉴욕 증시는 기술주 반등으로 혼조 마감했습니다. 다만 주간 기준으로는 2주 연속 큰 하락이었습니다. 12월 14일 코스피는 그 반등을 이어받아 장중 1%대 후반 올랐고, 원·달러 환율은 1,320원대로 내렸습니다. 유가 급락과 연준의 금리 경로, 내년 1월로 다가온 스테이블코인 규제까지 한 번에 짚습니다.</p>
 <h3>핵심 요약</h3>
@@ -136,7 +136,7 @@
 <li>코스피는 14일 장중 5,152.07(+1.73%), 코스닥은 734.66(+3.78%)을 기록했습니다. 외국인은 코스피에서 팔고 코스닥에서 샀습니다.</li>
 <li>비트코인은 4만7,200달러대로 내렸고 공포탐욕지수는 6입니다. 2027년 1월 18일 시행을 앞둔 GENIUS 법의 FDIC 최종규칙이 14일 연방관보에 실렸습니다.</li>
 </ul>
-<p><a href="https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-14-global-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
       <category>데일리 브리핑</category>
       <category>미국 증시</category>
       <category>반도체</category>
@@ -146,7 +146,7 @@
       <dc:creator>월가 &amp; 코인 데일리</dc:creator>
       <dc:language>ko</dc:language>
       <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/bloger/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
     </item>
   </channel>
 </rss>

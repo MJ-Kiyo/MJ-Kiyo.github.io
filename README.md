@@ -3,8 +3,8 @@
 미국 증시 · 반도체 · 가상자산 데일리 브리핑 블로그입니다. 한국어판과 영문판(`/en/`)을 함께 운영합니다.
 GitHub Pages(브랜치 `main`, 루트)로 배포됩니다.
 
-- 한국어: https://mj-kiyo.github.io/bloger/
-- English: https://mj-kiyo.github.io/bloger/en/
+- 한국어: https://mj-kiyo.github.io/
+- English: https://mj-kiyo.github.io/en/
 - 호스팅: GitHub Pages (정적, 빌드 과정 없음)
 
 ## 파일 구조
@@ -55,9 +55,9 @@ robots.txt, sitemap.xml                     검색엔진용
 3. 두 글의 머리말에 서로를 가리키는 `hreflang` 3줄을 넣는다.
 
    ```html
-   <link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html">
-   <link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/bloger/en/posts/2026-12-14-global-market-brief.html">
-   <link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/bloger/posts/2026-12-14-global-market-brief.html">
+   <link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/posts/2026-12-14-global-market-brief.html">
+   <link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html">
+   <link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/posts/2026-12-14-global-market-brief.html">
    ```
 
 4. 헤더의 언어 전환 링크를 서로 맞춘다.
@@ -83,7 +83,7 @@ robots.txt, sitemap.xml                     검색엔진용
 | `canonical`·`hreflang` 3줄 | 절대 URL. ko / en / x-default |
 | RSS 자동 발견 | `<link rel="alternate" type="application/rss+xml" … href="../feed.xml">` (영문 글은 그대로 `../feed.xml` = `/en/feed.xml`) |
 | `og:title`·`og:description`·`og:type=article`·`og:url` | og:title은 h1과 같은 문장 |
-| `og:image` | `https://mj-kiyo.github.io/bloger/assets/images/YYYY-MM-DD-cover.png` (절대 URL) |
+| `og:image` | `https://mj-kiyo.github.io/assets/images/YYYY-MM-DD-cover.png` (절대 URL) |
 | `og:image:width`·`og:image:height` | 실제 PNG 픽셀 값. 현재 커버는 1672×941 |
 | `og:image:alt` | 커버 이미지를 설명하는 한 문장 |
 | `article:published_time`·`article:section`·`article:tag` | ISO 8601 (+09:00), 태그 3~4개 |
@@ -99,8 +99,8 @@ robots.txt, sitemap.xml                     검색엔진용
 - `inLanguage`: `ko-KR` / `en`
 - `image`: `ImageObject`로 URL·width·height를 함께 적는다 (문자열만 적으면 썸네일이 안 잡힌다)
 - `publisher`: 같은 페이지 안에 `Organization`을 풀어 쓴다. `logo`는 `/assets/images/logo-512.png`(512×512).
-  `@id`는 `https://mj-kiyo.github.io/bloger/#publisher`로 홈과 맞춘다
-- `isPartOf`: `https://mj-kiyo.github.io/bloger/#website` (영문 글도 같은 @id)
+  `@id`는 `https://mj-kiyo.github.io/#publisher`로 홈과 맞춘다
+- `isPartOf`: `https://mj-kiyo.github.io/#website` (영문 글도 같은 @id)
 - `keywords`·`about`: 본문 용어만
 
 홈(`index.html`, `en/index.html`)은 `@graph`로 `WebSite` + `Organization` + `ItemList`(최근 글 `BlogPosting`)를 둔다.
@@ -120,18 +120,18 @@ robots.txt, sitemap.xml                     검색엔진용
 ```bash
 python3 -c "import xml.etree.ElementTree as E,sys;[E.parse(f) for f in sys.argv[1:]]" feed.xml en/feed.xml sitemap.xml   # XML 문법
 python3 -c "import json,re,sys;[json.loads(b) for f in sys.argv[1:] for b in re.findall(r'<script type=\"application/ld\+json\">(.*?)</script>', open(f).read(), re.S)]" index.html en/index.html posts/*.html en/posts/*.html   # JSON-LD 파싱
-curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/feed.xml
-curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/en/feed.xml
+curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/feed.xml
+curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 ```
 
 배포 후 `feed.xml`, `en/feed.xml`, 홈·영문 홈, 두 글 URL이 모두 200인지 확인한다.
-`gh api repos/MJ-Kiyo/bloger/pages --jq .status`가 `built`인지도 본다 (푸시 직후에는 `building`).
+`gh api repos/MJ-Kiyo/MJ-Kiyo.github.io/pages --jq .status`가 `built`인지도 본다 (푸시 직후에는 `building`).
 
 ### 5. 최초 1회 제출(다시 하지 않아도 됨)
 
-- 네이버 서치어드바이저 → 사이트 `https://mj-kiyo.github.io/bloger/` 등록 → RSS 제출에 `feed.xml`
+- 네이버 서치어드바이저 → 사이트 `https://mj-kiyo.github.io/` 등록 → RSS 제출에 `feed.xml`
 - 구글 서치콘솔 → `sitemap.xml` 제출 (RSS는 보조)
-- Feedly 등 리더에 `https://mj-kiyo.github.io/bloger/feed.xml`, `…/en/feed.xml` 추가
+- Feedly 등 리더에 `https://mj-kiyo.github.io/feed.xml`, `…/en/feed.xml` 추가
 
 ## 지켜야 할 규칙
 
@@ -160,7 +160,7 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/bloger/en/fee
 - 남은 것
   1. AdSense 계정 승인 후 발급되는 `ca-pub-…` 코드 삽입 (`</head>` 앞에 스크립트, 광고 슬롯 배치, 한국어·영문 페이지 모두)
   2. 루트에 `ads.txt` 추가 (`google.com, pub-…, DIRECT, f08c47fec0942fa0`)
-  3. Google Search Console에 `https://mj-kiyo.github.io/bloger/sitemap.xml` 제출
+  3. Google Search Console에 `https://mj-kiyo.github.io/sitemap.xml` 제출
      (프로젝트 페이지에서는 호스트 루트의 robots.txt가 우선이므로, 색인은 sitemap 제출로 관리)
 
 ## 참고

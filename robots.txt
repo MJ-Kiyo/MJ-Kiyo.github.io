@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mj-kiyo.github.io/bloger/sitemap.xml
+Sitemap: https://mj-kiyo.github.io/sitemap.xml
