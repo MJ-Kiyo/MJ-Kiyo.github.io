@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Open weights strike back and the voice API price war: Mistral 5 Flash, Meta Muse Realtime Voice, and Claude quick write</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html</guid>
+      <description>Mistral released open-weight Mistral 5 Flash and Nano built with Nvidia (AA intelligence index 40.4 and 35.7, 1M context). Meta opened Muse Realtime Voice at $0.02 a minute, and Anthropic launched Claude quick write, live translation and Claude Conjectures with up to $100m in research grants. OpenAI opened managed authorization for enterprise plugins, and four states sued over high-risk AI.</description>
+      <content:encoded><![CDATA[<p>Mistral released two open-weight models pretrained with Nvidia on Dec 17, Meta opened its speech-to-speech Muse Realtime Voice to developers at two cents a minute, and Anthropic launched dictation into any desktop app, live translation, and a catalogue of AI-generated biology conjectures backed by up to $100m in grants.</p>
+<h3>Key points</h3>
+<ul>
+<li>Mistral 5 Flash (422.1B / 24.1B active) scores 40.4 on the Artificial Analysis intelligence index, level with DeepSeek V4.1 Flash (40.6); Nano (95.2B / 6.7B) scores 35.7. Both have a 1M context and Nano runs on one H100.</li>
+<li>Meta Muse Realtime Voice costs $0.02 a minute plus reasoning, with 200+ voices and asynchronous delegation. It scores 87 on the AA speech-to-speech index, behind Duplex 1 (91) and Live 1 (89–90), at the lowest price.</li>
+<li>Claude quick write is a beta on Mac, Windows and Linux that dictates into any app at the cursor. Dictation grew to 60 languages, voice mode to 50, and live translation arrived on iPhone and Android.</li>
+<li>Claude Conjectures lists hundreds of biology leads (270 at launch) with up to $100m in validation grants: $120,000 cash plus $100,000 in Claude credits per accepted project.</li>
+<li>OpenAI opened managed authorization for ChatGPT, dots and Codex plugins; four state attorneys general sued to halt high-risk AI training and release; Google will let schools turn off AI in Search after a $1bn FTC settlement.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Mistral 5 Flash</category>
+      <category>Muse Realtime Voice</category>
+      <category>Claude quick write</category>
+      <category>Claude Conjectures</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-ai-cover.png" type="image/png" length="1548276"/>
+    </item>
+    <item>
+      <title>Nvidia jumps 11.75% and chips 8.65%, lifting the Dow to 48,973; Micron slips after hours</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-18-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-18-market-brief.html</guid>
+      <description>US stocks rose for a second day on Dec 17 on Commerce Secretary Lutnick's Senate testimony and Treasury Secretary Bessent's comment that H200 is the China ceiling. Dow 48,973.79 (+2.21%), S&amp;P 500 7,196.60 (+3.19%), Nasdaq 24,420.18 (+4.14%), Philadelphia Semiconductor +8.65%, Nvidia $137.77. Micron reported $63.6bn of revenue and $68bn guidance but fell 4–6% after hours. KOSPI 5,153.66, USD/KRW 1,344.8, bitcoin in the mid-$45,000s.</description>
+      <content:encoded><![CDATA[<p>US stocks rose for a second straight day on Dec 17. Lutnick's Senate hearing and Bessent's H200 export ceiling, plus AI infrastructure financing hopes, lifted the Philadelphia Semiconductor Index 8.65% to 10,180.03 and Nvidia 11.75% to $137.77. The Bank of England held and the ECB raised to 2.75%.</p>
+<h3>Key points</h3>
+<ul>
+<li>Dow 48,973.79 (+2.21%), S&amp;P 500 7,196.60 (+3.19%), Nasdaq 24,420.18 (+4.14%). Nvidia $137.77 (+11.75%), AMD $507.18 (+11.60%), SOX +8.65%.</li>
+<li>Micron reported $63.61bn of revenue (+366%), $39.93 non-GAAP EPS and $68bn ±$1.5bn Q2 revenue guidance, then fell 4–6% after hours after closing +7.24%.</li>
+<li>Bank of England held at 4.00% on a 5–4 vote; the ECB raised its deposit rate to 2.75%. US 10-year 4.99% (+9bp), WTI $81.51 (+4.05%), Brent $89.66 (+4.04%), gold $3,734.60 (+2.6%).</li>
+<li>KOSPI 5,153.66 (+2.26%) with 837.5bn won of institutional buying and a tenth day of foreign net selling (483.0bn won). USD/KRW 1,344.8 (−5.2 won).</li>
+<li>Bitcoin $45,630 (+3.7% from a day earlier), ether $1,477 (+9.3%). Fear and Greed at 6; US spot bitcoin ETFs lost $281.6m on Dec 16.</li>
+</ul>
+<p>Today brings the Bank of Japan decision (a hike to 1.50% is widely expected) and US futures-and-options expiry.</p>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-18-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily Briefing</category>
+      <category>chip rally</category>
+      <category>Micron earnings</category>
+      <category>Nvidia</category>
+      <category>KOSPI</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 18 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-cover.png" type="image/png" length="1899307"/>
+    </item>
     <item>
       <title>Gemini Live Duplex 1 talks while it listens, and Anthropic lines up $17bn for Nvidia chips</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html</link>

@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 17 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>오픈웨이트 반격과 음성 API 경쟁: 미스트랄 5 플래시·메타 뮤즈 보이스·클로드 퀵 라이트</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-18-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-18-ai-brief.html</guid>
+      <description>미스트랄이 엔비디아와 함께 만든 오픈웨이트 Mistral 5 Flash·Nano(AA 지능지수 40.4·35.7, 100만 토큰 문맥)를 공개했습니다. 메타는 음성 모델 Muse Realtime Voice를 분당 0.02달러에 열었고, 앤트로픽은 다른 앱에서 받아쓰는 Claude Quick Write와 실시간 통역, 최대 1억 달러 규모 Claude Conjectures를 내놨습니다.</description>
+      <content:encoded><![CDATA[<p>12월 17일 미스트랄은 엔비디아와 함께 사전 학습한 오픈웨이트 모델 두 개를 공개했고, 메타는 음성-음성 모델 Muse Realtime Voice를 분당 2센트에 개발자에게 열었습니다. 앤트로픽은 데스크톱의 어느 앱에서나 받아쓰는 Quick Write와 실시간 통역, AI가 찾은 생물학 가설 수백 건에 최대 1억 달러를 거는 Claude Conjectures를 내놨습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>Mistral 5 Flash(422.1B/24.1B 활성)는 AA 지능지수 40.4로 딥시크 V4.1 Flash(40.6)와 대등하고, Nano(95.2B/6.7B)는 35.7입니다. 둘 다 100만 토큰 문맥이며 H100 한 장에 Nano가 돌아갑니다.</li>
+<li>Meta Muse Realtime Voice는 분당 0.02달러(추론 별도)에 200개+ 목소리, 비동기 위임 구조입니다. AA 음성대음성 87점으로 Duplex 1(91)·Live 1(89~90)에 이어 2군이지만 가장 저렴합니다.</li>
+<li>Claude Quick Write는 맥·윈도·리눅스 데스크톱에서 단축키로 어느 앱에나 받아쓰는 베타입니다. 받아쓰기 60개 언어, 음성 모드 50개 언어, 실시간 통역이 추가됐습니다.</li>
+<li>Claude Conjectures는 생물학 가설 수백 건(출시 시점 270건)의 공개 목록으로, 검증 연구에 최대 1억 달러(과제당 현금 12만·크레딧 10만 달러)를 지원합니다.</li>
+<li>오픈AI는 ChatGPT·dots·Codex 플러그인 관리 권한 베타를 열었고, 4개 주 검찰총장은 고위험 AI 학습·출시 중단을 요구하는 소송을 냈습니다. 구글은 10억 달러 FTC 합의로 학교의 AI 검색 차단을 허용했습니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-18-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Mistral 5 Flash</category>
+      <category>Muse Realtime Voice</category>
+      <category>Claude Quick Write</category>
+      <category>Claude Conjectures</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-ai-cover.png" type="image/png" length="1548276"/>
+    </item>
+    <item>
+      <title>엔비디아 11.75%·필라델피아 반도체 8.65% 폭등, 다우 48,973 회복…마이크론은 시간외 하락</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html</guid>
+      <description>12월 17일 뉴욕 증시는 루트닉 청문회와 H200 수출 상한 언급에 이틀 연속 급등했습니다. 다우 48,973.79(+2.21%), S&amp;P500 7,196.60(+3.19%), 나스닥 24,420.18(+4.14%), 필라델피아 반도체 +8.65%, 엔비디아 137.77달러. 마이크론은 매출 636억 달러·가이던스 680억 달러에도 시간외 4~6% 하락했습니다. 코스피 5,153.66, 원·달러 1,344.8원, 비트코인 4만5,600달러대.</description>
+      <content:encoded><![CDATA[<p>12월 17일 뉴욕 증시는 이틀 연속 급등했습니다. 루트닉 청문회와 H200 수출 상한 언급, AI 인프라 기대에 필라델피아 반도체지수가 8.65% 오른 10,180.03을 기록했고 엔비디아는 11.75% 오른 137.77달러에 마감했습니다. 영란은행은 동결, ECB는 2.75%로 인상했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>다우 48,973.79(+2.21%), S&amp;P500 7,196.60(+3.19%), 나스닥 24,420.18(+4.14%). 엔비디아 137.77달러(+11.75%), AMD 507.18달러(+11.60%), 필라델피아 반도체 +8.65%.</li>
+<li>마이크론은 1분기 매출 636억 달러(+366%), non-GAAP EPS 39.93달러를 냈고 2분기 가이던스는 매출 680억±15억 달러입니다. 정규장 +7.24% 뒤 시간외에서 4~6% 하락했습니다.</li>
+<li>영란은행 4.00% 동결(5대 4), ECB 예금금리 2.75%로 인상. 미 10년물 4.99%(+9bp), WTI 81.51달러(+4.05%), 브렌트 89.66달러(+4.04%), 금 3,734.60달러(+2.6%).</li>
+<li>코스피 5,153.66(+2.26%), 기관 8,375억원 순매수, 외국인 4,830억원 순매도(10거래일째). 원·달러 1,344.8원(−5.2원).</li>
+<li>비트코인 4만5,630달러(+3.7%), 이더리움 1,477달러(+9.3%). 공포탐욕지수 6, 현물 ETF 12월 16일 2억8,163만 달러 순유출.</li>
+</ul>
+<p>오늘은 일본은행 금리 결정(1.50% 인상 유력)과 미국 선물·옵션 동시만기가 겹칩니다.</p>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>데일리 브리핑</category>
+      <category>반도체 랠리</category>
+      <category>마이크론 실적</category>
+      <category>엔비디아</category>
+      <category>코스피</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 18 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-cover.png" type="image/png" length="1899307"/>
+    </item>
     <item>
       <title>말하면서 동시에 듣는다: Gemini Live Duplex 1과 앤트로픽의 170억 달러 칩 조달</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html</link>
