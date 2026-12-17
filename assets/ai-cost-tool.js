@@ -76,8 +76,13 @@
 
   function krw(v) {
     if (!isFinite(v) || v <= 0) return LANG === 'ko' ? '0원' : '₩0';
-    if (LANG !== 'ko') return '₩' + num(Math.round(v));
-    if (v < 10000) return num(Math.round(v)) + '원';
+    if (LANG !== 'ko') {
+      if (v < 1) return '<₩1';
+      return '₩' + num(Math.round(v));
+    }
+    if (v < 1) return '1원 미만';
+    if (v < 1000) return num(Math.round(v)) + '원';
+    if (v < 10000) return num(Math.round(v / 10) * 10) + '원';
     var man = v / 10000;
     if (man < 10000) {
       var shown = man >= 100 ? num(Math.round(man)) : man.toFixed(man < 10 ? 1 : 0);
