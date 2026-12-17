@@ -154,6 +154,9 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
   필터 탭(`.filters`)은 같은 `data-filter` 값으로 목록을 거르고, JS가 없으면 전부 보이게 둔다.
 - **차트는 글 안에 인라인 SVG로 넣는다.** 수치는 본문과 같은 값만 쓰고, 막대 색은 CSS 변수(`--up`, `--down`, `--chart-bar`, `--chart-bar-2`)를 따르게 한다.
 - 언어 전환 링크는 모든 페이지 헤더에 둔다. 한쪽만 고치면 반대편에서 404가 난다.
+- **GA4 측정 코드는 모든 HTML의 `<head>`에 넣는다.** 측정 ID `G-YBQRZ5W8ZC`, `<meta name="viewport">` 바로 다음에 넣는다.
+  한 파일에 측정 ID가 두 번(스크립트 `src`와 `gtag('config', …)`) 나오는 것이 정상이며, 중복 삽입하지 않는다.
+  발행 후 `grep -c "G-YBQRZ5W8ZC" index.html en/index.html posts/*.html en/posts/*.html`로 파일마다 2인지 확인한다.
 - **CSS를 고치면** 모든 HTML의 `style.css?v=YYYYMMDDx` 값을 함께 올린다. (브라우저·CDN 캐시 갱신)
   현재 값: `?v=20261215-3`
 
