@@ -271,7 +271,20 @@
     });
   }
 
+  function updateFills() {
+    [[el.rRange, state.r], [el.iRange, state.i], [el.oRange, state.o], [el.cRange, state.c]].forEach(function (pair) {
+      var rangeEl = pair[0];
+      if (!rangeEl) return;
+      var min = parseFloat(rangeEl.min) || 0;
+      var max = parseFloat(rangeEl.max) || 100;
+      var v = parseFloat(rangeEl.value) || 0;
+      var pct = max > min ? ((v - min) / (max - min)) * 100 : 0;
+      rangeEl.style.setProperty('--fill', Math.max(0, Math.min(100, pct)).toFixed(1) + '%');
+    });
+  }
+
   function render() {
+    updateFills();
     var results = state.m.map(function (key) {
       return key ? costOf(key, state) : null;
     });
