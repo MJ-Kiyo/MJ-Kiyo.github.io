@@ -309,9 +309,10 @@
         return;
       }
       card.hidden = false;
-      card.classList.toggle('is-best', best && res.key === best.key && active.length > 1);
+      var tied = !!(best && active.length > 1 && Math.abs(res.total - best.total) < 0.005);
+      card.classList.toggle('is-best', tied);
       var badge = card.querySelector('.t-best');
-      if (badge) badge.hidden = !(best && res.key === best.key && active.length > 1);
+      if (badge) badge.hidden = !tied;
 
       var vendor = card.querySelector('.t-vendor');
       if (vendor) vendor.textContent = res.model.vendor;
