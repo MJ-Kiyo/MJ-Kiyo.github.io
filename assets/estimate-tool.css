@@ -714,8 +714,13 @@
   width: 100%;
   margin-top: 16px;
   border-collapse: collapse;
+  table-layout: fixed;
   font-size: 11.5px;
 }
+.sheet-table th:nth-child(2), .sheet-table td:nth-child(2) { width: 9%; }
+.sheet-table th:nth-child(3), .sheet-table td:nth-child(3) { width: 9%; }
+.sheet-table th:nth-child(4), .sheet-table td:nth-child(4) { width: 17%; }
+.sheet-table th:nth-child(5), .sheet-table td:nth-child(5) { width: 17%; }
 .sheet-table th {
   padding: 6px 6px 6px 0;
   border-bottom: 1px solid #14202e;
@@ -731,6 +736,7 @@
   padding: 7px 6px 7px 0;
   border-bottom: 1px solid #e6e1d6;
   vertical-align: top;
+  overflow-wrap: break-word;
 }
 .sheet-table th:first-child,
 .sheet-table td:first-child { padding-left: 0; }

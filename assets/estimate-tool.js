@@ -972,7 +972,7 @@
     };
     window.addEventListener('afterprint', restore);
     window.print();
-    setTimeout(restore, 1500);
+    setTimeout(restore, 60000);
   }
 
   /* ── 시작 ─────────────────────────────────────────── */
