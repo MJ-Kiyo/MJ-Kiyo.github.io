@@ -39,14 +39,15 @@
 
   function fmtDateKo(iso) {
     if (!iso) return '';
-    var p = String(iso).split('-');
-    if (p.length !== 3) return iso;
-    return Number(p[0]) + '. ' + Number(p[1]) + '. ' + Number(p[2]) + '.';
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso));
+    if (!m) return String(iso);
+    return Number(m[1]) + '. ' + Number(m[2]) + '. ' + Number(m[3]) + '.';
   }
 
   function dateOf(iso) {
-    var p = String(iso || todayISO()).split('-');
-    var d = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
+    if (!m) return new Date();
+    var d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
     return isNaN(d.getTime()) ? new Date() : d;
   }
 

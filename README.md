@@ -155,7 +155,7 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 - 소상공인 세금·서류 묶음(`tools/biz-calc/`)은 한국 세법이 대상이라 영문판을 두지 않는다. 그래서 이 페이지만 헤더에 언어 전환 링크가 없고, `hreflang` 대신 `canonical`만 둔다. 네 탭(부가세 계산기·3.3% 원천징수·세금계산서 역산·거래명세서)을 한 페이지에서 `role="tab"`으로 전환하며, 계산 기준값은 JS 상단 `LIMIT_SIMPLE`(1억 400만 원)·`LIMIT_EXEMPT`(4,800만 원)·`INDUSTRIES`(업종별 부가가치율)에 모여 있다. 법령이 바뀌면 이 세 곳과 본문 표·FAQ의 조문 표기를 함께 고친다.
 - 웹툴 03의 문서 서식(거래명세서 미리보기·인쇄)은 `estimate-tool.css`의 `sheet-*` 클래스와 `@media print` 규칙을 그대로 재사용한다. 2호의 엔진을 그대로 쓰므로, 인쇄 규칙을 고칠 때는 두 웹툴을 함께 확인한다.
 - 두 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 다섯 개 웹툴 URL, `llms.txt`의 `## Tools` 다섯 줄을 다시 만들 때도 빠뜨리지 않는다.
-- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css`·`biz-calc-tool.js` 값은 `?v=20261217-1`.
+- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css` 값은 `?v=20261217-1`·`biz-calc-tool.js` 값은 `?v=20261217-2`.
 
 ## 지켜야 할 규칙
 
