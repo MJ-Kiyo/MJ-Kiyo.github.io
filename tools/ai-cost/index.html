@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI API 비용 계산기 — GPT·클로드·제미나이 토큰 단가로 월 비용 계산 | 월가 &amp; 코인 데일리</title>
+<meta name="description" content="GPT-6.3 Astra, 클로드 소넷 5.5, 제미나이 4 네온의 공식 토큰 단가로 월 API 비용을 계산합니다. 월 요청 수와 평균 입력·출력 토큰, 프롬프트 캐싱 비율을 넣으면 하루·한 달 비용이 달러와 원화로 바로 나옵니다.">
+<meta name="keywords" content="AI API 비용 계산기, LLM 비용 계산, GPT-6.3 Astra 가격, Claude Sonnet 5.5 가격, Gemini 4 Neon 가격, 토큰 단가, 프롬프트 캐싱, OpenAI API 요금, 앤트로픽 API 요금, 제미나이 API 요금">
+<meta name="author" content="월가 &amp; 코인 데일리">
+<link rel="canonical" href="https://mj-kiyo.github.io/tools/ai-cost/">
+<link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/ai-cost/">
+<link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/ai-cost/">
+<link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/ai-cost/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="월가 &amp; 코인 데일리">
+<meta property="og:title" content="AI API 비용 계산기 — GPT·클로드·제미나이 월 비용 계산">
+<meta property="og:description" content="공식 토큰 단가로 모델 3개를 나란히 비교합니다. 월 요청 수·평균 토큰·프롬프트 캐싱 비율을 넣으면 하루와 한 달 비용을 달러와 원화로 계산합니다.">
+<meta property="og:url" content="https://mj-kiyo.github.io/tools/ai-cost/">
+<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="네이비 배경에 놓인 황동 계산기와 금빛 토큰 더미, 그 위로 흐르는 데이터 곡선">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI API 비용 계산기 — GPT·클로드·제미나이 월 비용 계산">
+<meta name="twitter:description" content="2026년 12월 공식 단가로 모델 3개를 비교합니다. 월 요청 수·입출력 토큰·캐싱 비율을 넣으면 달러와 원화로 바로 계산됩니다.">
+<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314487f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../style.css?v=20261215-3">
+<link rel="stylesheet" href="../../assets/ai-cost-tool.css?v=20261217-1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://mj-kiyo.github.io/tools/ai-cost/#app",
+      "name": "AI API 비용 계산기",
+      "alternateName": "AI API Cost Calculator",
+      "url": "https://mj-kiyo.github.io/tools/ai-cost/",
+      "description": "OpenAI, Anthropic, Google의 공식 토큰 단가로 월간 LLM API 비용을 계산하고 모델 3개를 나란히 비교하는 무료 웹 도구. 프롬프트 캐싱 비율과 배치 API 할인을 반영해 하루·한 달 비용을 달러와 원화로 보여줍니다.",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "LLM cost estimator",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": ["ko-KR", "en"],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "월 요청 수·평균 입력 토큰·평균 출력 토큰으로 월간 API 비용 계산",
+        "프롬프트 캐싱 비율과 배치 API 50% 할인 반영",
+        "OpenAI·Anthropic·Google 모델 3개 동시 비교",
+        "달러(USD)와 원화(KRW) 동시 환산",
+        "사내 문서 요약, 고객 상담 챗봇, 코딩 어시스턴트 프리셋"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "월가 & 코인 데일리",
+        "url": "https://mj-kiyo.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mj-kiyo.github.io/tools/ai-cost/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://mj-kiyo.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "웹툴", "item": "https://mj-kiyo.github.io/tools/ai-cost/" },
+        { "@type": "ListItem", "position": 3, "name": "AI API 비용 계산기", "item": "https://mj-kiyo.github.io/tools/ai-cost/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mj-kiyo.github.io/tools/ai-cost/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "프롬프트 캐싱 비율은 어떻게 넣어야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매 요청마다 반복되는 입력의 비중을 넣습니다. 시스템 프롬프트, 사내 규정집, 요약 대상 문서처럼 요청마다 같은 앞부분이 붙는다면 50~80%가 현실적입니다. 캐시에 맞은 토큰은 입력 단가의 5~10% 수준인 캐시 입력 단가로 계산됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과와 실제 청구서가 다른 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "캐시 쓰기 비용, 이미지·오디오 입력, 검색 그라운딩, 배치·패스트 모드, 세금과 환율 변동은 계산기에 넣지 않았습니다. 캐시 쓰기는 앤트로픽 5분 캐시와 오픈AI 30분 캐시 모두 입력 단가의 1.25배가 따로 붙습니다. 실제 청구액은 각사 콘솔의 사용량 리포트로 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "원화 환산에는 어떤 환율을 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본값은 2026년 12월 17일 기준 1달러 1,354원입니다. 환율 입력칸에서 직접 바꾸면 결과가 즉시 다시 계산되며, 결제 시점의 카드 환율과 수수료는 별도로 붙습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가장 싼 모델을 쓰면 되는 건가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "작업 난이도에 따라 다릅니다. 분류·추출·요약처럼 답이 정해진 일은 Claude Haiku 5.5, GPT-6 Luna, Gemini 4 Hydrogen 같은 저가 모델로 충분한 경우가 많고, 복잡한 추론과 코딩은 상위 모델이 재시도와 검수를 줄여 총비용이 오히려 낮아질 수 있습니다. 같은 업무량을 두 모델에 넣고 결과를 비교해 보는 것이 가장 정확합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../index.html">
+      <span class="brand-mark">월가 &amp; 코인</span>
+      <span class="brand-text">데일리</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="./index.html" aria-current="page">웹툴</a>
+      <a href="../../about.html">소개</a>
+      <a href="../../privacy.html">개인정보처리방침</a>
+      <a class="lang" href="../../en/tools/ai-cost/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="tool-head">
+    <p class="t-eyebrow">무료 웹툴 · 01</p>
+    <h1>AI API 비용 계산기</h1>
+    <p class="lede">GPT·클로드·제미나이를 붙이기 전에, 한 달에 얼마가 나올지 먼저 계산해 보세요. 2026년 12월 17일 각사 공식 문서에서 확인한 토큰 단가를 그대로 넣었고, 프롬프트 캐싱 비율과 배치 할인까지 반영해 달러와 원화로 보여줍니다.</p>
+    <ul class="t-chips">
+      <li>공식 단가 11개 모델</li>
+      <li>모델 3개 동시 비교</li>
+      <li>캐싱·배치 반영</li>
+      <li>가입·설치 없음</li>
+    </ul>
+  </section>
+
+  <section class="t-calc" id="calculator" aria-label="API 비용 계산기">
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">1 · 업무량 넣기</h2>
+        <p class="t-panel-hint">프리셋을 누르면 예시 값이 채워집니다. 직접 고쳐도 됩니다.</p>
+      </div>
+
+      <div class="t-presets" role="group" aria-label="업무 프리셋">
+        <button type="button" class="t-preset" data-preset="docs" aria-pressed="false">사내 문서 요약 에이전트</button>
+        <button type="button" class="t-preset" data-preset="chat" aria-pressed="false">고객 상담 챗봇</button>
+        <button type="button" class="t-preset" data-preset="code" aria-pressed="false">코딩 어시스턴트</button>
+      </div>
+
+      <div class="t-fields" style="margin-top:22px">
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-requests">월 요청 수</label>
+            <span class="t-sub">한 달에 호출하는 횟수</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-requests" value="8000" min="1" max="5000000" step="100" inputmode="numeric">
+            <span class="t-unit">건/월</span>
+          </div>
+          <input type="range" id="rng-requests" min="100" max="200000" step="100" value="8000" aria-label="월 요청 수 조절">
+        </div>
+
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-input">요청당 평균 입력 토큰</label>
+            <span class="t-sub">시스템 프롬프트 + 문서 + 질문</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-input" value="6000" min="1" max="2000000" step="100" inputmode="numeric">
+            <span class="t-unit">토큰</span>
+          </div>
+          <input type="range" id="rng-input" min="100" max="60000" step="100" value="6000" aria-label="요청당 평균 입력 토큰 조절">
+        </div>
+
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-output">요청당 평균 출력 토큰</label>
+            <span class="t-sub">모델이 써 내는 답변 길이</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-output" value="500" min="0" max="200000" step="50" inputmode="numeric">
+            <span class="t-unit">토큰</span>
+          </div>
+          <input type="range" id="rng-output" min="50" max="8000" step="50" value="500" aria-label="요청당 평균 출력 토큰 조절">
+        </div>
+
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-cache">프롬프트 캐싱 비율</label>
+            <span class="t-sub">입력 중 캐시에 맞는 비중</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-cache" value="60" min="0" max="100" step="1" inputmode="numeric">
+            <span class="t-unit">%</span>
+          </div>
+          <input type="range" id="rng-cache" min="0" max="100" step="1" value="60" aria-label="프롬프트 캐싱 비율 조절">
+        </div>
+      </div>
+
+      <div class="t-checkline">
+        <label class="t-check">
+          <input type="checkbox" id="in-batch">
+          <span>배치 API 사용 (건당 50% 할인, 응답은 비동기)</span>
+        </label>
+        <label class="t-check" for="in-fx">
+          <span>환율</span>
+          <span class="t-input" style="padding:0 8px">
+            <input type="number" id="in-fx" value="1354" min="500" max="5000" step="1" inputmode="numeric" style="width:88px">
+            <span class="t-unit">원/$</span>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">2 · 비교할 모델 고르기</h2>
+        <p class="t-panel-hint">같은 업무량을 세 모델에 넣었을 때의 비용을 나란히 계산합니다.</p>
+      </div>
+      <div class="t-models">
+        <div class="t-model">
+          <label class="t-slot" for="model-1">비교 1</label>
+          <select id="model-1"></select>
+        </div>
+        <div class="t-model">
+          <label class="t-slot" for="model-2">비교 2</label>
+          <select id="model-2"></select>
+        </div>
+        <div class="t-model">
+          <label class="t-slot" for="model-3">비교 3</label>
+          <select id="model-3"></select>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">3 · 예상 비용</h2>
+        <p class="t-panel-hint">Standard 단가 · 30일 기준</p>
+      </div>
+
+      <div class="t-results">
+        <article class="t-result" data-slot="1">
+          <span class="t-best" hidden>최저 비용</span>
+          <span class="t-vendor">OpenAI</span>
+          <h3>GPT-6.3 Astra</h3>
+          <p class="t-cost"><span data-k="monthly">$0</span><small>USD / 월</small></p>
+          <p class="t-krw">약 0원</p>
+          <dl class="t-breakdown">
+            <div><dt>하루 비용</dt><dd data-k="daily">–</dd></div>
+            <div><dt>요청 1건당</dt><dd data-k="req">–</dd></div>
+            <div><dt>월 입력 비용</dt><dd data-k="input">–</dd></div>
+            <div><dt>월 출력 비용</dt><dd data-k="output">–</dd></div>
+            <div><dt>월 처리 토큰</dt><dd data-k="tokens">–</dd></div>
+          </dl>
+          <p class="t-save" hidden></p>
+        </article>
+
+        <article class="t-result" data-slot="2">
+          <span class="t-best" hidden>최저 비용</span>
+          <span class="t-vendor">Anthropic</span>
+          <h3>Claude Sonnet 5.5</h3>
+          <p class="t-cost"><span data-k="monthly">$0</span><small>USD / 월</small></p>
+          <p class="t-krw">약 0원</p>
+          <dl class="t-breakdown">
+            <div><dt>하루 비용</dt><dd data-k="daily">–</dd></div>
+            <div><dt>요청 1건당</dt><dd data-k="req">–</dd></div>
+            <div><dt>월 입력 비용</dt><dd data-k="input">–</dd></div>
+            <div><dt>월 출력 비용</dt><dd data-k="output">–</dd></div>
+            <div><dt>월 처리 토큰</dt><dd data-k="tokens">–</dd></div>
+          </dl>
+          <p class="t-save" hidden></p>
+        </article>
+
+        <article class="t-result" data-slot="3">
+          <span class="t-best" hidden>최저 비용</span>
+          <span class="t-vendor">Google</span>
+          <h3>Gemini 4 Neon</h3>
+          <p class="t-cost"><span data-k="monthly">$0</span><small>USD / 월</small></p>
+          <p class="t-krw">약 0원</p>
+          <dl class="t-breakdown">
+            <div><dt>하루 비용</dt><dd data-k="daily">–</dd></div>
+            <div><dt>요청 1건당</dt><dd data-k="req">–</dd></div>
+            <div><dt>월 입력 비용</dt><dd data-k="input">–</dd></div>
+            <div><dt>월 출력 비용</dt><dd data-k="output">–</dd></div>
+            <div><dt>월 처리 토큰</dt><dd data-k="tokens">–</dd></div>
+          </dl>
+          <p class="t-save" hidden></p>
+        </article>
+      </div>
+
+      <div class="t-summary">
+        <p id="calc-summary" style="margin:0">월 요청 <strong>8,000</strong> · 캐싱 <strong>60%</strong></p>
+        <div class="t-actions">
+          <button type="button" class="t-btn" id="copy-link">이 조건 링크 복사</button>
+          <button type="button" class="t-btn" id="reset-calc">처음 값으로</button>
+        </div>
+      </div>
+      <p class="t-msg" id="calc-msg" role="status"></p>
+
+      <noscript>
+        <p class="t-note">이 계산기는 브라우저에서 자바스크립트로 동작합니다. 스크립트를 켜면 모델 3개를 비교할 수 있고, 아래 단가표만으로도 직접 계산할 수 있습니다.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="how-title">
+    <h2 id="how-title">이 계산기로 확인하는 것</h2>
+    <p>모델을 붙이기 전에 가장 자주 틀리는 계산이 “토큰 단가 × 대충 잡은 사용량”입니다. 실제 청구액은 요청 수, 입력과 출력의 비율, 캐시 적중률 세 가지에서 갈립니다. 특히 출력 토큰은 입력의 4~5배 단가라서, 답변을 길게 만드는 기능 하나가 월 비용을 두 배로 만들기도 합니다.</p>
+    <ol class="t-steps">
+      <li><strong>업무량을 먼저 잡습니다.</strong> 하루 몇 건인지 세고 30일을 곱하면 월 요청 수가 나옵니다. 챗봇이면 사용자 수 × 1인당 대화 수, 문서 요약이면 하루 처리 문서 수가 기준입니다.</li>
+      <li><strong>입력과 출력을 나눠 넣습니다.</strong> 입력에는 시스템 프롬프트와 참고 문서가 들어가서 생각보다 큽니다. 출력은 실제 답변 길이로 잡습니다. 국내어 500토큰은 A4 반 장 정도입니다.</li>
+      <li><strong>캐싱 비율로 할인 폭을 봅니다.</strong> 같은 앞부분이 반복되는 업무일수록 캐시 적중률이 높고, 입력 비용이 입력 단가의 5~10%까지 내려갑니다.</li>
+      <li><strong>모델 세 개를 나란히 놓고 고릅니다.</strong> 같은 업무량에서 상위 모델과 저가 모델의 차액이 월 몇 만원인지, 그 차액이 재시도·검수 인건비보다 큰지 비교하면 결정이 쉬워집니다.</li>
+    </ol>
+  </section>
+
+  <section class="t-section" aria-labelledby="price-title">
+    <h2 id="price-title">공식 토큰 단가표 (2026-12-17 확인)</h2>
+    <p>아래는 각사 공식 가격 문서의 Standard 단가를 1M 토큰 기준 달러로 옮긴 것입니다. 계산기는 이 값을 그대로 씁니다.</p>
+
+    <div class="table-scroll t-table">
+      <table>
+        <caption>단위: USD / 100만 토큰. 캐시 쓰기는 앤트로픽 5분 캐시, 오픈AI 30분 캐시 기준.</caption>
+        <thead>
+          <tr>
+            <th scope="col">모델</th>
+            <th scope="col" class="num">입력</th>
+            <th scope="col" class="num">출력</th>
+            <th scope="col" class="num">캐시 입력</th>
+            <th scope="col" class="num">캐시 쓰기</th>
+            <th scope="col">비고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">GPT-6.3 Astra<br><code>gpt-6.3-astra</code></th>
+            <td class="num">$8.00</td>
+            <td class="num">$40.00</td>
+            <td class="num">$0.40</td>
+            <td class="num">$10.00</td>
+            <td>OpenAI 최상위. 272K 초과 시 2배</td>
+          </tr>
+          <tr>
+            <th scope="row">GPT-6.2 Sol<br><code>gpt-6.2-sol</code></th>
+            <td class="num">$2.00</td>
+            <td class="num">$10.00</td>
+            <td class="num">$0.10</td>
+            <td class="num">$2.50</td>
+            <td>272K 초과 시 2배</td>
+          </tr>
+          <tr>
+            <th scope="row">GPT-6.1 Terra<br><code>gpt-6.1-terra</code></th>
+            <td class="num">$1.00</td>
+            <td class="num">$5.00</td>
+            <td class="num">$0.05</td>
+            <td class="num">$1.25</td>
+            <td>272K 초과 시 2배</td>
+          </tr>
+          <tr>
+            <th scope="row">GPT-6 Luna<br><code>gpt-6-luna</code></th>
+            <td class="num">$0.10</td>
+            <td class="num">$0.50</td>
+            <td class="num">$0.01</td>
+            <td class="num">$0.125</td>
+            <td>대량 처리용</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Fable 5.2<br><code>claude-fable-5.2</code></th>
+            <td class="num">$8.00</td>
+            <td class="num">$40.00</td>
+            <td class="num">$0.20</td>
+            <td class="num">$10.00</td>
+            <td>장기 추론·에이전트</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Opus 5.5<br><code>claude-opus-5.5</code></th>
+            <td class="num">$4.00</td>
+            <td class="num">$20.00</td>
+            <td class="num">$0.20</td>
+            <td class="num">$5.00</td>
+            <td>에이전틱 코딩</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Sonnet 5.5<br><code>claude-sonnet-5.5</code></th>
+            <td class="num">$2.00</td>
+            <td class="num">$10.00</td>
+            <td class="num">$0.10</td>
+            <td class="num">$2.50</td>
+            <td>속도와 품질의 균형</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Haiku 5.5<br><code>claude-haiku-5.5</code></th>
+            <td class="num">$0.10</td>
+            <td class="num">$0.50</td>
+            <td class="num">$0.01</td>
+            <td class="num">$0.125</td>
+            <td>프롬프트 100K 초과 시 $0.50 / $2.50</td>
+          </tr>
+          <tr>
+            <th scope="row">Gemini 4 Carbon<br><code>gemini-4-carbon</code></th>
+            <td class="num">$4.00</td>
+            <td class="num">$20.00</td>
+            <td class="num">$0.20</td>
+            <td class="num">없음</td>
+            <td>추론 최상위. 암묵적 캐싱만</td>
+          </tr>
+          <tr>
+            <th scope="row">Gemini 4 Neon<br><code>gemini-4-neon</code></th>
+            <td class="num">$3.00</td>
+            <td class="num">$15.00</td>
+            <td class="num">$0.15</td>
+            <td class="num">없음</td>
+            <td>1M 컨텍스트·범용 상위</td>
+          </tr>
+          <tr>
+            <th scope="row">Gemini 4 Hydrogen<br><code>gemini-4-hydrogen</code></th>
+            <td class="num">$1.50</td>
+            <td class="num">$7.50</td>
+            <td class="num">$0.075</td>
+            <td class="num">없음</td>
+            <td>빠른 일상·에이전트 작업</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="t-note">
+      <p>배치 API는 세 제공사 모두 표준 단가의 50%입니다. 계산기 위쪽의 <strong>배치 API</strong>를 켜면 입력·출력·캐시 단가에 절반이 적용됩니다.</p>
+      <p>구글은 2027년 1월 12일부터 Gemini 4 모델의 캐시 쓰기에 입력 단가의 1.25배를 매깁니다. 그 전까지는 암묵적 캐싱(읽기 95% 할인)만 적용됩니다.</p>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="calc-title">
+    <h2 id="calc-title">계산 방식</h2>
+    <p>캐시에 맞은 입력과 그렇지 않은 입력을 나눠 계산합니다.</p>
+    <ol class="t-steps">
+      <li>월 입력 토큰 = 월 요청 수 × 요청당 입력 토큰</li>
+      <li>캐시 적중 토큰 = 월 입력 토큰 × 캐싱 비율, 나머지는 일반 입력 토큰</li>
+      <li>입력 비용 = 캐시 적중 토큰 × 캐시 입력 단가 + 나머지 입력 토큰 × 입력 단가</li>
+      <li>출력 비용 = 월 요청 수 × 요청당 출력 토큰 × 출력 단가</li>
+      <li>월 비용 = 입력 비용 + 출력 비용, 하루 비용 = 월 비용 ÷ 30, 원화 = 월 비용 × 환율</li>
+    </ol>
+    <div class="t-note">
+      <p>단가는 2026년 12월 17일 각사 공식 문서의 Standard(짧은 컨텍스트) 기준입니다. 오픈AI는 한 요청의 입력이 272,000토큰을 넘으면 Long 단가(2배)가, Claude Haiku 5.5는 프롬프트가 100,000토큰을 넘으면 상위 단가가 자동 적용됩니다.</p>
+      <p>캐시 쓰기 비용, 이미지·오디오 입력, 검색 그라운딩, 패스트 모드, 부가세와 카드 수수료는 반영하지 않았습니다. 실제 결제 금액은 각사 콘솔의 사용량 리포트를 기준으로 확인하세요.</p>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="src-title">
+    <h2 id="src-title">단가 출처</h2>
+    <ul class="t-srcs">
+      <li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener nofollow">OpenAI API Pricing</a> <span>— GPT-6.3 Astra / 6.2 Sol / 6.1 Terra / 6 Luna, Standard·Long·Batch</span></li>
+      <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener nofollow">Claude Platform — Pricing</a> <span>— Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, 캐시 쓰기·읽기</span></li>
+      <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener nofollow">Gemini Developer API Pricing</a> <span>— Gemini 4 Carbon / Neon / Hydrogen, 컨텍스트 캐싱</span></li>
+    </ul>
+    <p style="margin-top:14px;font-size:0.84rem;color:var(--ink-3)">확인일 2026년 12월 17일. 단가와 모델 구성은 각사 사정으로 바뀔 수 있습니다.</p>
+  </section>
+
+  <section class="t-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">자주 묻는 질문</h2>
+    <div class="t-faq">
+      <details>
+        <summary>프롬프트 캐싱 비율은 어떻게 넣어야 하나요?</summary>
+        <p>매 요청마다 반복되는 입력의 비중을 넣습니다. 시스템 프롬프트, 사내 규정집, 요약 대상 문서처럼 요청마다 같은 앞부분이 붙는다면 50~80%가 현실적입니다. 캐시에 맞은 토큰은 입력 단가의 5~10% 수준인 캐시 입력 단가로 계산됩니다.</p>
+      </details>
+      <details>
+        <summary>계산 결과와 실제 청구서가 다른 이유는 무엇인가요?</summary>
+        <p>캐시 쓰기 비용, 이미지·오디오 입력, 검색 그라운딩, 배치·패스트 모드, 세금과 환율 변동은 계산기에 넣지 않았습니다. 캐시 쓰기는 앤트로픽 5분 캐시와 오픈AI 30분 캐시 모두 입력 단가의 1.25배가 따로 붙습니다. 실제 청구액은 각사 콘솔의 사용량 리포트로 확인해야 합니다.</p>
+      </details>
+      <details>
+        <summary>원화 환산에는 어떤 환율을 쓰나요?</summary>
+        <p>기본값은 2026년 12월 17일 기준 1달러 1,354원입니다. 환율 입력칸에서 직접 바꾸면 결과가 즉시 다시 계산되며, 결제 시점의 카드 환율과 수수료는 별도로 붙습니다.</p>
+      </details>
+      <details>
+        <summary>가장 싼 모델을 쓰면 되는 건가요?</summary>
+        <p>작업 난이도에 따라 다릅니다. 분류·추출·요약처럼 답이 정해진 일은 Claude Haiku 5.5, GPT-6 Luna, Gemini 4 Hydrogen 같은 저가 모델로 충분한 경우가 많고, 복잡한 추론과 코딩은 상위 모델이 재시도와 검수를 줄여 총비용이 오히려 낮아질 수 있습니다. 같은 업무량을 두 모델에 넣고 결과를 비교해 보는 것이 가장 정확합니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="t-footnav">
+    <a href="../../index.html">← 월가 &amp; 코인 데일리 홈</a>
+    <a href="../../en/tools/ai-cost/" hreflang="en" lang="en">English version →</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-disclaimer">
+      <strong>단가 정보 유의사항</strong> — 이 계산기의 단가는 2026년 12월 17일 각사 공식 가격 문서에서 확인한 Standard 요율이며, 이후 변경될 수 있습니다. 계산 결과는 예상치로, 실제 청구액은 사용량·캐시 쓰기·부가 기능·환율·세금에 따라 달라집니다. 특정 모델이나 서비스의 구매를 권유하지 않습니다.
+    </p>
+    <div class="footer-bottom">
+      <span>© 2026 월가 &amp; 코인 데일리 (WallSt &amp; Coin Daily)</span>
+      <nav class="footer-links" aria-label="바닥글 메뉴">
+        <a href="./index.html">AI API 비용 계산기</a>
+        <a href="../../about.html">소개 및 편집 원칙</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="https://github.com/MJ-Kiyo/MJ-Kiyo.github.io" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.AI_COST_I18N = {
+  none: '선택 안 함',
+  about: '약',
+  copied: '이 조건의 결과 링크를 복사했습니다.',
+  copyFail: '주소창의 링크를 직접 복사해 주세요.',
+  savedPre: '캐싱 ',
+  savedMid: '% 반영으로 월 입력 비용 ',
+  savedPost: ' 절감',
+  sumRequests: '월 요청',
+  sumTokens: '월 처리 토큰',
+  sumCache: '캐싱',
+  sumFx: '환율',
+  sumBatch: '배치 50% 할인 적용'
+};
+</script>
+<script src="../../assets/ai-cost-tool.js?v=20261217-1" defer></script>
+</body>
+</html>

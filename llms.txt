@@ -11,6 +11,11 @@
 - [개인정보처리방침](https://mj-kiyo.github.io/privacy.html): 수집 항목, 쿠키·광고(Google AdSense) 고지, 이용자 권리.
 - [Privacy Policy](https://mj-kiyo.github.io/en/privacy.html): data collected, cookies and advertising, and user rights.
 
+## Tools
+
+- [AI API 비용 계산기](https://mj-kiyo.github.io/tools/ai-cost/): OpenAI·앤트로픽·구글 11개 모델의 공식 토큰 단가(2026-12-17 확인)로 월 API 비용을 계산하는 무료 도구. 월 요청 수·평균 입력·출력 토큰·프롬프트 캐싱 비율·배치 API 할인을 반영해 모델 3개를 나란히 비교하고, 하루·한 달 비용을 달러와 원화로 보여줍니다. 단가표·계산식·출처 링크를 본문에 그대로 실었습니다.
+- [AI API Cost Calculator](https://mj-kiyo.github.io/en/tools/ai-cost/): the same free estimator in English. Official per-million-token prices for GPT, Claude and Gemini models, a three-model comparison, prompt caching and batch discounts, and daily and monthly cost in USD and KRW.
+
 ## Latest Briefings (KO)
 
 - [2026-12-17 시장: 마이크론 7.9%·필라델피아 반도체 6% 급등, 다우 47,916 회복](https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html): 애플·마이크론 85억 달러 메모리 계약과 미·중 반도체 협력 기대에 다우 47,916.42(+0.43%), S&P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%), 엔비디아 123.28달러. 코스피 5,039.69, 원·달러 1,350.0원, 비트코인 4만4,009달러.

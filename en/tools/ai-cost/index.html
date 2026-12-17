@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI API Cost Calculator — GPT, Claude and Gemini monthly token spend | WallSt &amp; Coin Daily</title>
+<meta name="description" content="Estimate your monthly LLM API bill from official token prices. Enter monthly requests, average input and output tokens and a prompt-caching ratio to compare three models side by side in USD and KRW.">
+<meta name="keywords" content="AI API cost calculator, LLM cost calculator, GPT-6.3 Astra pricing, Claude Sonnet 5.5 pricing, Gemini 4 Neon pricing, token cost, prompt caching, OpenAI API pricing, Anthropic API pricing, Gemini API pricing">
+<meta name="author" content="WallSt &amp; Coin Daily">
+<link rel="canonical" href="https://mj-kiyo.github.io/en/tools/ai-cost/">
+<link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/ai-cost/">
+<link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/ai-cost/">
+<link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/ai-cost/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WallSt &amp; Coin Daily">
+<meta property="og:title" content="AI API Cost Calculator — compare GPT, Claude and Gemini monthly cost">
+<meta property="og:description" content="Compare three models on the same workload using official token prices. Enter requests, tokens and cache hit rate to get daily and monthly cost in USD and KRW.">
+<meta property="og:url" content="https://mj-kiyo.github.io/en/tools/ai-cost/">
+<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="A brass calculator and stacks of gold tokens on navy, with a data curve running across">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI API Cost Calculator — compare GPT, Claude and Gemini monthly cost">
+<meta name="twitter:description" content="Official December 2026 token prices, three models side by side, caching and batch discounts, USD and KRW.">
+<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314487f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../../style.css?v=20261215-3">
+<link rel="stylesheet" href="../../../assets/ai-cost-tool.css?v=20261217-1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://mj-kiyo.github.io/en/tools/ai-cost/#app",
+      "name": "AI API Cost Calculator",
+      "alternateName": "AI API 비용 계산기",
+      "url": "https://mj-kiyo.github.io/en/tools/ai-cost/",
+      "description": "A free web tool that estimates monthly LLM API spend from the official token prices of OpenAI, Anthropic and Google, compares three models on the same workload, applies prompt caching and batch discounts, and shows daily and monthly cost in USD and KRW.",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "LLM cost estimator",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en", "ko-KR"],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Monthly API cost from request volume, average input tokens and average output tokens",
+        "Prompt caching ratio and 50% batch API discount",
+        "Three-model comparison across OpenAI, Anthropic and Google",
+        "Cost in USD and KRW",
+        "Presets for a document-summary agent, a support chatbot and a coding assistant"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "WallSt & Coin Daily",
+        "url": "https://mj-kiyo.github.io/en/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mj-kiyo.github.io/en/tools/ai-cost/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mj-kiyo.github.io/en/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://mj-kiyo.github.io/en/tools/ai-cost/" },
+        { "@type": "ListItem", "position": 3, "name": "AI API Cost Calculator", "item": "https://mj-kiyo.github.io/en/tools/ai-cost/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mj-kiyo.github.io/en/tools/ai-cost/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I enter as the prompt caching ratio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enter the share of input that repeats on every request. When a system prompt, a policy document or the document being summarised sits in front of every call, 50 to 80 percent is realistic. Cached tokens are billed at the cached-input rate, which is roughly 5 to 10 percent of the standard input price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the estimate differ from my actual invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cache writes, image and audio input, search grounding, fast mode, tax and exchange-rate movement are not included. Cache writes cost 1.25x the input rate on both Anthropic's 5-minute cache and OpenAI's 30-minute cache. Check the usage report in each provider's console for the billed amount."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which exchange rate does the KRW figure use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The default is 1,354 won per dollar, the reference rate on 17 December 2026. You can change it in the rate field and the results recalculate instantly. Card rates and foreign transaction fees at payment time are separate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I just pick the cheapest model?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the task. Classification, extraction and summarisation are often good enough on low-cost models such as Claude Haiku 5.5, GPT-6 Luna or Gemini 4 Hydrogen, while complex reasoning and coding can end up cheaper overall on a stronger model because it needs fewer retries and less review. Running the same workload through two models and comparing the output is the most accurate test."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">WallSt</span>
+      <span class="brand-text">&amp; Coin</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="./index.html" aria-current="page">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="../privacy.html">Privacy</a>
+      <a class="lang" href="../../../tools/ai-cost/" hreflang="ko" lang="ko">KR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section class="tool-head">
+    <p class="t-eyebrow">Free tool · 01</p>
+    <h1>AI API Cost Calculator</h1>
+    <p class="lede">Before you wire an LLM into a product, work out what a month of it costs. The prices below come from each provider's own documentation on 17 December 2026, and the calculator applies prompt caching and batch discounts to give you a daily and monthly figure in US dollars and Korean won.</p>
+    <ul class="t-chips">
+      <li>11 models, official prices</li>
+      <li>Three-model comparison</li>
+      <li>Caching and batch</li>
+      <li>No sign-up</li>
+    </ul>
+  </section>
+
+  <section class="t-calc" id="calculator" aria-label="API cost calculator">
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">1 · Your workload</h2>
+        <p class="t-panel-hint">A preset fills in example numbers. Overwrite any of them.</p>
+      </div>
+
+      <div class="t-presets" role="group" aria-label="Workload presets">
+        <button type="button" class="t-preset" data-preset="docs" aria-pressed="false">Document summary agent</button>
+        <button type="button" class="t-preset" data-preset="chat" aria-pressed="false">Support chatbot</button>
+        <button type="button" class="t-preset" data-preset="code" aria-pressed="false">Coding assistant</button>
+      </div>
+
+      <div class="t-fields" style="margin-top:22px">
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-requests">Requests per month</label>
+            <span class="t-sub">How many calls in 30 days</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-requests" value="8000" min="1" max="5000000" step="100" inputmode="numeric">
+            <span class="t-unit">/ mo</span>
+          </div>
+          <input type="range" id="rng-requests" min="100" max="200000" step="100" value="8000" aria-label="Requests per month">
+        </div>
+
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-input">Average input tokens</label>
+            <span class="t-sub">System prompt + document + question</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-input" value="6000" min="1" max="2000000" step="100" inputmode="numeric">
+            <span class="t-unit">tokens</span>
+          </div>
+          <input type="range" id="rng-input" min="100" max="60000" step="100" value="6000" aria-label="Average input tokens per request">
+        </div>
+
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-output">Average output tokens</label>
+            <span class="t-sub">Length of the answer</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-output" value="500" min="0" max="200000" step="50" inputmode="numeric">
+            <span class="t-unit">tokens</span>
+          </div>
+          <input type="range" id="rng-output" min="50" max="8000" step="50" value="500" aria-label="Average output tokens per request">
+        </div>
+
+        <div class="t-field">
+          <div class="t-field-top">
+            <label for="in-cache">Prompt caching ratio</label>
+            <span class="t-sub">Share of input that hits cache</span>
+          </div>
+          <div class="t-input">
+            <input type="number" id="in-cache" value="60" min="0" max="100" step="1" inputmode="numeric">
+            <span class="t-unit">%</span>
+          </div>
+          <input type="range" id="rng-cache" min="0" max="100" step="1" value="60" aria-label="Prompt caching ratio">
+        </div>
+      </div>
+
+      <div class="t-checkline">
+        <label class="t-check">
+          <input type="checkbox" id="in-batch">
+          <span>Batch API (50% off, asynchronous results)</span>
+        </label>
+        <label class="t-check" for="in-fx">
+          <span>Exchange rate</span>
+          <span class="t-input" style="padding:0 8px">
+            <input type="number" id="in-fx" value="1354" min="500" max="5000" step="1" inputmode="numeric" style="width:88px">
+            <span class="t-unit">KRW/$</span>
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">2 · Models to compare</h2>
+        <p class="t-panel-hint">The same workload is priced on all three models.</p>
+      </div>
+      <div class="t-models">
+        <div class="t-model">
+          <label class="t-slot" for="model-1">Compare 1</label>
+          <select id="model-1"></select>
+        </div>
+        <div class="t-model">
+          <label class="t-slot" for="model-2">Compare 2</label>
+          <select id="model-2"></select>
+        </div>
+        <div class="t-model">
+          <label class="t-slot" for="model-3">Compare 3</label>
+          <select id="model-3"></select>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">3 · Estimated cost</h2>
+        <p class="t-panel-hint">Standard rates · 30-day month</p>
+      </div>
+
+      <div class="t-results">
+        <article class="t-result" data-slot="1">
+          <span class="t-best" hidden>Lowest</span>
+          <span class="t-vendor">OpenAI</span>
+          <h3>GPT-6.3 Astra</h3>
+          <p class="t-cost"><span data-k="monthly">$0</span><small>USD / month</small></p>
+          <p class="t-krw">≈ ₩0</p>
+          <dl class="t-breakdown">
+            <div><dt>Per day</dt><dd data-k="daily">–</dd></div>
+            <div><dt>Per request</dt><dd data-k="req">–</dd></div>
+            <div><dt>Input per month</dt><dd data-k="input">–</dd></div>
+            <div><dt>Output per month</dt><dd data-k="output">–</dd></div>
+            <div><dt>Tokens per month</dt><dd data-k="tokens">–</dd></div>
+          </dl>
+          <p class="t-save" hidden></p>
+        </article>
+
+        <article class="t-result" data-slot="2">
+          <span class="t-best" hidden>Lowest</span>
+          <span class="t-vendor">Anthropic</span>
+          <h3>Claude Sonnet 5.5</h3>
+          <p class="t-cost"><span data-k="monthly">$0</span><small>USD / month</small></p>
+          <p class="t-krw">≈ ₩0</p>
+          <dl class="t-breakdown">
+            <div><dt>Per day</dt><dd data-k="daily">–</dd></div>
+            <div><dt>Per request</dt><dd data-k="req">–</dd></div>
+            <div><dt>Input per month</dt><dd data-k="input">–</dd></div>
+            <div><dt>Output per month</dt><dd data-k="output">–</dd></div>
+            <div><dt>Tokens per month</dt><dd data-k="tokens">–</dd></div>
+          </dl>
+          <p class="t-save" hidden></p>
+        </article>
+
+        <article class="t-result" data-slot="3">
+          <span class="t-best" hidden>Lowest</span>
+          <span class="t-vendor">Google</span>
+          <h3>Gemini 4 Neon</h3>
+          <p class="t-cost"><span data-k="monthly">$0</span><small>USD / month</small></p>
+          <p class="t-krw">≈ ₩0</p>
+          <dl class="t-breakdown">
+            <div><dt>Per day</dt><dd data-k="daily">–</dd></div>
+            <div><dt>Per request</dt><dd data-k="req">–</dd></div>
+            <div><dt>Input per month</dt><dd data-k="input">–</dd></div>
+            <div><dt>Output per month</dt><dd data-k="output">–</dd></div>
+            <div><dt>Tokens per month</dt><dd data-k="tokens">–</dd></div>
+          </dl>
+          <p class="t-save" hidden></p>
+        </article>
+      </div>
+
+      <div class="t-summary">
+        <p id="calc-summary" style="margin:0">Monthly requests <strong>8,000</strong> · caching <strong>60%</strong></p>
+        <div class="t-actions">
+          <button type="button" class="t-btn" id="copy-link">Copy link to this scenario</button>
+          <button type="button" class="t-btn" id="reset-calc">Reset</button>
+        </div>
+      </div>
+      <p class="t-msg" id="calc-msg" role="status"></p>
+
+      <noscript>
+        <p class="t-note">This calculator runs in the browser with JavaScript. With scripts on you can compare three models; the price table below is enough to do the arithmetic by hand.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="how-title">
+    <h2 id="how-title">What this calculator tells you</h2>
+    <p>The usual mistake is multiplying a token price by a guessed volume. The real bill turns on three things: how many requests you send, the split between input and output, and how much of the input is cached. Output tokens cost four to five times input tokens, so a single feature that makes answers longer can double the monthly bill.</p>
+    <ol class="t-steps">
+      <li><strong>Count the workload first.</strong> Requests per day times 30 gives the monthly figure. For a chatbot that is users times conversations per user; for summarisation it is documents per day.</li>
+      <li><strong>Separate input from output.</strong> Input carries the system prompt and reference documents, so it is larger than people expect. Put in the real answer length for output; 500 tokens is about half a page of English.</li>
+      <li><strong>Use caching to see the discount.</strong> The more a workload repeats the same prefix, the higher the hit rate, and input cost falls to 5–10 percent of the standard rate.</li>
+      <li><strong>Put three models side by side.</strong> Compare what the gap between a flagship and a cheap model costs per month against the retries and review time the cheaper model adds.</li>
+    </ol>
+  </section>
+
+  <section class="t-section" aria-labelledby="price-title">
+    <h2 id="price-title">Official token prices (checked 17 December 2026)</h2>
+    <p>These are the standard rates from each provider's pricing documentation, in US dollars per million tokens. The calculator uses exactly these numbers.</p>
+
+    <div class="table-scroll t-table">
+      <table>
+        <caption>USD per 1M tokens. Cache writes are Anthropic's 5-minute cache and OpenAI's 30-minute cache.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Model</th>
+            <th scope="col" class="num">Input</th>
+            <th scope="col" class="num">Output</th>
+            <th scope="col" class="num">Cached input</th>
+            <th scope="col" class="num">Cache write</th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">GPT-6.3 Astra<br><code>gpt-6.3-astra</code></th>
+            <td class="num">$8.00</td>
+            <td class="num">$40.00</td>
+            <td class="num">$0.40</td>
+            <td class="num">$10.00</td>
+            <td>OpenAI flagship; 2x above 272K input</td>
+          </tr>
+          <tr>
+            <th scope="row">GPT-6.2 Sol<br><code>gpt-6.2-sol</code></th>
+            <td class="num">$2.00</td>
+            <td class="num">$10.00</td>
+            <td class="num">$0.10</td>
+            <td class="num">$2.50</td>
+            <td>2x above 272K input</td>
+          </tr>
+          <tr>
+            <th scope="row">GPT-6.1 Terra<br><code>gpt-6.1-terra</code></th>
+            <td class="num">$1.00</td>
+            <td class="num">$5.00</td>
+            <td class="num">$0.05</td>
+            <td class="num">$1.25</td>
+            <td>2x above 272K input</td>
+          </tr>
+          <tr>
+            <th scope="row">GPT-6 Luna<br><code>gpt-6-luna</code></th>
+            <td class="num">$0.10</td>
+            <td class="num">$0.50</td>
+            <td class="num">$0.01</td>
+            <td class="num">$0.125</td>
+            <td>High-volume work</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Fable 5.2<br><code>claude-fable-5.2</code></th>
+            <td class="num">$8.00</td>
+            <td class="num">$40.00</td>
+            <td class="num">$0.20</td>
+            <td class="num">$10.00</td>
+            <td>Long-horizon reasoning and agents</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Opus 5.5<br><code>claude-opus-5.5</code></th>
+            <td class="num">$4.00</td>
+            <td class="num">$20.00</td>
+            <td class="num">$0.20</td>
+            <td class="num">$5.00</td>
+            <td>Agentic coding and knowledge work</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Sonnet 5.5<br><code>claude-sonnet-5.5</code></th>
+            <td class="num">$2.00</td>
+            <td class="num">$10.00</td>
+            <td class="num">$0.10</td>
+            <td class="num">$2.50</td>
+            <td>Speed and quality balance</td>
+          </tr>
+          <tr>
+            <th scope="row">Claude Haiku 5.5<br><code>claude-haiku-5.5</code></th>
+            <td class="num">$0.10</td>
+            <td class="num">$0.50</td>
+            <td class="num">$0.01</td>
+            <td class="num">$0.125</td>
+            <td>Above 100K prompt: $0.50 / $2.50</td>
+          </tr>
+          <tr>
+            <th scope="row">Gemini 4 Carbon<br><code>gemini-4-carbon</code></th>
+            <td class="num">$4.00</td>
+            <td class="num">$20.00</td>
+            <td class="num">$0.20</td>
+            <td class="num">None</td>
+            <td>Top reasoning; implicit caching only</td>
+          </tr>
+          <tr>
+            <th scope="row">Gemini 4 Neon<br><code>gemini-4-neon</code></th>
+            <td class="num">$3.00</td>
+            <td class="num">$15.00</td>
+            <td class="num">$0.15</td>
+            <td class="num">None</td>
+            <td>1M context, general flagship tier</td>
+          </tr>
+          <tr>
+            <th scope="row">Gemini 4 Hydrogen<br><code>gemini-4-hydrogen</code></th>
+            <td class="num">$1.50</td>
+            <td class="num">$7.50</td>
+            <td class="num">$0.075</td>
+            <td class="num">None</td>
+            <td>Fast everyday and agent work</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="t-note">
+      <p>The Batch API costs 50 percent of standard rates at all three providers. Turn on <strong>Batch API</strong> above and input, output and cached rates are halved.</p>
+      <p>From 12 January 2027 Google will charge 1.25x the input rate for cache writes on Gemini 4 models. Until then only implicit caching applies, at a 95 percent read discount.</p>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="calc-title">
+    <h2 id="calc-title">How the numbers are calculated</h2>
+    <p>Cached and uncached input are priced separately.</p>
+    <ol class="t-steps">
+      <li>Monthly input tokens = requests × average input tokens</li>
+      <li>Cached tokens = monthly input × caching ratio; the rest is fresh input</li>
+      <li>Input cost = cached tokens × cached rate + fresh tokens × input rate</li>
+      <li>Output cost = requests × average output tokens × output rate</li>
+      <li>Monthly cost = input + output; daily = monthly ÷ 30; KRW = monthly × exchange rate</li>
+    </ol>
+    <div class="t-note">
+      <p>Rates are the Standard (short context) prices published by each provider on 17 December 2026. OpenAI applies Long rates (2x) when a single request carries more than 272,000 input tokens, and Claude Haiku 5.5 switches to its higher tier above a 100,000-token prompt; the calculator handles both.</p>
+      <p>Cache writes, image and audio input, search grounding, fast mode, VAT and card fees are not included. Check each provider's console for the billed amount.</p>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="src-title">
+    <h2 id="src-title">Sources</h2>
+    <ul class="t-srcs">
+      <li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener nofollow">OpenAI API Pricing</a> <span>— GPT-6.3 Astra / 6.2 Sol / 6.1 Terra / 6 Luna, Standard, Long and Batch</span></li>
+      <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener nofollow">Claude Platform — Pricing</a> <span>— Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5, cache write and read rates</span></li>
+      <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener nofollow">Gemini Developer API Pricing</a> <span>— Gemini 4 Carbon / Neon / Hydrogen, context caching</span></li>
+    </ul>
+    <p style="margin-top:14px;font-size:0.84rem;color:var(--ink-3)">Checked 17 December 2026. Prices and model line-ups change.</p>
+  </section>
+
+  <section class="t-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <div class="t-faq">
+      <details>
+        <summary>What should I enter as the prompt caching ratio?</summary>
+        <p>Enter the share of input that repeats on every request. When a system prompt, a policy document or the document being summarised sits in front of every call, 50 to 80 percent is realistic. Cached tokens are billed at the cached-input rate, which is roughly 5 to 10 percent of the standard input price.</p>
+      </details>
+      <details>
+        <summary>Why does the estimate differ from my actual invoice?</summary>
+        <p>Cache writes, image and audio input, search grounding, fast mode, tax and exchange-rate movement are not included. Cache writes cost 1.25x the input rate on both Anthropic's 5-minute cache and OpenAI's 30-minute cache. Check the usage report in each provider's console for the billed amount.</p>
+      </details>
+      <details>
+        <summary>Which exchange rate does the KRW figure use?</summary>
+        <p>The default is 1,354 won per dollar, the reference rate on 17 December 2026. You can change it in the rate field and the results recalculate instantly. Card rates and foreign transaction fees at payment time are separate.</p>
+      </details>
+      <details>
+        <summary>Should I just pick the cheapest model?</summary>
+        <p>It depends on the task. Classification, extraction and summarisation are often good enough on low-cost models such as Claude Haiku 5.5, GPT-6 Luna or Gemini 4 Hydrogen, while complex reasoning and coding can end up cheaper overall on a stronger model because it needs fewer retries and less review. Running the same workload through two models and comparing the output is the most accurate test.</p>
+      </details>
+    </div>
+  </section>
+
+  <div class="t-footnav">
+    <a href="../index.html">← WallSt &amp; Coin Daily home</a>
+    <a href="../../../tools/ai-cost/" hreflang="ko" lang="ko">한국어판 →</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-disclaimer">
+      <strong>About these prices</strong> — every rate here comes from the providers' own pricing pages on 17 December 2026 and may change. Results are estimates; the invoice depends on actual usage, cache writes, add-on features, exchange rates and tax. Nothing here is a recommendation to buy a particular model or service.
+    </p>
+    <div class="footer-bottom">
+      <span>© 2026 WallSt &amp; Coin Daily</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="./index.html">AI API Cost Calculator</a>
+        <a href="../about.html">About &amp; editorial policy</a>
+        <a href="../privacy.html">Privacy policy</a>
+        <a href="https://github.com/MJ-Kiyo/MJ-Kiyo.github.io" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.AI_COST_I18N = {
+  none: 'None',
+  about: '≈',
+  copied: 'Link to this scenario copied.',
+  copyFail: 'Copy the address from the address bar instead.',
+  savedPre: 'Caching at ',
+  savedMid: '% saves ',
+  savedPost: ' of input cost per month',
+  sumRequests: 'Monthly requests',
+  sumTokens: 'Tokens per month',
+  sumCache: 'caching',
+  sumFx: 'rate',
+  sumBatch: 'batch 50% applied'
+};
+</script>
+<script src="../../../assets/ai-cost-tool.js?v=20261217-1" defer></script>
+</body>
+</html>

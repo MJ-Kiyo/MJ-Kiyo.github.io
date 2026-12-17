@@ -18,8 +18,11 @@ en/index.html                               영문 홈
 en/about.html                               영문 소개 및 편집 원칙
 en/privacy.html                             영문 개인정보처리방침
 en/posts/YYYY-MM-DD-<slug>.html             개별 글 (영문) — 한국어판과 같은 파일명
+tools/ai-cost/index.html                    웹툴 01 — AI API 비용 계산기 (한국어)
+en/tools/ai-cost/index.html                 웹툴 01 — AI API Cost Calculator (영문)
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
+assets/ai-cost-tool.css, ai-cost-tool.js    웹툴 전용 스타일·계산 로직 (단가표는 JS 상단 MODELS에 한곳에 모여 있다)
 assets/images/                              글 커버·삽화 (16:9) — YYYY-MM-DD-cover.png(월가·코인), YYYY-MM-DD-ai-cover.png(AI 브리핑), logo-512.png은 구조화 데이터 publisher 로고
 feed.xml                                    RSS 2.0 피드 (한국어)
 en/feed.xml                                 RSS 2.0 피드 (영문)
