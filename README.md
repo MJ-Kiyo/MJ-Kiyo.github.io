@@ -20,9 +20,12 @@ en/privacy.html                             영문 개인정보처리방침
 en/posts/YYYY-MM-DD-<slug>.html             개별 글 (영문) — 한국어판과 같은 파일명
 tools/ai-cost/index.html                    웹툴 01 — AI API 비용 계산기 (한국어)
 en/tools/ai-cost/index.html                 웹툴 01 — AI API Cost Calculator (영문)
+tools/estimate/index.html                   웹툴 02 — 견적서·인보이스 생성기 (한국어)
+en/tools/estimate/index.html                웹툴 02 — Estimate & Invoice Generator (영문)
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
-assets/ai-cost-tool.css, ai-cost-tool.js    웹툴 전용 스타일·계산 로직 (단가표는 JS 상단 MODELS에 한곳에 모여 있다)
+assets/ai-cost-tool.css, ai-cost-tool.js    웹툴 01 전용 스타일·계산 로직 (단가표는 JS 상단 MODELS에 한곳에 모여 있다)
+assets/estimate-tool.css, estimate-tool.js  웹툴 02 전용 스타일·계산 로직 (업종 프리셋·문구는 JS 상단 PRESETS·TXT에 모여 있다)
 assets/images/                              글 커버·삽화 (16:9) — YYYY-MM-DD-cover.png(월가·코인), YYYY-MM-DD-ai-cover.png(AI 브리핑), logo-512.png은 구조화 데이터 publisher 로고
 feed.xml                                    RSS 2.0 피드 (한국어)
 en/feed.xml                                 RSS 2.0 피드 (영문)
@@ -135,6 +138,19 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 - 네이버 서치어드바이저 → 사이트 `https://mj-kiyo.github.io/` 등록 → RSS 제출에 `feed.xml`
 - 구글 서치콘솔 → `sitemap.xml` 제출 (RSS는 보조)
 - Feedly 등 리더에 `https://mj-kiyo.github.io/feed.xml`, `…/en/feed.xml` 추가
+
+## 웹툴 (tools/)
+
+무료 웹툴 두 개를 운영한다. 둘 다 백엔드 없는 정적 파일이고, 홈의 `#tools` 섹션과 내비게이션 ‘웹툴’(`./index.html#tools`)에서 연결된다.
+
+| 웹툴 | 한국어 | 영문 | 전용 자산 |
+| --- | --- | --- | --- |
+| 01 AI API 비용 계산기 | `tools/ai-cost/` | `en/tools/ai-cost/` | `assets/ai-cost-tool.css`·`.js` |
+| 02 견적서·인보이스 생성기 | `tools/estimate/` | `en/tools/estimate/` | `assets/estimate-tool.css`·`.js` |
+
+- 견적서·인보이스 생성기는 한 쌍의 HTML(`tools/estimate/`, `en/tools/estimate/`)이 같은 `assets/estimate-tool.js`·`.css`를 쓰고, 페이지마다 `<script>window.ESTIMATE_I18N = { lang: 'ko' | 'en' }</script>`로 언어만 바꿔 준다. 문서 종류별 표기는 JS의 `DOCS`, 화면 문구는 `TXT`, 업종 프리셋은 `PRESETS`에 모여 있으니 문구·샘플 단가를 고칠 때는 그 세 곳만 손보면 된다.
+- 두 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 네 개 웹툴 URL, `llms.txt`의 `## Tools` 네 줄을 다시 만들 때도 빠뜨리지 않는다.
+- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`.
 
 ## 지켜야 할 규칙
 
