@@ -1,0 +1,485 @@
+/* 소상공인 세금·서류 묶음 — 도구 전용 스타일
+   t-* 클래스와 문서 서식(sheet-*)은 estimate-tool.css를 그대로 쓰고,
+   여기서는 탭·계산 결과·거래명세서에 필요한 것만 더합니다. */
+
+/* ── 탭 ───────────────────────────────────────────── */
+
+.b-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: clamp(20px, 3vw, 28px);
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.b-tabs [role="tab"] {
+  flex: 1 1 170px;
+  display: block;
+  padding: 12px 14px 11px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--ink-2);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.b-tabs [role="tab"]:last-child { border-right: 0; }
+.b-tabs [role="tab"]:hover { background: var(--gold-soft); }
+.b-tabs [role="tab"]:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+
+.b-tab-no {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+.b-tab-name {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.b-tab-desc {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--ink-3);
+}
+
+.b-tabs [role="tab"][aria-selected="true"] {
+  background: var(--navy);
+  color: #f1eee7;
+  border-bottom-color: var(--gold);
+}
+.b-tabs [role="tab"][aria-selected="true"] .b-tab-no { color: var(--gold); }
+.b-tabs [role="tab"][aria-selected="true"] .b-tab-desc { color: rgba(241, 238, 231, 0.66); }
+
+.b-tabnote {
+  margin: 12px 2px 0;
+  font-size: 0.76rem;
+  line-height: 1.65;
+  color: var(--ink-3);
+}
+.b-tabnote strong { color: var(--ink-2); font-weight: 600; }
+
+.t-mode[hidden] { display: none !important; }
+.t-mode { margin-top: 16px; }
+
+/* 탭마다 있는 인쇄 버튼 줄 */
+.b-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.b-actions .b-actions-hint {
+  margin: 0 0 0 auto;
+  font-size: 0.75rem;
+  color: var(--ink-3);
+}
+
+/* ── 비교 결과 ─────────────────────────────────────── */
+
+.b-cmp-head { margin-bottom: 10px; }
+
+.b-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border: 1px solid var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold-ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+.b-badge--muted {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink-3);
+  font-weight: 600;
+}
+
+.b-cmp {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+.b-cmp-caption {
+  caption-side: top;
+  padding-bottom: 8px;
+  text-align: left;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--ink-3);
+}
+.b-cmp thead th {
+  padding: 0 0 7px;
+  border-bottom: 1px solid var(--line-strong);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  text-align: right;
+}
+.b-cmp thead th:first-child { text-align: left; }
+.b-cmp tbody th,
+.b-cmp tbody td {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: baseline;
+}
+.b-cmp tbody th {
+  font-weight: 500;
+  color: var(--ink-3);
+  text-align: left;
+}
+.b-cmp td {
+  text-align: right;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink-2);
+}
+.b-cmp .is-key th {
+  color: var(--ink);
+  font-weight: 700;
+}
+.b-cmp .is-key td {
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.b-cmp-note {
+  margin: 10px 0 0;
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: var(--ink-3);
+}
+.b-small {
+  font-size: 0.72rem;
+  color: var(--ink-3);
+}
+
+/* ── 계산 결과 시트 공통 ───────────────────────────── */
+
+.b-sheet-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 13px;
+  border-bottom: 1.5px solid #14202e;
+}
+.b-sheet-kicker {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a6a32;
+}
+.b-sheet-title {
+  margin-top: 3px;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: #14202e;
+}
+
+.b-sheet-dl {
+  display: grid;
+  gap: 6px;
+  margin: 15px 0 0;
+  font-size: 11.5px;
+}
+.b-sheet-dl > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ece7db;
+}
+.b-sheet-dl dt { margin: 0; color: #5a6572; }
+.b-sheet-dl dd { margin: 0; color: #24303e; font-variant-numeric: tabular-nums; }
+.b-sheet-dl .is-key {
+  margin-top: 3px;
+  padding-top: 8px;
+  border-top: 1.5px solid #14202e;
+  border-bottom: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+.b-sheet-dl .is-key dt,
+.b-sheet-dl .is-key dd { color: #14202e; font-weight: 700; }
+
+.b-sheet-foot {
+  margin: 12px 0 0;
+  font-size: 9.8px;
+  line-height: 1.6;
+  color: #6b6875;
+  word-break: keep-all;
+}
+.b-sheet-foot strong { color: #14202e; }
+
+/* ── 거래명세서 2단 당사자 블록 ────────────────────── */
+
+.st-parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 14px;
+  border: 1px solid #cfc8b8;
+}
+.st-party {
+  min-width: 0;
+  padding: 10px 12px 11px;
+}
+.st-party + .st-party { border-left: 1px solid #cfc8b8; }
+.st-party-name {
+  margin-bottom: 5px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #14202e;
+  overflow-wrap: anywhere;
+}
+.st-party dl {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+  font-size: 10.2px;
+  line-height: 1.45;
+}
+.st-party dl > div { display: flex; gap: 7px; }
+.st-party dt {
+  flex: none;
+  width: 46px;
+  margin: 0;
+  color: #8a8f99;
+}
+.st-party dd {
+  margin: 0;
+  color: #3a4654;
+  overflow-wrap: anywhere;
+}
+
+.sheet-table--stmt th:nth-child(1),
+.sheet-table--stmt td:nth-child(1) { width: 33%; }
+.sheet-table--stmt th:nth-child(2),
+.sheet-table--stmt td:nth-child(2) { width: 13%; }
+.sheet-table--stmt th:nth-child(3),
+.sheet-table--stmt td:nth-child(3) { width: 8%; }
+.sheet-table--stmt th:nth-child(4),
+.sheet-table--stmt td:nth-child(4) { width: 15%; }
+.sheet-table--stmt th:nth-child(5),
+.sheet-table--stmt td:nth-child(5) { width: 16%; }
+.sheet-table--stmt th:nth-child(6),
+.sheet-table--stmt td:nth-child(6) { width: 15%; }
+.sheet-table--stmt .st-empty {
+  padding: 16px 0;
+  color: #7a8492;
+  text-align: center;
+}
+
+.sheet-table--cmp { margin-top: 14px; }
+.sheet-table--cmp th:nth-child(1),
+.sheet-table--cmp td:nth-child(1) { width: 40%; }
+.sheet-table--cmp th:nth-child(2),
+.sheet-table--cmp td:nth-child(2) { width: 30%; }
+.sheet-table--cmp th:nth-child(3),
+.sheet-table--cmp td:nth-child(3) { width: 30%; }
+
+.st-sign {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 20px;
+  padding-top: 11px;
+  border-top: 1px dashed #cfc8b8;
+  font-size: 10px;
+  color: #7a8492;
+}
+.st-sign-line {
+  flex: 0 0 200px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #9a9484;
+  text-align: center;
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+}
+
+/* ── 거래명세서 품목 입력 ──────────────────────────── */
+
+.b-items {
+  display: grid;
+  gap: 10px;
+}
+
+.b-item {
+  padding: 11px 12px 12px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.b-item-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.b-item-desc,
+.b-item-spec {
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+.b-item-desc { flex: 1 1 auto; }
+.b-item-spec { flex: 0 1 120px; }
+.b-item-desc:focus,
+.b-item-spec:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(184, 147, 82, 0.16);
+}
+.b-item-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.1fr 1.05fr 1.05fr;
+  gap: 8px;
+  align-items: end;
+}
+.b-item-grid label {
+  display: block;
+  min-width: 0;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+}
+.b-item-grid input {
+  width: 100%;
+  margin-top: 3px;
+  padding: 7px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.b-item-grid input::-webkit-outer-spin-button,
+.b-item-grid input::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+.b-item-grid input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(184, 147, 82, 0.16);
+}
+.b-item-amt {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-width: 0;
+  margin: 0;
+  text-align: right;
+}
+.b-item-amt span {
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+}
+.b-item-amt b {
+  display: block;
+  margin-top: 3px;
+  padding: 7px 2px;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.b-items-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 11px;
+}
+
+/* ── 모드 안내 목록 ───────────────────────────────── */
+
+.b-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 14px;
+  font-size: 0.85rem;
+}
+.b-links a {
+  color: var(--gold-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ── 반응형 ───────────────────────────────────────── */
+
+@media (max-width: 620px) {
+  .b-tabs [role="tab"] { flex: 1 1 50%; border-bottom: 1px solid var(--line); }
+  .b-tabs [role="tab"]:nth-child(2n) { border-right: 0; }
+  .b-tab-desc { display: none; }
+  .b-item-spec { flex: 0 1 84px; }
+  .b-item-grid { grid-template-columns: 1fr 1fr; }
+  .b-item-amt { text-align: left; }
+  .b-item-amt b { text-align: left; }
+  .st-parties { grid-template-columns: 1fr; }
+  .st-party + .st-party { border-left: 0; border-top: 1px solid #cfc8b8; }
+  .b-actions .b-actions-hint { margin-left: 0; }
+}
+
+/* ── 인쇄 · PDF 저장 ──────────────────────────────── */
+
+@media print {
+  .b-tabs,
+  .b-tabnote,
+  .b-actions,
+  .b-links,
+  .b-cmp-caption,
+  .b-cmp-note { display: none !important; }
+
+  .st-parties { border: 1px solid #9a9484; }
+  .st-party + .st-party { border-left: 1px solid #9a9484; }
+  .st-party-name,
+  .st-party dt,
+  .st-party dd,
+  .b-sheet-title,
+  .b-sheet-dl .is-key dt,
+  .b-sheet-dl .is-key dd { color: #000; }
+  .st-sign { page-break-inside: avoid; }
+  .sheet-totals dl { width: min(100%, 340px); }
+}

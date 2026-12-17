@@ -22,10 +22,12 @@ tools/ai-cost/index.html                    웹툴 01 — AI API 비용 계산�
 en/tools/ai-cost/index.html                 웹툴 01 — AI API Cost Calculator (영문)
 tools/estimate/index.html                   웹툴 02 — 견적서·인보이스 생성기 (한국어)
 en/tools/estimate/index.html                웹툴 02 — Estimate & Invoice Generator (영문)
+tools/biz-calc/index.html                   웹툴 03 — 소상공인 세금·서류 묶음 (한국어 전용, 영문판 없음)
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
 assets/ai-cost-tool.css, ai-cost-tool.js    웹툴 01 전용 스타일·계산 로직 (단가표는 JS 상단 MODELS에 한곳에 모여 있다)
 assets/estimate-tool.css, estimate-tool.js  웹툴 02 전용 스타일·계산 로직 (업종 프리셋·문구는 JS 상단 PRESETS·TXT에 모여 있다)
+assets/biz-calc-tool.css, biz-calc-tool.js  웹툴 03 전용 스타일·계산 로직 (기준금액·부가가치율은 JS 상단 LIMIT_SIMPLE·LIMIT_EXEMPT·INDUSTRIES에 모여 있다. 문서 서식·인쇄 CSS는 estimate-tool.css를 그대로 쓴다)
 assets/images/                              글 커버·삽화 (16:9) — YYYY-MM-DD-cover.png(월가·코인), YYYY-MM-DD-ai-cover.png(AI 브리핑), logo-512.png은 구조화 데이터 publisher 로고
 feed.xml                                    RSS 2.0 피드 (한국어)
 en/feed.xml                                 RSS 2.0 피드 (영문)
@@ -141,16 +143,19 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 
 ## 웹툴 (tools/)
 
-무료 웹툴 두 개를 운영한다. 둘 다 백엔드 없는 정적 파일이고, 홈의 `#tools` 섹션과 내비게이션 ‘웹툴’(`./index.html#tools`)에서 연결된다.
+무료 웹툴 세 개를 운영한다. 모두 백엔드 없는 정적 파일이고, 홈의 `#tools` 섹션과 내비게이션 ‘웹툴’(`./index.html#tools`)에서 연결된다.
 
 | 웹툴 | 한국어 | 영문 | 전용 자산 |
 | --- | --- | --- | --- |
 | 01 AI API 비용 계산기 | `tools/ai-cost/` | `en/tools/ai-cost/` | `assets/ai-cost-tool.css`·`.js` |
 | 02 견적서·인보이스 생성기 | `tools/estimate/` | `en/tools/estimate/` | `assets/estimate-tool.css`·`.js` |
+| 03 소상공인 세금·서류 묶음 | `tools/biz-calc/` | 없음(한국 세법 전용) | `assets/biz-calc-tool.css`·`.js` + `estimate-tool.css` |
 
 - 견적서·인보이스 생성기는 한 쌍의 HTML(`tools/estimate/`, `en/tools/estimate/`)이 같은 `assets/estimate-tool.js`·`.css`를 쓰고, 페이지마다 `<script>window.ESTIMATE_I18N = { lang: 'ko' | 'en' }</script>`로 언어만 바꿔 준다. 문서 종류별 표기는 JS의 `DOCS`, 화면 문구는 `TXT`, 업종 프리셋은 `PRESETS`에 모여 있으니 문구·샘플 단가를 고칠 때는 그 세 곳만 손보면 된다.
-- 두 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 네 개 웹툴 URL, `llms.txt`의 `## Tools` 네 줄을 다시 만들 때도 빠뜨리지 않는다.
-- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`.
+- 소상공인 세금·서류 묶음(`tools/biz-calc/`)은 한국 세법이 대상이라 영문판을 두지 않는다. 그래서 이 페이지만 헤더에 언어 전환 링크가 없고, `hreflang` 대신 `canonical`만 둔다. 네 탭(부가세 계산기·3.3% 원천징수·세금계산서 역산·거래명세서)을 한 페이지에서 `role="tab"`으로 전환하며, 계산 기준값은 JS 상단 `LIMIT_SIMPLE`(1억 400만 원)·`LIMIT_EXEMPT`(4,800만 원)·`INDUSTRIES`(업종별 부가가치율)에 모여 있다. 법령이 바뀌면 이 세 곳과 본문 표·FAQ의 조문 표기를 함께 고친다.
+- 웹툴 03의 문서 서식(거래명세서 미리보기·인쇄)은 `estimate-tool.css`의 `sheet-*` 클래스와 `@media print` 규칙을 그대로 재사용한다. 2호의 엔진을 그대로 쓰므로, 인쇄 규칙을 고칠 때는 두 웹툴을 함께 확인한다.
+- 두 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 다섯 개 웹툴 URL, `llms.txt`의 `## Tools` 다섯 줄을 다시 만들 때도 빠뜨리지 않는다.
+- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css`·`biz-calc-tool.js` 값은 `?v=20261217-1`.
 
 ## 지켜야 할 규칙
 
