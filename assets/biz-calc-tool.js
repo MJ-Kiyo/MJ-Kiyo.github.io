@@ -730,7 +730,11 @@
 
     var hash = (location.hash || '').replace('#', '');
     var savedTab = read(KEY_TAB, 'vat');
-    setTab(TABS.indexOf(hash) >= 0 ? hash : (TABS.indexOf(savedTab) >= 0 ? savedTab : 'vat'), true);
+    var pageDefaultTab = window.BIZ_CALC_DEFAULT_TAB || document.documentElement.getAttribute('data-default-tab') || '';
+    var initialTab = TABS.indexOf(hash) >= 0 ? hash
+      : (TABS.indexOf(pageDefaultTab) >= 0 ? pageDefaultTab
+      : (TABS.indexOf(savedTab) >= 0 ? savedTab : 'vat'));
+    setTab(initialTab, true);
 
     refreshVat('net');
     refreshWithholding('gross');

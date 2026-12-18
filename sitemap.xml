@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://mj-kiyo.github.io/en/tools/estimate/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/estimate/"/>
@@ -55,12 +55,100 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/estimate/"/>
   </url>
   <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/roofing/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/roofing/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/hvac/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/hvac/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/plumbing/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/plumbing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/plumbing/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/painting/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/painting/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/electrical/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/electrical/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/electrical/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/landscaping/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/landscaping/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/cleaning/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/cleaning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/cleaning/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/estimate/handyman/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/estimate/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/estimate/handyman/"/>
+  </url>
+  <url>
     <loc>https://mj-kiyo.github.io/tools/biz-calc/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/biz-calc/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/biz-calc/vat/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/biz-calc/vat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/vat/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/biz-calc/withholding-33/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/biz-calc/withholding-33/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/withholding-33/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/biz-calc/statement/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/biz-calc/statement/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/statement/"/>
   </url>
   <url>
     <loc>https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html</loc>

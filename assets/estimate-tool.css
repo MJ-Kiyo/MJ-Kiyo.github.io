@@ -934,6 +934,27 @@
   color: var(--ink-2);
 }
 
+.t-tradelinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.t-tradelinks a {
+  display: inline-block;
+  padding: 6px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--gold-ink);
+  text-decoration: none;
+}
+.t-tradelinks a:hover { background: var(--gold-soft); }
+.t-tradelinks a[aria-current="page"] { color: var(--ink); border-color: var(--gold); }
+
 .t-footnav {
   display: flex;
   flex-wrap: wrap;

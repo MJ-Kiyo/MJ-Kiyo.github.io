@@ -1,6 +1,7 @@
 /* 견적서·인보이스 생성기 — 계산·저장·인쇄 로직
    서버 없이 브라우저에서만 동작합니다. 모든 입력은 localStorage에만 저장됩니다.
-   페이지는 <script>window.ESTIMATE_I18N = { lang: 'ko' | 'en' }</script> 로 언어를 알려 줍니다. */
+   페이지는 <script>window.ESTIMATE_I18N = { lang: 'ko' | 'en', preset: 'roofing' }</script> 로 언어와
+   업종 롱테일 페이지의 기본 프리셋(선택)을 알려 줍니다. */
 
 (function () {
   'use strict';
@@ -975,6 +976,32 @@
     setTimeout(restore, 60000);
   }
 
+  /* ── 업종 롱테일 페이지 기본 프리셋 ─────────────── */
+
+  function stateIsEmpty(s) {
+    if (!s) return true;
+    var hasItem = Array.isArray(s.items) && s.items.some(function (it) {
+      return it && (it.desc || (num(it.qty) * num(it.price)));
+    });
+    var hasClient = s.client && (s.client.name || s.client.person || s.client.phone || s.client.email || s.client.address);
+    return !hasItem && !hasClient && !s.notes && !s.terms;
+  }
+
+  function isSampleUntouched(s) {
+    if (!s || !Array.isArray(s.items)) return false;
+    for (var pi = 0; pi < PRESETS.length; pi++) {
+      var data = PRESETS[pi][LANG];
+      if (s.items.length !== data.items.length) continue;
+      var ok = true;
+      for (var i = 0; i < data.items.length; i++) {
+        var a = s.items[i], b = data.items[i];
+        if (!a || a.desc !== b.desc || num(a.qty) !== num(b.qty) || a.unit !== b.unit || num(a.price) !== num(b.price)) { ok = false; break; }
+      }
+      if (ok && num(s.taxRate) === num(data.tax) && s.notes === data.notes && s.terms === data.terms) return true;
+    }
+    return false;
+  }
+
   /* ── 시작 ─────────────────────────────────────────── */
 
   function init() {
@@ -1036,6 +1063,16 @@
       var idx = s && s.value !== '' ? Number(s.value) : 0;
       deleteDocument(idx);
     });
+
+    // 업종 롱테일 페이지(CFG.preset)는 처음 열 때 해당 업종 프리셋을 기본 선택.
+    // 사용자가 직접 고친 초안이 있으면 덮어쓰지 않는다.
+    var pagePreset = typeof CFG.preset === 'string' ? CFG.preset : '';
+    if (pagePreset) {
+      var presetExists = PRESETS.some(function (x) { return x.id === pagePreset; });
+      if (presetExists && (!draft || stateIsEmpty(state) || isSampleUntouched(state))) {
+        applyPreset(pagePreset);
+      }
+    }
 
     window.addEventListener('beforeprint', renderSheet);
   }
