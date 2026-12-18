@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 18 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,60 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Gemini Helium, GPT-Live 1.2 and Muse Glimmer 1.5: one day of AI efficiency and real-time video</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html</guid>
+      <description>Google released Gemini Helium at the same $1.50/$7.50 a million tokens as Hydrogen, scoring 55 on the Artificial Analysis index with 40% fewer output tokens. OpenAI made GPT-Live-1.2 full-duplex video the default voice model on paid plans and reported 1.2 billion weekly users in its first Public Benefit Impact Report. Meta launched the 30B local model Muse Glimmer 1.5, and Anthropic shipped a FlashProve update up to 30x faster.</description>
+      <content:encoded><![CDATA[<p>On Dec 18 Google, OpenAI and Meta each released a new model on the same day: Gemini Helium at Hydrogen's price with a 55 score on the AA index, GPT-Live-1.2 with full-duplex video, and the 30B local model Muse Glimmer 1.5. Anthropic also made FlashProve up to 30x faster and updated Claude Code.</p>
+<h3>Key points</h3>
+<ul>
+<li>Gemini Helium: $1.50/$7.50, 1M context, AA Intelligence Index v5.1 55 (Hydrogen 50, Claude Sonnet 5.5 52, GPT-6.1 Terra 47), 40%+ fewer output tokens at default thinking. AutomationBench 52.0%, SWE-sweep 18.9%. Version numbers dropped; live in the Gemini API, AI Studio, Antigravity, Gemini app and Workspace.</li>
+<li>GPT-Live-1.2: full-duplex video and screen sharing on iOS and Android, default for Plus through Enterprise, audio-only Quip for Free and Go. 41 voices in 11 languages, 40 API voices including Korean. OpenAI's first Public Benefit Impact Report: 1.2 billion weekly users, 180 countries, 90%+ free.</li>
+<li>Muse Glimmer 1.5: 30B (about 29.6bn) multimodal, 1M+ context, Apache 2.0; INT4 takes about 22GiB for a 1M KV cache on a 32GB machine. DeepSWE 74.1, AutomationBench 65.0. Microsoft Foundry opened a preview of Muse Wonder, Spark 1.3 and Ember 1.1.</li>
+<li>Anthropic FlashProve 2: 3,680 tokens/s per H100, up to 30x the previous 110. Claude Code 2.1.352 raises subagents to 64 and answers mid-task; Claude Sheets and Whiteboards reached Free. Musk said Grok 4.8 ships next week.</li>
+<li>OpenAI internal study: Codex made 16x more design decisions in November than April, and 43% of researchers said they were unsure what their agent had done.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Gemini Helium</category>
+      <category>GPT-Live-1.2</category>
+      <category>Muse Glimmer 1.5</category>
+      <category>FlashProve 2</category>
+      <category>Claude Code 2.1.352</category>
+      <category>Grok 4.8</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 19 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-ai-cover.png" type="image/png" length="1029044"/>
+    </item>
+    <item>
+      <title>Dow 49,574 and S&amp;P 7,301 cap a three-day rally and a winning week as the BOJ hikes to 1.50%</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-19-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-19-market-brief.html</guid>
+      <description>US stocks rose for a third straight day on Dec 18 and turned the week positive. Dow 49,574.63 (+1.23%), S&amp;P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Philadelphia Semiconductor +0.14%. Micron fell 6.22% while Anthropic jumped 12.78% above a $2 trillion market value. The BOJ raised rates to 1.50%; KOSPI 5,150.48, USD/KRW 1,338.1, bitcoin around $45,600.</description>
+      <content:encoded><![CDATA[<p>US stocks rose for a third straight session on Dec 18 and posted their first weekly gain in three weeks. The S&amp;P 500 rose 1.46% to 7,301.33, the Dow 600.84 points to 49,574.63 and the Nasdaq 1.92% to 24,888.18. Micron fell 6.22% despite record results, and the Bank of Japan raised its policy rate to 1.50%, a 31-year high.</p>
+<h3>Key points</h3>
+<ul>
+<li>Dow 49,574.63 (+1.23%), S&amp;P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%) for a third straight gain. Weekly: Dow +1.19%, S&amp;P 500 +3.33%, Nasdaq +5.51%, the first weekly rise for the Dow and S&amp;P 500 in three weeks. The S&amp;P 500's 5.9% and Nasdaq's 7.7% three-day gains were the largest since April 2025.</li>
+<li>Micron $806.37 (−6.22%, more than 11% off intraday), Nvidia $141.22 (+2.50%), Anthropic $155.07 (+12.78%) for a $2.07 trillion market value. Anthropic joins the Nasdaq-100 on Dec 21.</li>
+<li>Bank of Japan hiked to 1.50% on a 7–2 vote; USD/JPY rose to 161.84. Japan November core CPI +2.6%. US 10-year 4.98%, DXY 106.41, WTI $81.25, Brent $90.01, gold $3,677.90. Q3 current account −$361.4bn; Michigan 56.4.</li>
+<li>KOSPI 5,150.48 (−0.06%), KOSDAQ 746.92 (+0.47%), USD/KRW 1,338.1 (−6.7). Foreigners sold an 11th straight day as money rotated into shipbuilders, autos and construction.</li>
+<li>Bitcoin around $45,600–45,700, fear and greed 10, US spot bitcoin ETFs out for a sixth day (−$89.4m on Dec 17, −$1.153bn over six sessions). Ether ETFs took in $49.2m.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-19-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily Briefing</category>
+      <category>US markets</category>
+      <category>Micron</category>
+      <category>Bank of Japan 1.50%</category>
+      <category>Anthropic Nasdaq-100</category>
+      <category>KOSPI</category>
+      <category>bitcoin</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 19 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-cover.png" type="image/png" length="1324515"/>
+    </item>
     <item>
       <title>Open weights strike back and the voice API price war: Mistral 5 Flash, Meta Muse Realtime Voice, and Claude quick write</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html</link>
@@ -198,57 +252,6 @@
       <dc:language>en</dc:language>
       <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
-    </item>
-    <item>
-      <title>Nvidia at a 19-month low, and the S&amp;P 500 loses 7,000</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html</guid>
-      <description>New York's three indices gave up an early rally on 14 December and closed more than 1% lower: the Dow at 48,499.55 (−1.01%), the S&amp;amp;P 500 at 6,984.58 (−1.15%), the Nasdaq at 23,308.75 (−1.18%) and the Philadelphia Semiconductor Index at 8,886.08 (−3.07%). Nvidia closed at $123.62, its lowest in 19 months. Oracle's cloud revenue rose 80% while its backlog fell to $638bn. KOSPI 5,131.24, bitcoin $46,289, and US November PPI due tonight.</description>
-      <content:encoded><![CDATA[<p>New York's three main indices gave up an early rally on 14 December and closed more than 1% lower. The Philadelphia Semiconductor Index handed back three quarters of the previous session's bounce, and Nvidia closed at its lowest level since May 2025. Korea's KOSPI rose to 5,131.24 the same day while foreigners sold for a seventh straight session.</p>
-<h3>Key points</h3>
-<ul>
-<li>Dow 48,499.55 (−1.01%), S&amp;P 500 6,984.58 (−1.15%) for its first close below 7,000 since 20 November, Nasdaq 23,308.75 (−1.18%), Philadelphia Semiconductor 8,886.08 (−3.07%).</li>
-<li>Nvidia $123.62 (−3.07%), its lowest since May 2025, with market value below $3 trillion. Four senators from both parties asked the Commerce Secretary to cancel or suspend export licences to China.</li>
-<li>Oracle beat with $14.3 billion of cloud revenue (+80%), but remaining performance obligations fell to $638 billion and free cash flow was −$24.4 billion.</li>
-<li>KOSPI 5,131.24 (+1.32%), KOSDAQ 734.17 (+3.71%), dollar-won at 1,322.3. Foreigners sold 964.3 billion won of KOSPI shares, a seventh straight session; SK Hynix's buyback may end on 15 December.</li>
-<li>Bitcoin $46,289 (−3.19%) with the Fear &amp; Greed index at 6. US spot bitcoin ETFs took in $571.3 million in the week to 11 December, the first weekly inflow in seven weeks.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-15-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily briefing</category>
-      <category>US equities</category>
-      <category>Nvidia</category>
-      <category>Oracle earnings</category>
-      <category>KOSPI</category>
-      <category>Bitcoin</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Tue, 15 Dec 2026 07:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-cover.png" type="image/png" length="2323045"/>
-    </item>
-    <item>
-      <title>Semiconductors recovered for a day. The hawkish Fed remains.</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html</guid>
-      <description>New York closed mixed as semiconductors bounced on 11 December, yet the S&amp;amp;P 500 fell 3.2% on the week. The Fed raised its policy rate to 4.00–4.25% and its dot plot implies two more increases in 2027. KOSPI at 5,152.07 (+1.73%), the dollar-won rate at 1,320.70, bitcoin at $47,241, the FDIC's final GENIUS Act rule in the Federal Register, and Micron and US PPI later this week.</description>
-      <content:encoded><![CDATA[<p>New York closed mixed as technology stocks bounced, but on the week the losses were large and it was the second straight week of them. Korea's KOSPI carried the bounce into 14 December and traded nearly 1.7% higher intraday while the won firmed to 1,320. Crude's collapse, the Fed's rate path and the stablecoin rulebook now due in January 2027 are below.</p>
-<h3>Key points</h3>
-<ul>
-<li>The three New York indices finished 11 December in different directions: Nasdaq +1.09%, S&amp;P 500 +0.28%, Dow −0.31%. Over the week the S&amp;P 500 lost 3.2%, the Nasdaq 2.5% and the Dow 3.5%, a second consecutive weekly decline.</li>
-<li>The Philadelphia Semiconductor Index rose 4.24% in a session, yet Nvidia fell more than 8% over the week. Selling started from a higher place than the bounce recovered.</li>
-<li>KOSPI traded at 5,152.07 (+1.73%) and KOSDAQ at 734.66 (+3.78%) at 13:20 on 14 December. Foreigners sold KOSPI and bought KOSDAQ.</li>
-<li>Bitcoin slipped to the high $47,000s with the Fear &amp; Greed index at 6. The FDIC's final rule under the GENIUS Act, which takes effect on 18 January 2027, was published in the Federal Register on 14 December.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-14-global-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily briefing</category>
-      <category>US equities</category>
-      <category>Semiconductors</category>
-      <category>Fed rate path</category>
-      <category>Dollar-won</category>
-      <category>Bitcoin</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Mon, 14 Dec 2026 13:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-14-cover.png" type="image/png" length="1864905"/>
     </item>
   </channel>
 </rss>
