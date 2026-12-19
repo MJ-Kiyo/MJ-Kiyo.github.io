@@ -62,31 +62,31 @@
     },
     "coupang-invoice-forms": {
       "name": "쿠팡 – 세금계산서·거래명세서 양식/용지",
-      "url": "",
+      "url": "https://link.coupang.com/a/jBrdHRZVTM",
       "disclosureKey": "coupang",
       "cta": { "ko": "쿠팡에서 양식·용지 보기 →", "en": "View forms and paper on Coupang →" }
     },
     "coupang-book-vat": {
       "name": "쿠팡 – 부가세 신고 실무서",
-      "url": "",
+      "url": "https://link.coupang.com/a/jBrfuBEr80",
       "disclosureKey": "coupang",
       "cta": { "ko": "쿠팡에서 부가세 실무서 보기 →", "en": "View VAT guides on Coupang →" }
     },
     "coupang-book-tax": {
       "name": "쿠팡 – 부가세·종합소득세 실무서",
-      "url": "",
+      "url": "https://link.coupang.com/a/jBrhmTNo7M",
       "disclosureKey": "coupang",
       "cta": { "ko": "쿠팡에서 세무 실무서 보기 →", "en": "View tax guides on Coupang →" }
     },
     "coupang-book-freelance": {
       "name": "쿠팡 – 프리랜서 세금 도서",
-      "url": "",
+      "url": "https://link.coupang.com/a/jBrjiyjYnA",
       "disclosureKey": "coupang",
       "cta": { "ko": "쿠팡에서 프리랜서 세금 도서 보기 →", "en": "View freelance tax books on Coupang →" }
     },
     "coupang-book-investing": {
       "name": "쿠팡 – 투자·재테크 도서",
-      "url": "",
+      "url": "https://link.coupang.com/a/jBrlnt2Lv2",
       "disclosureKey": "coupang",
       "cta": { "ko": "쿠팡에서 투자 도서 보기 →", "en": "View investing books on Coupang →" }
     },
