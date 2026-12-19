@@ -13,7 +13,7 @@
   "programs": {
     "tradingview": {
       "name": "TradingView",
-      "url": "",
+      "url": "https://www.tradingview.com/?aff_id=1177974",
       "cta": { "ko": "TradingView에서 차트 보기 →", "en": "Open charts on TradingView →" },
       "note": {
         "ko": "투자 자문·권유가 아닙니다. TradingView는 차트·데이터 서비스로 거래소가 아닙니다.",
