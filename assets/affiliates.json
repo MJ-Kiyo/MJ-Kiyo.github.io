@@ -37,7 +37,7 @@
     },
     "invoiceninja": {
       "name": "Invoice Ninja",
-      "url": "",
+      "url": "https://app.invoicing.co/#/register?rc=7mum7uhd8q2njqhtxwxlisnsvlahyrf4",
       "cta": { "ko": "Invoice Ninja 무료로 시작 →", "en": "Start Invoice Ninja free →" }
     },
     "digitalocean": {
@@ -105,99 +105,162 @@
     "estimate-en-hub": {
       "lang": "en",
       "program": "freshbooks",
+      "fallback": "invoiceninja",
       "secondary": "invoiceninja",
       "copy": {
         "en": {
           "title": "The quote is done — now get paid and keep the books.",
           "body": "This page builds the document. FreshBooks turns the same line items into invoices, tracks expenses and prepares tax reports for trades, freelancers and small teams."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "The quote is done — now invoice it and get paid.",
+          "body": "Invoice Ninja turns the same line items into invoices that you can send to clients, with a due date and payment details on every one."
+        }
       }
     },
     "estimate-en-roofing": {
       "lang": "en",
       "program": "jobber",
+      "fallback": "invoiceninja",
       "secondary": "housecallpro",
       "copy": {
         "en": {
           "title": "Roofing crews: quote it, schedule it, collect on completion.",
           "body": "Jobber handles scheduling, quotes and payments for home-service businesses."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Roofing crews: quote it, invoice it, collect on completion.",
+          "body": "Invoice Ninja turns the same roofing line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-hvac": {
       "lang": "en",
       "program": "housecallpro",
+      "fallback": "invoiceninja",
       "secondary": "jobber",
       "copy": {
         "en": {
           "title": "Built for HVAC teams — dispatch, estimates, on-site payments.",
           "body": "Housecall Pro is available in the US and Canada."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "HVAC jobs: estimate, invoice and follow up on payment.",
+          "body": "Invoice Ninja turns the same line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-plumbing": {
       "lang": "en",
       "program": "housecallpro",
+      "fallback": "invoiceninja",
       "secondary": "jobber",
       "copy": {
         "en": {
           "title": "Plumbing jobs: send the estimate, book the visit, take payment.",
           "body": "Housecall Pro is built for US and Canada home-service teams."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Plumbing jobs: send the estimate, then invoice and take payment.",
+          "body": "Invoice Ninja turns the same plumbing line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-painting": {
       "lang": "en",
       "program": "jobber",
+      "fallback": "invoiceninja",
       "secondary": "freshbooks",
       "copy": {
         "en": {
           "title": "Painting crews: keep quotes, scheduling and invoices in one place.",
           "body": "Jobber is made for home-service businesses."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Painting crews: turn the accepted quote into an invoice.",
+          "body": "Invoice Ninja turns the same painting line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-electrical": {
       "lang": "en",
       "program": "housecallpro",
+      "fallback": "invoiceninja",
       "secondary": "jobber",
       "copy": {
         "en": {
           "title": "Electrical work: estimate, schedule and invoice from one app.",
           "body": "Housecall Pro covers US and Canada home-service teams."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Electrical work: send the estimate, then invoice and track payment.",
+          "body": "Invoice Ninja turns the same line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-landscaping": {
       "lang": "en",
       "program": "jobber",
+      "fallback": "invoiceninja",
       "secondary": "housecallpro",
       "copy": {
         "en": {
           "title": "Lawn care and landscaping: recurring visits, quotes and invoices.",
           "body": "Jobber is built for home-service businesses."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Lawn care and landscaping: invoice each visit from the same quote.",
+          "body": "Invoice Ninja turns the same landscaping line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-cleaning": {
       "lang": "en",
       "program": "jobber",
+      "fallback": "invoiceninja",
       "secondary": "freshbooks",
       "copy": {
         "en": {
           "title": "Cleaning jobs: recurring schedules, checklists and payments.",
           "body": "Jobber handles the admin so the crew stays on the job."
         }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Cleaning jobs: invoice each job from the same checklist.",
+          "body": "Invoice Ninja turns the same cleaning line items into an invoice you can send to the client, with a due date and payment details."
+        }
       }
     },
     "estimate-en-handyman": {
       "lang": "en",
       "program": "jobber",
+      "fallback": "invoiceninja",
       "secondary": "housecallpro",
       "copy": {
         "en": {
           "title": "Handyman jobs: send the quote, book the visit, get paid.",
           "body": "Jobber keeps quotes, jobs and invoices together."
+        }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Handyman jobs: send the quote, then invoice and get paid.",
+          "body": "Invoice Ninja turns the same job line items into an invoice you can send to the client, with a due date and payment details."
         }
       }
     },
