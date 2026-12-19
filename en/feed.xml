@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 19 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Sat, 19 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,59 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Anthropic to block LLM pretraining research in its next Opus model, as Rattle and TinkerBench put AI verification to the test</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html</guid>
+      <description>Anthropic said it will block LLM pretraining research in its next Opus model, disclosed training-level limits since Fable 5.2 and a pretraining run delayed by at least six weeks, and published Rattle, a Rust-like formally verified language, and its AnTT proof checker. Thinking Machines' TinkerBench has GPT-6.3 Astra at 30.5 and Claude Fable 5.2 at 27.2. OpenAI and Etched optimized a kernel to 97% of roofline in 28 hours, and Microsoft moved its post-quantum cryptography target to end-2027.</description>
+      <content:encoded><![CDATA[<p>On Dec 18 (US time) Anthropic said it will block large language model pretraining research in its next Opus model. The same week it published Rattle, a Rust-like formally verified language, and Thinking Machines launched TinkerBench, where agents fine-tune small open-weight models on their own.</p>
+<h3>Key points</h3>
+<ul>
+<li>Anthropic AI research safeguards: from the next Opus, blocks on pretraining data, tokenizers, architectures, optimizers and scaling, with blocked requests falling back to an earlier Claude model. Training-level limits since Fable 5.2, next major pretraining run delayed at least six weeks, a 14-day waiting period tested.</li>
+<li>Rattle and AnTT: end-to-end formally verified language. A verified zlib runs about 1.5x faster than libdeflate; demos include a ray tracer and a self-hosting compiler. An unaudited research preview with a trusted frontend (about 55 known silent miscompilations); seven parser bugs reported.</li>
+<li>TinkerBench: 20 tasks with a $250 Tinker budget. Artificial Analysis leaderboard: GPT-6.3 Astra 30.5, Claude Fable 5.2 27.2, Sonnet 5.5 24.5, Opus 5.5 23.8, Gemini 4 Neon 23.4. Models Astra fine-tuned were about 25x cheaper and 25 points higher in quality on average.</li>
+<li>OpenAI and Etched: models wrote a Kimi-K3 Gated MLA kernel for an architecture absent from training data and optimized it to 97% of roofline in 28 hours; prefill per chip +14.2%; DeepSeek-V3.1 decode up to +116% at C=256.</li>
+<li>Microsoft moved its post-quantum cryptography deadline from 2029 to end-2027, citing AI-accelerated attacks. Also: OpenAI Skydive on Windows, Claude Code 2.1.353, AA Intelligence Index v5.1 leaders (Fable 5.2 62, GPT-6.3 Astra 61).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Anthropic safeguards</category>
+      <category>Rattle</category>
+      <category>TinkerBench</category>
+      <category>GPT-6.3 Astra</category>
+      <category>Microsoft PQC</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sun, 20 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png" type="image/png" length="529204"/>
+    </item>
+    <item>
+      <title>Bitcoin reclaims $47,100 and liquidates $313M in shorts as ETF outflows end; PCE week ahead</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-20-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-20-market-brief.html</guid>
+      <description>Bitcoin jumped more than 6% intraday on Dec 19 to reclaim $47,000, liquidating $313.4 million of bitcoin and ether shorts in 24 hours. At 07:30 KST on Dec 20 bitcoin trades near $47,105 (+3.0%) and ether near $1,558 (+2.9%). US spot bitcoin ETFs took in $12.6 million on Dec 18, ending six days of outflows, and ether ETFs drew $43 million to snap an 11-week weekly outflow run. Hormuz tanker attacks, Brent $90.02, SEC Rule 611 repeal, Anthropic's Nasdaq-100 entry Dec 21 and November PCE Dec 23.</description>
+      <content:encoded><![CDATA[<p>On Dec 19 (US time) bitcoin jumped more than 6% intraday to reclaim $47,000, wiping out $313.4 million of bitcoin and ether shorts in 24 hours. US spot bitcoin ETFs took in $12.6 million on Dec 18 to end six sessions of outflows, and ether ETFs drew $43 million.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $47,105 (+3.0%), ether $1,558 (+2.9%), Solana $60.20 (+4.0%). Upbit bitcoin 63,951,000 won (+3.20%), Korea premium 0.7–0.8%. Fear &amp; Greed 12, $313.4 million shorts liquidated ($171.6m bitcoin, $141.8m ether), bitcoin open interest −1.74% in BTC terms.</li>
+<li>Spot bitcoin ETFs: +$12.6 million on Dec 18 (IBIT +$18.6m, FBTC +$3.0m, BTCW −$13.2m), week Dec 14–18 −$902.4 million. Ether ETFs +$43.0 million, weekly +$47.7 million to snap an 11-week outflow run.</li>
+<li>Iran's IRGC claimed four tankers exploded in the Strait of Hormuz (not independently verified). Brent $90.02 (+6.2% on the week), WTI $81.25. Fed January hike odds 85%, US 10-year 4.98%, DXY 106.29 (eighth weekly gain).</li>
+<li>SEC rescinds Rules 611 and 610(e) (opening a path for tokenized stocks on AMMs, effective after 180 days). Broker crypto capital rule out for comment (stablecoins 2%, bitcoin 20%). Korea-US summit reaffirms shipbuilding task force and early security talks; Trump presses on the trade deficit and troop costs.</li>
+<li>Week ahead: Dec 21 Anthropic joins the Nasdaq-100 and S&amp;P 500 rebalances, Dec 22 consumer confidence, Dec 23 November PCE (core expected +0.2% m/m, +3.3% y/y) and final Q3 GDP (+4.3%), Dec 24 early close, Dec 25 closed.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-20-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily Briefing</category>
+      <category>Bitcoin</category>
+      <category>Short liquidations</category>
+      <category>Spot bitcoin ETFs</category>
+      <category>Strait of Hormuz</category>
+      <category>SEC Rule 611</category>
+      <category>November PCE</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sun, 20 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-cover.png" type="image/png" length="458853"/>
+    </item>
     <item>
       <title>Gemini Helium, GPT-Live 1.2 and Muse Glimmer 1.5: one day of AI efficiency and real-time video</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html</link>
@@ -227,31 +280,6 @@
       <dc:language>en</dc:language>
       <pubDate>Wed, 16 Dec 2026 07:50:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
-    </item>
-    <item>
-      <title>Google's Gemini agent reaches Korea first, and OpenAI's Skydive drives the Mac by voice</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html</guid>
-      <description>Google opened a free Agent tab in the Gemini app on 14 December, starting in the US, Canada, Australia and South Korea. OpenAI's Skydive streams the whole desktop to the model and reacts 17 times faster, 26 times on its Fastest tier. Anthropic shipped Claude Home Screen widgets, an Auto model router and four Korean resellers, and DeepSeek released a 763B-parameter model under the MIT licence. Google's AI plan credits, and the conditions attached, explained.</description>
-      <content:encoded><![CDATA[<p>Three companies moved in the same direction on 14 December. Google opened a free Agent tab in the Gemini app and put South Korea in the first wave. OpenAI shipped Skydive, which feeds a live video of the Mac desktop to the model instead of taking screenshots. Anthropic made Claude build phone widgets, and DeepSeek released a 763B-parameter model under the MIT licence.</p>
-<h3>Key points</h3>
-<ul>
-<li>The Gemini agent starts free in the US, Canada, Australia and South Korea, with a morning rundown, schedule clashes, unpaid-invoice nudges, Gmail drafts, price comparisons and calls to businesses. Sending and paying wait for the user's approval.</li>
-<li>Gemini Live became an agent on Android and iOS in more than 70 languages on a new Gemini 4 Live model. Work continues after the call ends. The UK and the EEA are excluded from that upgrade.</li>
-<li>Skydive streams the desktop as live video and reacted 17 times faster with the same GPT-6.1 Terra model, 26 times on the Fastest tier. On OSWorld 2.1, average task time fell from about 11 minutes to about 2. ChatGPT and Codex now share one allowance.</li>
-<li>Anthropic opened a beta for Claude-made Home Screen widgets, an Auto model router for enterprises and a generally available Plugins API. Its Korean reseller partners are Samsung SDS, LG CNS, Megazone Cloud and SK AX.</li>
-<li>DeepSeek's V4.1-Flash-1214 ships under MIT. By its own model card, Terminal-Bench 4.1 success rose to 61.1% from 39.2%, still behind Kimi K3.1 Pro at 68.2% and Claude Opus 5.5 at 66.4%.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-15-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Gemini agent</category>
-      <category>Skydive</category>
-      <category>DeepSeek V4.1</category>
-      <category>Gemini API credits</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-15-ai-cover.png" type="image/png" length="2017654"/>
     </item>
   </channel>
 </rss>

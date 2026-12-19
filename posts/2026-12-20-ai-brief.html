@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBQRZ5W8ZC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YBQRZ5W8ZC');
+</script>
+<title>앤트로픽, 다음 Opus부터 LLM 프리트레이닝 연구 차단…Rattle 검증 언어·TinkerBench 공개 | 월가 &amp; 코인 데일리</title>
+<meta name="description" content="12월 18일(미국시간) 앤트로픽이 다음 Opus 모델부터 대규모 언어모델 프리트레이닝 연구를 차단하겠다고 발표했습니다. Fable 5.2부터는 학습 단계에서 AI 연구 역량을 억제했고, 다음 대규모 프리트레이닝 실행은 모델 가중치 보안을 위해 최소 6주 미뤘습니다. 앤트로픽은 Rust를 닮은 정형 검증 언어 Rattle과 증명 검사기 AnTT도 공개했고, Thinking Machines는 에이전트가 소형 모델을 파인튜닝하는 TinkerBench를 내놨습니다. 오픈AI는 에칭드 칩용 커널을 28시간 만에 로프라인 97%까지 최적화했고, 마이크로소프트는 포스트양자 암호 전환 목표를 2027년 말로 앞당겼습니다.">
+<meta name="keywords" content="Anthropic AI research safeguards, 프리트레이닝 차단, 다음 Opus 모델, Claude Fable 5.2, Sam McCandlish, Rattle 언어, AnTT, 정형 검증, anthropics/rattle, TinkerBench, Thinking Machines, Artificial Analysis, GPT-6.3 Astra, Claude Fable 5.2, Etched, Kimi-K3, roofline, DeepSeek-V3.1, Microsoft post-quantum, PQC 2027, Skydive Windows, Claude Code 2.1.353">
+<meta name="author" content="월가 &amp; 코인 데일리">
+<link rel="canonical" href="https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html">
+<link rel="alternate" type="application/rss+xml" title="월가 &amp; 코인 데일리 — 데일리 브리핑 RSS (한국어)" hreflang="ko" href="../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="WallSt &amp; Coin Daily — daily briefing RSS (English)" hreflang="en" href="https://mj-kiyo.github.io/en/feed.xml">
+<link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html">
+<link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html">
+<link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="월가 &amp; 코인 데일리">
+<meta property="og:title" content="앤트로픽, 다음 Opus부터 LLM 프리트레이닝 연구 차단…Rattle 검증 언어·TinkerBench 공개">
+<meta property="og:description" content="앤트로픽이 다음 Opus부터 프리트레이닝 데이터·토크나이저·아키텍처·옵티마이저·스케일링 연구를 차단하고, 차단된 요청은 이전 모델로 넘깁니다. Fable 5.2부터 학습 단계 제한을 적용했고 다음 대규모 프리트레이닝은 6주 이상 연기했습니다. Rust를 닮은 검증 언어 Rattle과 AnTT도 공개했습니다. TinkerBench에서 GPT-6.3 Astra 30.5점으로 1위, Claude Fable 5.2 27.2점.">
+<meta property="og:url" content="https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html">
+<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="어두운 회색 스튜디오 테이블 위에 세워진 반투명 프로스트 유리 방패, 격자무늬 내부가 보이는 정밀 가공 티타늄 큐브, 유리 돔 안에 든 작은 호박빛 구">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="article:published_time" content="2026-12-20T08:05:00+09:00">
+<meta property="article:section" content="AI 브리핑">
+<meta property="article:tag" content="앤트로픽 프리트레이닝 차단">
+<meta property="article:tag" content="Rattle">
+<meta property="article:tag" content="TinkerBench">
+<meta property="article:tag" content="GPT-6.3 Astra">
+<meta property="article:tag" content="Etched">
+<meta property="article:tag" content="포스트양자 암호">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="앤트로픽, 다음 Opus부터 LLM 프리트레이닝 연구 차단…Rattle 검증 언어·TinkerBench 공개">
+<meta name="twitter:description" content="앤트로픽 다음 Opus부터 LLM 프리트레이닝 연구 차단, Fable 5.2부터 학습 단계 제한, 대규모 학습 6주+ 연기. Rattle·AnTT 정형 검증 언어 공개(연구 프리뷰). TinkerBench: GPT-6.3 Astra 30.5, Fable 5.2 27.2. 오픈AI·Etched 커널 28시간에 97% roofline. MS PQC 2027년 말.">
+<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png">
+<meta name="twitter:image:alt" content="어두운 회색 스튜디오 테이블 위에 세워진 반투명 프로스트 유리 방패, 격자무늬 내부가 보이는 정밀 가공 티타늄 큐브, 유리 돔 안에 든 작은 호박빛 구">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314487f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../style.css?v=20261219-4">
+<link rel="stylesheet" href="../assets/affiliates.css?v=20261219-2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "@id": "https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html#article",
+  "headline": "앤트로픽, 다음 Opus부터 LLM 프리트레이닝 연구 차단…Rattle 검증 언어·TinkerBench 공개",
+  "description": "12월 18일(미국시간) 앤트로픽이 다음 Opus 모델부터 대규모 언어모델 프리트레이닝 연구를 차단하겠다고 발표했습니다. Fable 5.2부터는 학습 단계에서 AI 연구 역량을 억제했고, 다음 대규모 프리트레이닝 실행은 모델 가중치 보안을 위해 최소 6주 미뤘습니다. 앤트로픽은 Rust를 닮은 정형 검증 언어 Rattle과 증명 검사기 AnTT도 공개했으며, Thinking Machines는 에이전트가 소형 모델을 파인튜닝하는 TinkerBench를 내놨습니다. 오픈AI는 에칭드 칩용 커널을 28시간 만에 로프라인 97%까지 최적화했고, 마이크로소프트는 포스트양자 암호 전환 목표를 2027년 말로 앞당겼습니다.",
+  "datePublished": "2026-12-20T08:05:00+09:00",
+  "dateModified": "2026-12-20T08:05:00+09:00",
+  "inLanguage": "ko-KR",
+  "articleSection": "AI 브리핑",
+  "keywords": ["Anthropic AI research safeguards", "프리트레이닝 차단", "다음 Opus 모델", "Claude Fable 5.2", "Sam McCandlish", "Rattle 언어", "AnTT", "정형 검증", "anthropics/rattle", "TinkerBench", "Thinking Machines", "Artificial Analysis", "GPT-6.3 Astra", "Etched", "Kimi-K3", "DeepSeek-V3.1", "Microsoft post-quantum", "PQC 2027", "Skydive Windows", "Claude Code 2.1.353"],
+  "about": [
+    { "@type": "Thing", "name": "앤트로픽의 AI 연구 세이프가드 확대와 다음 Opus 모델" },
+    { "@type": "Thing", "name": "정형 검증 언어 Rattle과 AnTT" },
+    { "@type": "Thing", "name": "Thinking Machines TinkerBench와 에이전트 파인튜닝" },
+    { "@type": "Thing", "name": "오픈AI·에칭드 커널 최적화와 마이크로소프트 포스트양자 전환" }
+  ],
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png",
+    "width": 1344,
+    "height": 756
+  },
+  "thumbnailUrl": "https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png",
+  "author": {
+    "@type": "Organization",
+    "name": "월가 & 코인 데일리",
+    "url": "https://mj-kiyo.github.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://mj-kiyo.github.io/#publisher",
+    "name": "월가 & 코인 데일리",
+    "url": "https://mj-kiyo.github.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mj-kiyo.github.io/assets/images/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "isPartOf": { "@id": "https://mj-kiyo.github.io/#website" },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">월가 &amp; 코인</span>
+      <span class="brand-text">데일리</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="../about.html">소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a class="lang" href="../en/posts/2026-12-20-ai-brief.html" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap wrap--narrow">
+
+    <header class="article-head">
+      <p class="breadcrumb"><a href="../index.html">홈</a><span>›</span>AI 브리핑</p>
+      <h1>앤트로픽, 다음 Opus부터 LLM 프리트레이닝 연구 차단…Rattle 검증 언어·TinkerBench 공개</h1>
+      <p class="deck">12월 18일(미국시간) 앤트로픽이 다음 Opus 모델부터 대규모 언어모델 프리트레이닝 연구를 차단하겠다고 발표했습니다. 이미 Fable 5.2부터 학습 단계에서 AI 연구 역량을 억제했고, 다음 대규모 프리트레이닝 실행은 모델 가중치 보안을 위해 최소 6주 미뤘습니다. 같은 주 앤트로픽은 Rust를 닮은 정형 검증 언어 Rattle과 증명 검사기 AnTT를 연구 프리뷰로 공개했고, Thinking Machines는 에이전트가 소형 모델을 직접 파인튜닝하는 TinkerBench를 내놨습니다. 오픈AI는 에칭드(Etched) 칩용 커널을 모델이 28시간 만에 로프라인 97%까지 최적화했다고 공개했으며, 마이크로소프트는 AI의 암호 공격 발견을 이유로 포스트양자 암호 전환 목표를 2027년 말로 앞당겼습니다.</p>
+      <div class="article-meta">
+        <span>2026년 12월 20일 08:05</span>
+        <span class="dot">·</span>
+        <span>AI 브리핑</span>
+        <span class="dot">·</span>
+        <span>약 15분</span>
+      </div>
+    </header>
+
+    <article class="prose">
+
+      <figure class="article-cover">
+        <img src="../assets/images/2026-12-20-ai-cover.png" alt="어두운 회색 스튜디오 테이블 위에 세워진 반투명 프로스트 유리 방패, 격자무늬 내부가 보이는 정밀 가공 티타늄 큐브, 유리 돔 안에 든 작은 호박빛 구" width="1344" height="756" loading="eager" decoding="async">
+        <figcaption>2026년 12월 20일 AI 브리핑 · 이미지: AI 생성</figcaption>
+      </figure>
+
+      <div class="summary">
+        <h2>1분 핵심 요약</h2>
+        <ul>
+          <li><strong>앤트로픽이 다음 Opus 모델부터 LLM 프리트레이닝 연구를 차단합니다.</strong> 12월 18일 공개한 글에서 공동창업자 샘 맥캔들리시는 다음 Opus부터 프리트레이닝 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 연구를 모든 모델 크기에서 막고, 차단된 요청은 앱에서 자동으로 이전 Claude 모델로 넘긴다고 밝혔습니다. 차단은 기본적으로 모든 사용자에게 적용되고 API 개발자는 선택 해제할 수 있습니다. 강화학습(RL)과 커널 연구는 다음 Opus에서는 대부분 허용되지만 향후 차단이 늘어날 수 있습니다. 앤트로픽은 Fable 5.2부터 학습 단계에서도 이 영역의 역량 향상을 억제했고, 다음 대규모 프리트레이닝 실행을 모델 가중치 보안과 정렬 보강을 위해 최소 6주 미뤘다고 밝혔습니다.</li>
+          <li><strong>앤트로픽이 Rust를 닮은 정형 검증 언어 Rattle과 증명 검사기 AnTT를 연구 프리뷰로 공개했습니다.</strong> 함수마다 <code>requires</code>·<code>ensures</code> 계약을 적으면 컴파일러가 증명 의무를 만들고, 검증된 백엔드가 x86-64 실행 파일까지 정리(定理)를 전달합니다. 검증된 zlib은 최고 속도 비검증 라이브러리인 libdeflate보다 약 1.5배 빠르게 압축을 풀고, 레이트레이서와 자기 자신을 컴파일하는 컴파일러도 시연했습니다. 다만 감사되지 않은 연구용 프리뷰로, 소스→중간코드 프런트엔드는 신뢰 대상(알려진 무음 오컴파일 약 55건)이고 AnTT 커널은 검증되지 않았습니다. 공개 몇 시간 만에 파서 버그 7건이 보고됐습니다.</li>
+          <li><strong>TinkerBench에서 GPT-6.3 Astra가 30.5점으로 1위, Claude Fable 5.2가 27.2점으로 뒤를 이었습니다.</strong> Thinking Machines가 12월 18일 내놓은 이 벤치마크는 20개 과제에서 에이전트가 250달러의 Tinker 예산으로 소형 오픈웨이트 모델을 골라 파인튜닝하고, 결과 모델의 품질·비용 파레토 개선도를 측정합니다. 인공지능 분석(Artificial Analysis) 독립 집계에서 Astra가 파인튜닝한 모델은 평균 약 25배 저렴하고 품질은 25점 높았습니다. 오픈웨이트 모델은 40%의 실행에서 학습 전보다 품질이 낮지만 더 싼 체크포인트를 제출했습니다. 같은 날 오픈AI는 에칭드 칩용 커널을 28시간 만에 로프라인 97%까지 최적화했다고 공개했고, 마이크로소프트는 포스트양자 암호 전환 목표를 2029년에서 2027년 말로 앞당겼습니다.</li>
+        </ul>
+      </div>
+
+      <div class="note">
+        <p>이 글은 12월 17일(미국시간)부터 12월 19일 사이에 나온 공식 블로그·GitHub 저장소·모델 문서·릴리스 노트와 주요 매체 보도를 기준으로 정리했습니다. 벤치마크와 처리량 수치는 벤더 또는 인용된 제3자 집계 값이며, Rattle은 연구용 프리뷰로 회사 스스로 감사되지 않았다고 밝혔습니다. 전날(12월 19일) 발행분에서 다룬 Gemini Helium, GPT-Live-1.2와 Quip, OpenAI 공익법인 보고서·내부 감독 연구, Meta Muse Glimmer 1.5, Microsoft Foundry Muse 미리보기, FlashProve 2, Claude Code 2.1.352, Claude Sheets 무료, Grok 4.8 예고는 중복을 피해 넘어갑니다.</p>
+      </div>
+
+      <h2>앤트로픽 'AI 연구 세이프가드' 확대: 다음 Opus부터 LLM 프리트레이닝 연구 차단</h2>
+
+      <p>앤트로픽은 12월 18일 'AI 연구에 대한 세이프가드 확대(Expanding our safeguards on AI research)' 글을 공개했습니다. 저자는 공동창업자이자 책임 스케일링 책임자인 샘 맥캔들리시입니다. 핵심은 두 가지입니다. 첫째, 다음 Opus 모델부터 Claude를 대규모 언어모델(LLM) 프리트레이닝 연구에 쓰지 못하게 막습니다. 대상은 프리트레이닝 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링이며 모든 모델 크기에 적용됩니다. 둘째, 지난 11월 Fable 5.2 출시 때부터 학습 단계 자체를 바꿔 새 모델이 LLM 연구·개발 역량을 빠르게 키우지 못하게 제한해 왔다는 점을 이번에 공개했습니다.</p>
+
+      <p>앤트로픽이 근거로 드는 것은 '컴퓨트 승수(compute multiplier)'입니다. 같은 작업을 더 적은 칩으로 해내게 하는 알고리즘 개선을 뜻하는데, 칩은 몇 곳의 특수 공장에서만 만들 수 있어 통제가 쉽지만 아이디어는 논문·유출·공유 코드·이직을 통해 퍼지면 되돌릴 수 없다는 논리입니다. 맥캔들리시는 사람이 1년 넘게 걸려 찾던 승수를 최신 모델이 몇 시간 만에 찾을 수 있다고 썼습니다. 앤트로픽은 프런트엔드 모델의 연구 역량을 Claude Opus 5.5 수준에서 크게 벗어나지 않게 묶어 두겠다고 밝혔습니다.</p>
+
+      <div class="table-scroll">
+        <table>
+          <caption>앤트로픽 AI 연구 세이프가드 주요 내용 (2026년 12월 18일 공식 글)</caption>
+          <thead>
+            <tr><th>구분</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>차단 대상 (다음 Opus부터)</td><td>LLM 프리트레이닝 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 — 모든 모델 크기</td></tr>
+            <tr><td>차단 예정 아님 (당장은)</td><td>대부분의 강화학습(RL)·커널 연구, LLM이 아닌 모델의 코딩·머신러닝(금융 모델, 추천 시스템, 사기 방지 등)</td></tr>
+            <tr><td>작동 방식</td><td>차단은 사용자에게 표시. 앱에서는 자동으로 이전 Claude 모델로 넘어가고, API 개발자는 선택 해제 가능. 기본은 전 사용자 적용</td></tr>
+            <tr><td>학습 단계 변경</td><td>Fable 5.2부터 프리트레이닝 방법·아키텍처·커널 개발 역량 향상을 학습 단계에서 제한. 행동을 겨냥하지 않고 지식 범위를 제한하는 방식</td></tr>
+            <tr><td>보안·감독 조치</td><td>다음 대규모 프리트레이닝 실행 최소 6주 연기(가중치 보안·정렬), 새 프런티어 모델의 역량 연구 활용 전 14일 대기 시험, 외부 평가자에 직원 수준 접근 부여</td></tr>
+            <tr><td>정책 입장</td><td>자율 조치지만 모든 개발사에 적용되는 법(60~90일 대기, 학습·출시 차단 권한)을 지지. 내부 연구용 모델에는 제한 없음</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>주목할 점은 앤트로픽이 지난 6월 invisible(보이지 않게) 적용했다가 비판받은 세이프가드 이야기를 먼저 꺼내 사과했다는 것입니다. 맥캔들리시는 "사용자에게 알리지 않고 응답을 약화시킨 것은 잘못된 선택이었다"며 "이번 학습 변경은 특정 요청에 따라 작동하는 것이 아니라 모델 자체에 포함돼 늘 작동한다"고 구분했습니다. 내부 평가에서 Fable 5.2는 변경 없이 학습한 버전과 비교해 정직성에서 최소한 동등했고, 환각·일반 코딩·전통적 머신러닝에서는 오차 범위 안이었다고 밝혔습니다. 다만 "승인을 필요 이상으로 요구하거나 끝내기 전에 멈추는" 과도한 조심성은 남아 있고, 이는 세이프가드 때문만은 아니라고 설명했습니다.</p>
+
+      <p>이번 조치에 대한 반응은 엇갈립니다. 로이터·CNBC는 "AI 연구에 대한 제한을 넓히고 다음 Opus에서 LLM 프리트레이닝 연구를 막겠다"는 발표 자체를 핵심으로 전했습니다. 테크크런치는 12월 19일 "안전을 위한 제한인가, 경쟁사 발목을 잡기 위한 것인가"라는 제목으로 업계 반발을 다뤘고, 더 디코더는 "자사 연구소는 예외로 두고 사용자만 막는다"는 점을 짚었습니다. 같은 날 발표된 별개의 소식으로, 공익법인 네 곳(퍼블릭 시티즌, 어리플레이서블 에듀케이션 펀드, 히트 이니셔티브, 얼라이언스 포 시큐어 AI)은 11월 12일 기준 다섯 개발사(앤트로픽·구글·메타·오픈AI·스페이스X SI)의 모델 능력을 넘는 개발·배포와, 11월 12일 인간이 하던 AI 개발 작업의 AI 위임을 제한해 달라는 가처분 신청을 샌프란시스코 법원에 냈습니다(12월 17일 공개). 법원 명령은 아직 아니며 회사들은 반대하고 있습니다. 이와 별개로 12월 16일 4개 주 검찰총장이 로드아일랜드 연방법원에 낸 소송은 전날 브리핑에서 다뤘습니다.</p>
+
+      <h2>앤트로픽 Rattle·AnTT: LLM이 코드를 쓰는 시대의 '검증 가능한 컴파일러'</h2>
+
+      <p>앤트로픽은 12월 17일 GitHub에 Rust를 닮은 의존형 타입 언어 <strong>Rattle</strong>과 증명 검사기 <strong>AnTT</strong>를 연구 프리뷰로 공개했습니다. 목표는 일반 프로그램을 소스가 아니라 "대상 프로세서에서 실행되는 실행 파일의 바이트까지" 종단 간 검증하는 것입니다. 기본적으로 메모리 안전성을 증명하고, 큰 시스템에서는 함수적 정확성 증명까지 확장하며, Rust보다 디버그 빌드가 10배 빠르고 증분 빌드는 100ms 미만을 목표로 합니다. LLVM O3와 견줄 자체 호스팅 검증 O3 백엔드도 포함돼 있습니다.</p>
+
+      <p>작동 방식은 계약 기반입니다. 함수에 <code>requires</code>(전제)와 <code>ensures</code>(결과) 계약을 AnTT로 적으면 컴파일러가 이를 중간표현(MIR) 위의 증명 의무로 바꿉니다. 일상적인 것은 borrow checker가 해결하고 나머지는 전술이나 손으로 쓴 증명으로 푸는 구조입니다. <code>unsafe</code> 블록과 인라인 어셈블리도 함께 검증되며, 백엔드가 MIR의 의미를 x86-64 리눅스 실행 파일까지 보존한다는 정리를 증명합니다. 일반 Rust 코드를 계약 없는 Rattle로 가져와 메모리 안전성 증명을 얻는 'Rust 방언'도 지원합니다.</p>
+
+      <p>저장소에 올라온 시연은 화려합니다. 작은 식 언어를 x86 실행 파일로 컴파일하는 검증된 컴파일러(해석기 결과와 실행 결과가 같다는 정리), <strong>검증된 zlib</strong>(파일 전체 압축 해제에서 비검증 최고 라이브러리인 libdeflate보다 약 1.5배 빠름. 세 구현이 같은 500줄 명세를 만족하고 인라인 AVX-512 어셈블리까지 증명), 물리학에서 출발해 실수·부동소수·SIMD·스레드까지 증명한 레이트레이서가 포함돼 있습니다. 목표 중 하나로 "LLM이 대부분의 코드를 쓰는 시대에 정형 검증은 올바르고 안전한 소프트웨어 개발의 핵심 기술"이라고 명시했습니다.</p>
+
+      <div class="table-scroll">
+        <table>
+          <caption>Rattle·AnTT: 검증된 부분과 신뢰·미검증 부분 (저장소 README·위협 모델, 2026년 12월 18일 기준)</caption>
+          <thead>
+            <tr><th>구분</th><th>내용</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>검증된 것</td><td>MIR→x86-64(O3·개발 백엔드), unsafe 블록과 인라인 asm(zlib 6개·레이 트레이서 2개 AVX-512 커널), 파서→문법 명세(패닉 자유·종료·동치), 자기 호스팅(두 O3 빌드 바이트 일치)</td></tr>
+            <tr><td>신뢰(미검증) 대상</td><td>소스→MIR 프런트엔드(형식 의미론 없음, 알려진 무음 오컴파일 약 55건), AnTT 커널(빠른 커널은 사람이 한 줄씩 읽은 적 없음), <code>rattle</code> 실행 파일(AnTT·musl 정적 링크로 어떤 정리도 적용되지 않음)</td></tr>
+            <tr><td>가정·한계</td><td>x86-64 리눅스 사용자공간 프로세스만 지원, 표준 라이브러리 미완성, 스택·힙 소진으로 중단 가능, 리소스 고갈·타이밍 부채널 증명 못 함, 오래된 AnTT 캐시로 거짓 명제 통과 사례</td></tr>
+            <tr><td>운영 상태</td><td>감사되지 않은 연구 프리뷰, 프로덕션 사용 금지, 유지보수·외부 기여 미접수(12월 19일 뉴스택·더 디코더 보도)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>공개 직후 커뮤니티가 곧바로 흠집을 찾았습니다. 공동 창시자 수제이 자야카가 X에 공개한 지 6시간 안에 연구자 모데스타스 발라우스카스가 검증된 파서의 버그 3건을 보고했고(깃허브 이슈 #53, 해커뉴스 458점), 12월 19일에는 기여자 jimicze가 파서 버그 4건(#92~#95)을 추가로 올렸습니다. 흥미로운 점은 이 7건이 모두 증명을 통과한다는 것입니다. 파서가 AnTT로 쓰인 문법 명세와 똑같이 거부하기 때문에 증명은 "파서가 문법을 따른다"는 사실만 보여 줄 뿐, 그 문법이 개발자 의도나 라운드트립 같은 성질을 만족한다는 뜻은 아닙니다. 실행 테스트(런치쿠도스)에서는 AnTT로 작은 참·거짓 명제를 확인했고, 거짓 명제는 0.11초에 반례와 함께 거부됐습니다. 다만 Rattle 컴파일러 자체 빌드는 32GiB 메모리와 12코어에서 4~6시간이 필요해 일반 노트북에서 바로 해 보긴 어렵습니다.</p>
+
+      <p>실무 관점에서 Rattle은 지금 당장 쓸 도구가 아니라 "AI가 쓴 코드를 어떻게 신뢰할 것인가"에 대한 앤트로픽의 장기 베팅입니다. Rust 개발자에게는 메모리 안전성은 타입 시스템에 맡기고 계약 증명은 필요할 때 덧붙이는 경험을 미리 엿볼 수 있는 자료이고, C·C++ 시스템 코드를 다루는 팀에는 "증명 범위를 어디까지 신뢰 대상으로 남기는지" 솔직하게 적어 둔 위협 모델이 참고가 됩니다.</p>
+
+      <h2>TinkerBench: 에이전트가 250달러로 소형 모델을 직접 파인튜닝한다</h2>
+
+      <p>파인튜닝 플랫폼 티커(Tinker)를 만든 Thinking Machines Lab은 12월 18일 새 벤치마크 <strong>TinkerBench</strong>를 공개했습니다. 과제는 20개(공개 10개·비공개 10개)로, 분류·정보 추출·시계열 예측·고객지원 등 Tinker 고객들이 실제로 쓰는 사례와 이미지 재현(SVG) 같은 작업을 담았습니다. 각 과제에서 평가 대상 모델은 에이전트가 되어 직접 오픈웨이트 기반 모델을 고르고, 원시 데이터를 학습 데이터로 바꾸고, 평가를 만들고, Tinker에서 파인튜닝한 뒤 체크포인트를 제출합니다. 예산은 과제당 250달러어치 Tinker 크레딧이고, 오염을 막기 위해 인터넷 없는 환경에서 돌아갑니다.</p>
+
+      <p>점수는 '파레토 리프트(Pareto Lift)'입니다. 파인튜닝 전 기반 모델들이 이미 이룬 품질-비용 프런티어를 결과 모델이 얼마나 밀어냈는지를 0~100으로 환산합니다. 0은 개선 없음, 100은 과제 비용 한도의 1,000배 더 싼 비용으로 품질 상한에 닿는 가상 모델의 개선을 뜻합니다. Artificial Analysis는 같은 20개 과제를 독립 하네스(Stirrup)로 과제당 2회, 예산 250달러·22시간 조건으로 돌려 별도의 리더보드를 운영합니다.</p>
+
+      <div class="table-scroll">
+        <table>
+          <caption>TinkerBench-AA 파레토 리프트 상위 10개 (Artificial Analysis 독립 집계, 과제당 최대 3회·250달러 예산)</caption>
+          <thead>
+            <tr><th class="num">순위</th><th>모델</th><th class="num">파레토 리프트</th><th class="num">에이전트 API 비용/과제</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">1</td><td>GPT-6.3 Astra (Max)</td><td class="num">30.5</td><td class="num">$74.60</td></tr>
+            <tr><td class="num">2</td><td>Claude Fable 5.2 (Max)</td><td class="num">27.2</td><td class="num">$59.81</td></tr>
+            <tr><td class="num">3</td><td>Claude Sonnet 5.5 (Max)</td><td class="num">24.5</td><td class="num">$19.35</td></tr>
+            <tr><td class="num">4</td><td>Claude Opus 5.5 (Max)</td><td class="num">23.8</td><td class="num">$22.64</td></tr>
+            <tr><td class="num">5</td><td>Gemini 4 Neon (Xhigh)</td><td class="num">23.4</td><td class="num">$31.28</td></tr>
+            <tr><td class="num">6</td><td>Gemini 4 Carbon (High)</td><td class="num">19.8</td><td class="num">$30.25</td></tr>
+            <tr><td class="num">7</td><td>MiniMax-M4 (Max)</td><td class="num">18.3</td><td class="num">$2.28</td></tr>
+            <tr><td class="num">8</td><td>Meta Muse Wonder Full (Max)</td><td class="num">18.0</td><td class="num">—</td></tr>
+            <tr><td class="num">9</td><td>OpenAI GPT-6.2 Sol (Max)</td><td class="num">16.8</td><td class="num">$4.73</td></tr>
+            <tr><td class="num">10</td><td>Meta Muse Wonder (Max)</td><td class="num">16.8</td><td class="num">$11.66</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="chart">
+        <svg viewBox="0 0 620 250" role="img" aria-labelledby="chart-a" preserveAspectRatio="xMidYMid meet">
+  <title id="chart-a">TinkerBench-AA Pareto Lift Score, top six models</title>
+  <text class="ttl" x="0" y="14">TinkerBench-AA 파레토 리프트 (0~100, 높을수록 좋음)</text>
+  <line class="axis" x1="190" y1="28" x2="190" y2="215"/>
+  <text class="tick" x="190" y="228" text-anchor="middle">0</text>
+  <text class="lbl" x="0" y="49">GPT-6.3 Astra</text>
+  <rect class="bar-hi" x="190" y="36" width="335.5" height="18"/>
+  <text class="val" x="533.5" y="49">30.5</text>
+  <text class="lbl" x="0" y="79">Claude Fable 5.2</text>
+  <rect class="bar" x="190" y="66" width="299.2" height="18"/>
+  <text class="val" x="497.2" y="79">27.2</text>
+  <text class="lbl" x="0" y="109">Claude Sonnet 5.5</text>
+  <rect class="bar-alt" x="190" y="96" width="269.5" height="18"/>
+  <text class="val" x="467.5" y="109">24.5</text>
+  <text class="lbl" x="0" y="139">Claude Opus 5.5</text>
+  <rect class="bar-alt" x="190" y="126" width="261.8" height="18"/>
+  <text class="val" x="459.8" y="139">23.8</text>
+  <text class="lbl" x="0" y="169">Gemini 4 Neon</text>
+  <rect class="bar" x="190" y="156" width="257.4" height="18"/>
+  <text class="val" x="455.4" y="169">23.4</text>
+  <text class="lbl" x="0" y="199">Gemini 4 Carbon</text>
+  <rect class="bar" x="190" y="186" width="217.8" height="18"/>
+  <text class="val" x="415.8" y="199">19.8</text>
+  <text class="tick" x="0" y="244">출처: Artificial Analysis TinkerBench-AA(2026-12-18), 20개 과제 평균 파레토 리프트</text>
+</svg>
+        <figcaption>1위 GPT-6.3 Astra(30.5)와 2위 Claude Fable 5.2(27.2)가 앞섰고, Anthropic 세 모델이 3~4위를 차지했습니다. 파레토 리프트는 파인튜닝된 소형 모델이 품질과 추론 비용을 함께 개선한 정도를 뜻합니다.</figcaption>
+      </figure>
+
+      <p>Artificial Analysis가 정리한 특징은 다음과 같습니다. 1위 모델(Astra)이 파인튜닝한 모델은 평균적으로 학습 전 모델보다 약 25배 저렴하게 돌고, 0~100 품질 척도에서 약 25점 높았습니다. 상위 모델들은 70%의 실행에서 같은 기반 모델(Inkling 2 Mini)에서 출발했고, 오픈웨이트 모델은 선택의 폭이 더 넓었습니다. 예산을 얼마나 쓰는지도 크게 갈렸습니다. Grok 4.7은 과제당 예산의 23%만 썼는데 Gemini 4 Neon은 92%를 썼고, GPT-6.3 Astra는 Neon보다 과제당 약 63달러를 덜 쓰고도 파레토 리프트가 7점 높았습니다. 다만 오픈웨이트 모델은 40%의 실행에서 학습 전 기반 모델보다 품질이 낮지만 더 싼 체크포인트를 제출했고(이 경우의 88%가 양의 점수를 받음), 상위 5개 모델은 그런 실행이 약 10%에 그쳤습니다. Thinking Machines 자체 집계도 별도로 공개됐는데 두 표의 점수가 조금씩 다릅니다(자체 집계: Astra 31.4, Fable 5.2 28.7, Opus 5.5 26.9, GPT-6.2 Astra 24.6, Gemini 4 Neon 24.2).</p>
+
+      <p>Thinking Machines는 최상위 에이전트들이 과제 성능을 평균 30% 높이고, 그렇게 나온 파인튜닝 모델이 프런티어 모델 추론 비용의 1% 수준에 불과했다고 요약했습니다. Artificial Analysis가 공개한 SVG 재현 사례가 과정을 잘 보여 줍니다. GPT-6.3 Astra는 거의 10시간 동안 합성 데이터를 만들고, 자기 초기 체크포인트가 만든 SVG를 다시 학습에 넣고, 몇 차례 짧은 파인튜닝을 거쳐 제출해 비용을 약 20배 줄이면서 기반 모델(Inkling 2 Mini)보다 SVG 품질을 62% 높였습니다. 이는 받을 수 있는 점수의 절반가량을 얻은 결과입니다.</p>
+
+      <h2>오픈AI·에칭드: 모델이 28시간 만에 학습에 없던 칩용 커널을 로프라인 97%까지</h2>
+
+      <p>오픈AI는 12월 18일 AI 인퍼런스 칩 스타트업 에칭드(Etched)와 함께 진행한 커널 최적화 결과를 공개했습니다. 에칭드의 프로그래밍 모델과 아키텍처 문서만 주고 모델에 맡긴 결과, 학습 데이터에 없던 아키텍처에서 <strong>수치적으로 정확한 Kimi-K3 Gated MLA 커널</strong>을 만들고 <strong>28시간 만에 로프라인(이론 성능 상한)의 97%</strong>까지 최적화했습니다. 같은 내부 하네스로 바꾸면 일반 엔지니어와 AI 에이전트가 이미 손본 Kimi-K3 구현의 칩당 프리필 처리량도 30시간 만에 14.2% 올렸고, 출력은 원본과 코사인 유사도 0.999 이상으로 사실상 같았습니다.</p>
+
+      <p>디코드 단계도 개선됐습니다. 오픈AI에 따르면 DeepSeek-V3.1 671B의 디코드 성능을 동시 요청 수 C=1에서 27%, C=16에서 49%, C=256에서 116% 끌어올렸습니다. 새 가속기를 만들 때마다 커널을 손으로 최적화하는 작업이 추론 비용의 큰 병목인데, 모델이 문서만 보고도 이를 상당 부분 대신할 수 있다는 것이 이 실험의 요지입니다. 실제 상용 서비스에 적용됐다는 발표는 아니라서, 어디까지가 일반화되는지는 후속 검증이 필요합니다.</p>
+
+      <h2>마이크로소프트, 포스트양자 암호 전환 목표 2027년 말로…AI가 암호 공격 가속</h2>
+
+      <p>마이크로소프트는 12월 18일 애저 최고기술책임자 마크 러시노비치 명의의 보안 블로그에서 중요 제품·서비스의 하이브리드 포스트양자 암호(PQC) 전환 목표를 기존 2029년에서 <strong>2027년 말</strong>로 2년 앞당긴다고 발표했습니다. 이유는 양자컴퓨터보다 AI입니다. 최근 프런티어 AI 연구소들의 발견으로 AI가 현재 암호의 수학적 기반에 대한 새 공격을 찾아낼 수 있다는 위험이 커졌다는 것입니다. 러시노비치는 암호 자체가 뚫렸다는 뜻은 아니며, AI가 연구 속도를 높여 일부 알고리즘과 키 길이의 예상 수명이 짧아졌다고 설명했습니다.</p>
+
+      <p>미국 국가안보국(NSA)은 12월 2일 권고문에서 프런티어 기술 기업들이 현재 쓰이는 일부 암호 체계의 안전성에 영향을 주는 발견을 공개했다며 국가안보 시스템의 PQC 전환을 즉시 가속하라고 촉구했습니다. 마이크로소프트는 아마존·앤트로픽·애플·클라우드플레어·구글·메타·오픈AI·오라클과 함께 PQC 가속 도입 공동성명을 냈고, 리눅스 재단의 포스트양자 암호 연합(PQCA)에도 합류했습니다. 2027년 1월 말 로드맵을 다시 공개하고, 2027년 초에는 보안 노출 관리·퍼셉션에 암호 자산 목록화 기능을 추가하며, 소스코드에서는 MDASH가 암호 위험을 찾아 깃허브 코드 스캔 경고로 띄웁니다. 실무자에게 당장 할 일은 암호 의존성을 목록화하고, TLS 1.3과 하이브리드 PQC로 옮기는 것입니다.</p>
+
+      <h2>짧게: 오픈AI 스카이드라이브 윈도우 지원, Claude Code 2.1.353, AA 지능지수 v5.1</h2>
+
+      <p><strong>오픈AI 스카이드라이브(Skydive)가 윈도우로 갑니다.</strong> 12월 19일 오픈AI는 ChatGPT 데스크톱 앱의 스카이드라이브를 윈도우로 확대했습니다. Plus와 Business Standard 사용자는 2027년 1월 2일까지 윈도우·맥에서 주당 최대 1시간까지 무료로 시험할 수 있습니다. 출시 시점에 Pro(유럽경제지역·스위스·영국 제외)와 전 세계 Business Premium은 이미 쓸 수 있고, 맥 버전이 먼저 나왔습니다. 스카이드라이브는 화면을 실시간 영상으로 읽으며 포인터를 움직이고 클릭·입력하는 기능으로, 오픈AI는 이전 컴퓨터 사용 기능보다 10배 이상 빠르다고 주장합니다.</p>
+
+      <p><strong>Claude Code 2.1.353(12월 18일 20:34 UTC)이 나왔습니다.</strong> MCP 서버가 제공하는 스킬이 정식 출시(GA)됐고, <code>claude -p --output-format json</code>에 <code>earlier_results</code>가 추가됐습니다. 차단된 사이트·명령을 거부하고 다음 프롬프트로 넘어가는 <code>ctrl+x d</code>, Ghostty·kitty 터미널 전체 화면의 이미지 썸네일도 들어갔습니다. Claude Opus 4.1 퇴역 경고도 붙었습니다(버텍스에서는 9월 14일 퇴역, 베드록은 2027년 1월 8일).</p>
+
+      <p><strong>Artificial Analysis 지능지수 v5.1 최상위권</strong>도 12월 18일 갱신됐습니다. Claude Fable 5.2(max) 62점이 GPT-6.3 Astra(max) 61점을 바짝 앞섰고, Gemini 4 Neon(xhigh) 59점, Claude Opus 5.5(max) 55점, Gemini 4 Carbon(high) 55점, GPT-6.2 Sol(max) 54점 순입니다. 전날 다룬 Gemini Helium의 55점은 Opus 5.5·Carbon과 같은 대에 올라와 있습니다.</p>
+
+      <figure class="chart">
+        <svg viewBox="0 0 620 250" role="img" aria-labelledby="chart-b" preserveAspectRatio="xMidYMid meet">
+  <title id="chart-b">Artificial Analysis Intelligence Index v5.1 top scores</title>
+  <text class="ttl" x="0" y="14">Artificial Analysis 지능지수 v5.1 상위 6개 모델</text>
+  <line class="axis" x1="210" y1="28" x2="210" y2="215"/>
+  <text class="tick" x="210" y="228" text-anchor="middle">0</text>
+  <text class="lbl" x="0" y="49">Claude Fable 5.2 (max)</text>
+  <rect class="bar-hi" x="210" y="36" width="334.8" height="18"/>
+  <text class="val" x="552.8" y="49">62</text>
+  <text class="lbl" x="0" y="79">GPT-6.3 Astra (max)</text>
+  <rect class="bar" x="210" y="66" width="329.4" height="18"/>
+  <text class="val" x="547.4" y="79">61</text>
+  <text class="lbl" x="0" y="109">Gemini 4 Neon (xhigh)</text>
+  <rect class="bar-alt" x="210" y="96" width="318.6" height="18"/>
+  <text class="val" x="536.6" y="109">59</text>
+  <text class="lbl" x="0" y="139">Claude Opus 5.5 (max)</text>
+  <rect class="bar" x="210" y="126" width="297.0" height="18"/>
+  <text class="val" x="515.0" y="139">55</text>
+  <text class="lbl" x="0" y="169">Gemini 4 Carbon (high)</text>
+  <rect class="bar" x="210" y="156" width="297.0" height="18"/>
+  <text class="val" x="515.0" y="169">55</text>
+  <text class="lbl" x="0" y="199">GPT-6.2 Sol (max)</text>
+  <rect class="bar" x="210" y="186" width="291.6" height="18"/>
+  <text class="val" x="509.6" y="199">54</text>
+  <text class="tick" x="0" y="244">출처: Artificial Analysis Intelligence Index v5.1(2026-12-18), 각 모델 최고 추론 설정</text>
+</svg>
+        <figcaption>전체 1위는 Claude Fable 5.2(62)이고 GPT-6.3 Astra(61)가 1점 차로 뒤를 이었습니다. 상위 여섯 모델이 54~62점에 몰려 있어, 벤치마크 한두 점 차이로 모델을 고르기보다 업무별 비용과 안정성을 함께 봐야 합니다.</figcaption>
+      </figure>
+
+      <div class="aff-slot" data-aff-slot="ai-post-ko" data-aff-lang="ko"></div>
+
+      <aside class="tool-box" data-tool="ai-cost">
+        <p class="tool-badge">무료 웹툴</p>
+        <p class="tool-title">새 모델·파인튜닝 비용, 내 월 API 비용으로 바꿔 보기</p>
+        <p class="tool-body">상위 모델 간 지능지수 차이가 몇 점에 불과할 때는 같은 업무량에 얼마가 드는지가 결정적입니다. AI API 비용 계산기에서 GPT·클로드·제미나이 모델 3개를 나란히 놓고 캐싱·배치 할인까지 반영한 월 비용을 달러와 원화로 확인할 수 있습니다.</p>
+        <p class="tool-cta"><a href="../tools/ai-cost/" data-tool-link="ai-cost">AI API 비용 계산기 열기 →</a></p>
+      </aside>
+
+      <div class="disclaimer">
+        <h2>안내</h2>
+        <p>이 글은 공개된 공식 문서와 보도를 정리한 정보 제공 목적의 콘텐츠이며, 특정 제품의 도입을 권유하지 않습니다.</p>
+        <ul>
+          <li>앤트로픽의 프리트레이닝 연구 차단·학습 단계 제한 내용은 회사가 2026년 12월 18일 공개한 글과 로이터·CNBC 보도를 기준으로 했습니다. 다음 Opus 모델의 실제 차단 범위와 동작은 출시 시점에 달라질 수 있습니다.</li>
+          <li>Rattle·AnTT는 감사되지 않은 연구용 프리뷰이며 프로덕션 사용이 금지돼 있습니다. 저장소 데모 수치(zlib 약 1.5배 등)는 예비 벤치마크이고, 파서 버그 보고는 커뮤니티 이슈 기준입니다.</li>
+          <li>TinkerBench 점수는 Thinking Machines 자체 집계와 Artificial Analysis 독립 집계가 조금 다르며, 이 글의 표·차트는 Artificial Analysis TinkerBench-AA 리더보드를 따랐습니다. 250달러 예산과 20개 과제라는 평가 조건에 따른 결과입니다.</li>
+          <li>오픈AI·에칭드 커널 최적화 수치는 오픈AI 연구 블로그에 공개된 특정 실험 결과로, 상용 서비스 성능이나 모든 칩 아키텍처로 일반화된다고 보장되지 않습니다.</li>
+          <li>마이크로소프트의 포스트양자 전환 일정은 목표이며, 2027년 1월 말 로드맵이 따로 예고돼 있습니다. 암호가 이미 뚫렸다는 뜻이 아닙니다.</li>
+          <li>캘리포니아 가처분 신청은 원고들의 신청일 뿐 법원의 명령이나 판단이 아닙니다.</li>
+        </ul>
+      </div>
+
+      <div class="article-foot">
+        <a href="../index.html">← 홈으로</a>
+        <a href="../about.html">편집 원칙 보기 →</a>
+      </div>
+
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-disclaimer">
+      <strong>투자 유의사항</strong> — 본 사이트의 모든 글은 정보 제공을 목적으로 하며, 특정 종목이나 자산의 매수·매도를 권유하지 않습니다. 수치는 작성 시점에 공개된 자료를 기준으로 하며 이후 달라질 수 있습니다. 투자 판단과 그 결과에 대한 책임은 투자자 본인에게 있습니다.
+    </p>
+    <div class="footer-bottom">
+      <span>© 2026 월가 &amp; 코인 데일리 (WallSt &amp; Coin Daily)</span>
+      <nav class="footer-links" aria-label="바닥글 메뉴">
+        <a href="../about.html">소개 및 편집 원칙</a>
+        <a href="../privacy.html">개인정보처리방침</a>
+        <a href="https://github.com/MJ-Kiyo/MJ-Kiyo.github.io" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/affiliates.js?v=20261219-2" defer></script>
+</body>
+</html>
