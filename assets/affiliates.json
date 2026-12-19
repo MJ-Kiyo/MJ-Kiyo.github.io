@@ -40,6 +40,16 @@
       "url": "https://app.invoicing.co/#/register?rc=7mum7uhd8q2njqhtxwxlisnsvlahyrf4",
       "cta": { "ko": "Invoice Ninja 무료로 시작 →", "en": "Start Invoice Ninja free →" }
     },
+    "wise": {
+      "name": "Wise",
+      "url": "",
+      "cta": { "ko": "Wise Business 살펴보기 →", "en": "See Wise Business →" }
+    },
+    "payoneer": {
+      "name": "Payoneer",
+      "url": "",
+      "cta": { "ko": "Payoneer 수수료 보기 →", "en": "See Payoneer fees →" }
+    },
     "digitalocean": {
       "name": "DigitalOcean",
       "url": "",
@@ -436,6 +446,48 @@
       },
       "secondaryCopy": {
         "en": "Wondering what it costs to host it? Compare DigitalOcean pricing →"
+      }
+    },
+    "freelance-en": {
+      "lang": "en",
+      "program": "wise",
+      "fallback": "invoiceninja",
+      "secondary": "payoneer",
+      "copy": {
+        "en": {
+          "title": "Get paid like a US business — invoices that match your rate.",
+          "body": "Wise Business gives US freelancers multi-currency account details and invoices that let clients pay in their own currency at the mid-market rate."
+        }
+      },
+      "fallbackCopy": {
+        "en": {
+          "title": "Set the rate, then send the invoice that matches it.",
+          "body": "Invoice Ninja turns your billable hours into a branded invoice with a due date, payment link and automatic reminders — free to start."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Prefer another payout rail? Compare Payoneer for international clients →"
+      }
+    },
+    "freelance-ko": {
+      "lang": "ko",
+      "program": "kr-tax-refund-cpa",
+      "fallback": "coupang-book-freelance",
+      "secondary": "coupang-invoice-forms",
+      "copy": {
+        "ko": {
+          "title": "단가를 정했으면, 5월 종합소득세 정산도 준비해 두세요.",
+          "body": "3.3% 떼고 받은 돈과 실제 낼 세금이 다르면 5월에 돌려받거나 더 낼 수 있습니다. 예상 환급액부터 확인해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "단가를 정했으면, 5월 종합소득세 정산도 준비해 두세요.",
+          "body": "3.3% 원천징수와 경비 처리, 종합소득세 신고 절차를 다룬 도서를 쿠팡에서 볼 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "프리랜서 거래에 필요한 세금계산서·거래명세서 양식은 쿠팡에서 →"
       }
     }
   }

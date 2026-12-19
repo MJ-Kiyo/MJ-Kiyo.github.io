@@ -248,16 +248,36 @@
       .catch(function () { failSafe(); });
   }
 
+  // 본문 인라인 웹툴 카드(.tool-box) 클릭을 GA4 tool_click 이벤트로 기록한다.
+  // 카드의 링크 자체는 정적 HTML(내부 링크)이므로 자바스크립트가 없어도 이동한다.
+  function trackToolClicks() {
+    document.addEventListener('click', function (ev) {
+      var target = ev.target;
+      var link = target && target.closest ? target.closest('.tool-box a[data-tool-link]') : null;
+      if (!link || typeof window.gtag !== 'function') return;
+      window.gtag('event', 'tool_click', {
+        tool: link.getAttribute('data-tool-link'),
+        page: location.pathname,
+        placement: 'post-inline'
+      });
+    });
+  }
+
   // 디버그·검증용(콘솔에서 Affiliates.render(cfg) 로 특정 설정을 즉시 시험할 수 있다).
   window.Affiliates = {
     render: init,
     hideAll: failSafe,
-    version: '2026-12-19'
+    version: '2026-12-19-2'
   };
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', boot);
-  } else {
+  function start() {
     boot();
+    trackToolClicks();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
   }
 })();

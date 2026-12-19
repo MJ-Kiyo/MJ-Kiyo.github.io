@@ -1,0 +1,683 @@
+/* 프리랜서 시급·세금 역산 계산기 — 도구 전용 스타일
+   style.css 의 색·서체 변수를 그대로 쓰고, 계산기 UI만 이 파일에서 정의합니다. */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── 머리말 ─────────────────────────────────────────── */
+
+.tool-head {
+  padding-top: clamp(34px, 5vw, 54px);
+  padding-bottom: clamp(22px, 3vw, 30px);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.t-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+.t-eyebrow::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.tool-head h1 {
+  margin: 0 0 14px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 4.2vw, 2.6rem);
+  font-weight: 500;
+  letter-spacing: -0.028em;
+  line-height: 1.24;
+}
+
+.tool-head .lede {
+  max-width: 64ch;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.t-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.t-chips li {
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  font-size: 0.76rem;
+  color: var(--ink-3);
+  letter-spacing: 0.01em;
+}
+
+/* ── 계산기 공통 패널 ───────────────────────────────── */
+
+.t-calc {
+  margin-top: clamp(22px, 3vw, 34px);
+  display: grid;
+  gap: 16px;
+}
+
+.t-panel {
+  padding: clamp(18px, 2.6vw, 28px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.t-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-bottom: 18px;
+}
+
+.t-panel-title {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.t-panel-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+
+/* ── 프리셋 ─────────────────────────────────────────── */
+
+.t-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.t-preset {
+  padding: 8px 15px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.t-preset:hover {
+  border-color: var(--gold);
+  background: var(--gold-soft);
+  color: var(--gold-ink);
+}
+.t-preset[aria-pressed="true"] {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: #f1eee7;
+}
+.t-preset:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* ── 입력 필드 ──────────────────────────────────────── */
+
+.t-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(232px, 1fr));
+  gap: 20px 26px;
+}
+
+.t-field { min-width: 0; }
+
+.t-field-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.t-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  letter-spacing: -0.005em;
+}
+
+.t-field .t-sub {
+  font-size: 0.72rem;
+  color: var(--ink-3);
+}
+
+.t-input {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+}
+.t-input:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(184, 147, 82, 0.16);
+}
+
+.t-input input[type="number"] {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.98rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.t-input input[type="number"]::-webkit-outer-spin-button,
+.t-input input[type="number"]::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+.t-input input[type="number"]:focus { outline: none; }
+
+.t-unit {
+  flex: none;
+  color: var(--ink-3);
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+
+.t-field input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 16px;
+  margin: 5px 0 0;
+  background: transparent;
+  cursor: pointer;
+}
+.t-field input[type="range"]::-webkit-slider-runnable-track {
+  height: 2px;
+  background: linear-gradient(to right, var(--gold) 0 var(--fill, 0%), var(--line-strong) var(--fill, 0%) 100%);
+}
+.t-field input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 13px;
+  height: 13px;
+  margin-top: -5.5px;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 1px var(--line-strong);
+}
+.t-field input[type="range"]::-moz-range-track {
+  height: 2px;
+  background: var(--line-strong);
+}
+.t-field input[type="range"]::-moz-range-progress {
+  height: 2px;
+  background: var(--gold);
+}
+.t-field input[type="range"]::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.t-checkline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line);
+  font-size: 0.82rem;
+  color: var(--ink-2);
+}
+
+.t-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.t-check input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--gold);
+}
+
+/* ── 모델 선택 ──────────────────────────────────────── */
+
+.t-models {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.t-model select {
+  width: 100%;
+  padding: 10px 34px 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236c7684' stroke-width='1.6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+}
+.t-model select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.t-model .t-slot {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+/* ── 결과 카드 ──────────────────────────────────────── */
+
+.t-results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.t-result {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px 18px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.t-result.is-best {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px var(--gold) inset;
+}
+.t-result[hidden] { display: none; }
+.t-result.is-off {
+  background: var(--surface-2);
+  color: var(--ink-3);
+}
+
+.t-best {
+  position: absolute;
+  top: -9px;
+  right: 14px;
+  padding: 2px 9px;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.t-vendor {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.t-result h3 {
+  margin: 3px 0 14px;
+  font-family: var(--font-serif);
+  font-size: 1.14rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.t-cost {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3.2vw, 2.05rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.t-cost small {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink-3);
+}
+
+.t-krw {
+  margin: 5px 0 16px;
+  font-size: 0.86rem;
+  color: var(--ink-2);
+}
+
+.t-breakdown {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.81rem;
+}
+.t-breakdown > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.t-breakdown dt {
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.t-breakdown dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+  text-align: right;
+}
+
+.t-save {
+  margin: 12px 0 0;
+  padding: 8px 10px;
+  background: var(--gold-soft);
+  color: var(--gold-ink);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.t-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+  color: var(--ink-3);
+}
+.t-summary strong { color: var(--ink-2); font-weight: 600; }
+
+.t-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.t-btn {
+  padding: 7px 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.t-btn:hover { border-color: var(--gold); color: var(--gold-ink); }
+.t-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+.t-msg {
+  min-height: 1.2em;
+  font-size: 0.78rem;
+  color: var(--gold-ink);
+}
+
+/* ── 세금 방식 선택·연간 명세 ───────────────────────── */
+
+.t-select select {
+  width: 100%;
+  padding: 10px 34px 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236c7684' stroke-width='1.6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+}
+.t-select select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.t-select .t-slot {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.t-ledger {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0 30px;
+  margin: 16px 0 0;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.t-ledger > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.84rem;
+}
+.t-ledger > div:last-child { border-bottom: 0; }
+.t-ledger dt { color: var(--ink-3); }
+.t-ledger dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+  text-align: right;
+}
+.t-ledger > div.total { font-weight: 700; }
+.t-ledger > div.total dt { color: var(--ink); }
+.t-ledger > div.total dd { color: var(--ink); }
+.t-ledger > div.good dd { color: var(--gold-ink); }
+
+html[lang="ko"] .only-en,
+html[lang="en"] .only-ko { display: none !important; }
+
+.t-note strong { color: var(--ink); }
+
+/* ── 본문 섹션 ──────────────────────────────────────── */
+
+.t-section {
+  padding-top: clamp(34px, 5vw, 52px);
+}
+.t-section > h2 {
+  margin: 0 0 14px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.24rem, 2.4vw, 1.5rem);
+  font-weight: 500;
+  letter-spacing: -0.018em;
+}
+.t-section > p {
+  max-width: 72ch;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.t-table { margin-top: 18px; }
+.t-table th.num, .t-table td.num { text-align: right; }
+.t-table td code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+.t-table caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 0.78rem;
+  color: var(--ink-3);
+  padding-bottom: 10px;
+}
+.t-table tbody th {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.t-note {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--gold);
+  background: var(--surface-2);
+  font-size: 0.83rem;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+.t-note p { margin: 0 0 0.5em; }
+.t-note p:last-child { margin-bottom: 0; }
+
+.t-steps {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 12px;
+}
+.t-steps li {
+  position: relative;
+  padding-left: 42px;
+  font-size: 0.92rem;
+  color: var(--ink-2);
+  line-height: 1.72;
+  counter-increment: step;
+}
+.t-steps li::before {
+  content: counter(step, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 1px;
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  color: var(--gold);
+  letter-spacing: 0.02em;
+}
+.t-steps strong { color: var(--ink); font-weight: 600; }
+
+.t-srcs {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 9px;
+  font-size: 0.88rem;
+}
+.t-srcs li { color: var(--ink-2); }
+.t-srcs span { color: var(--ink-3); }
+
+.t-faq { margin-top: 8px; display: grid; gap: 2px; }
+.t-faq details {
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+}
+.t-faq summary {
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  list-style: none;
+}
+.t-faq summary::-webkit-details-marker { display: none; }
+.t-faq summary::after {
+  content: "+";
+  float: right;
+  color: var(--gold);
+  font-weight: 400;
+}
+.t-faq details[open] summary::after { content: "–"; }
+.t-faq p {
+  margin: 10px 0 0;
+  font-size: 0.89rem;
+  line-height: 1.78;
+  color: var(--ink-2);
+}
+
+.t-footnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: clamp(34px, 5vw, 48px);
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 0.84rem;
+}
+.t-footnav a { color: var(--gold-ink); text-decoration: none; font-weight: 600; }
+
+/* ── 반응형 ─────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+  .t-models { grid-template-columns: 1fr 1fr; }
+  .t-results { grid-template-columns: 1fr; }
+  .t-result { padding: 20px 18px 18px; }
+}
+
+@media (max-width: 560px) {
+  .t-models { grid-template-columns: 1fr; }
+  .t-presets { gap: 6px; }
+  .t-preset { padding: 7px 12px; font-size: 0.8rem; }
+  .t-field-top { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .t-summary { flex-direction: column; align-items: flex-start; }
+  .t-table { font-size: 0.8rem; }
+}
+
+@media print {
+  .t-panel, .t-result { box-shadow: none; }
+  .t-presets, .t-actions { display: none; }
+}

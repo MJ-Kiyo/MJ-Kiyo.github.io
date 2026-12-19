@@ -143,9 +143,109 @@
   .aff-card .aff-cta a { width: 100%; justify-content: center; }
 }
 
+/* ── 본문 인라인 웹툴 카드 ─────────────────────────────────
+   제휴 카드와 같은 톤(네이비·골드)이지만 내부 무료 웹툴로 이어지는 맥락형 박스다.
+   링크는 게재 글이 아닌 자사 도구이므로 rel=sponsored 를 붙이지 않는다.
+   HTML: <aside class="tool-box" data-tool="ai-cost"> … <a data-tool-link="ai-cost"> */
+
+.tool-box {
+  margin: clamp(28px, 4vw, 44px) 0 0;
+  padding: 20px 24px 18px;
+  background: var(--surface-2, #f1efe9);
+  border: 1px solid var(--line, #e2ded4);
+  border-top: 2px solid var(--navy, #0f1c2e);
+  border-radius: var(--radius, 3px);
+  color: var(--ink, #0f1c2e);
+}
+
+.tool-box .tool-badge {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 9px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--navy, #0f1c2e);
+  background: var(--gold-soft, #efe7d6);
+  border: 1px solid rgba(184, 147, 82, 0.55);
+  border-radius: 2px;
+}
+
+.tool-box .tool-title {
+  margin: 0 0 6px;
+  font-family: var(--font-serif, "Newsreader", "Noto Serif KR", Georgia, serif);
+  font-size: clamp(1.04rem, 1.9vw, 1.22rem);
+  font-weight: 600;
+  line-height: 1.42;
+  letter-spacing: -0.012em;
+  color: var(--ink, #0f1c2e);
+  word-break: keep-all;
+}
+
+.tool-box .tool-body {
+  max-width: 70ch;
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ink-2, #3e4c5c);
+}
+
+.tool-box .tool-cta {
+  margin: 0;
+}
+
+.tool-box .tool-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-family: var(--font-sans, Pretendard, sans-serif);
+  font-size: 0.89rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #f1eee7;
+  text-decoration: none;
+  background: var(--navy, #0f1c2e);
+  border: 1px solid var(--gold, #b89352);
+  border-radius: 2px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.tool-box .tool-cta a:hover,
+.tool-box .tool-cta a:focus-visible {
+  color: #ffffff;
+  background: var(--navy-2, #16283f);
+}
+
+.tool-box .tool-secondary {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line, #e2ded4);
+  font-size: 0.83rem;
+  line-height: 1.65;
+  color: var(--ink-3, #6c7684);
+}
+
+.tool-box .tool-secondary a {
+  color: var(--gold-ink, #8a6a32);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.tool-box .tool-secondary a:hover { color: var(--gold, #b89352); }
+
+@media (max-width: 560px) {
+  .tool-box { padding: 16px 16px 14px; }
+  .tool-box .tool-cta a { width: 100%; justify-content: center; }
+}
+
 /* 인쇄·PDF 저장 시 제휴 카드는 절대 찍히지 않는다. */
 @media print {
   .aff-slot { display: none !important; }
   .aff-card,
-  .aff-inline { display: none !important; }
+  .aff-inline,
+  .tool-box { display: none !important; }
 }

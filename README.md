@@ -23,11 +23,15 @@ en/tools/ai-cost/index.html                 웹툴 01 — AI API Cost Calculator
 tools/estimate/index.html                   웹툴 02 — 견적서·인보이스 생성기 (한국어)
 en/tools/estimate/index.html                웹툴 02 — Estimate & Invoice Generator (영문)
 tools/biz-calc/index.html                   웹툴 03 — 소상공인 세금·서류 묶음 (한국어 전용, 영문판 없음)
+tools/freelance-rate/index.html             웹툴 04 — 프리랜서 시급·세금 역산 계산기 (한국어)
+en/tools/freelance-rate/index.html          웹툴 04 — Freelance Rate & Tax Calculator (영문)
 404.html                                    없는 페이지 안내
 style.css                                   공통 스타일 (라이트/다크 자동, 두 언어 공용)
 assets/ai-cost-tool.css, ai-cost-tool.js    웹툴 01 전용 스타일·계산 로직 (단가표는 JS 상단 MODELS에 한곳에 모여 있다)
 assets/estimate-tool.css, estimate-tool.js  웹툴 02 전용 스타일·계산 로직 (업종 프리셋·문구는 JS 상단 PRESETS·TXT에 모여 있다)
 assets/biz-calc-tool.css, biz-calc-tool.js  웹툴 03 전용 스타일·계산 로직 (기준금액·부가가치율은 JS 상단 LIMIT_SIMPLE·LIMIT_EXEMPT·INDUSTRIES에 모여 있다. 문서 서식·인쇄 CSS는 estimate-tool.css를 그대로 쓴다)
+assets/freelance-rate-tool.css, .js        웹툴 04 전용 스타일·계산 로직 (미국 SE율·한국 종합소득세 구간은 JS 상단 US_SE_BASE·US_SE_RATE·KR_BRACKETS에 모여 있다)
+scripts/ping_indexnow.py                    IndexNow 즉시 색인 제출 유틸 + 루트의 {KEY}.txt(IndexNow 키 파일)
 assets/images/                              글 커버·삽화 (16:9) — YYYY-MM-DD-cover.png(월가·코인), YYYY-MM-DD-ai-cover.png(AI 브리핑), logo-512.png은 구조화 데이터 publisher 로고
 feed.xml                                    RSS 2.0 피드 (한국어)
 en/feed.xml                                 RSS 2.0 피드 (영문)
@@ -143,26 +147,30 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 
 ## 웹툴 (tools/)
 
-무료 웹툴 세 개를 운영한다. 모두 백엔드 없는 정적 파일이고, 홈의 `#tools` 섹션과 내비게이션 ‘웹툴’(`./index.html#tools`)에서 연결된다.
+무료 웹툴 네 개를 운영한다. 모두 백엔드 없는 정적 파일이고, 홈의 `#tools` 섹션과 내비게이션 ‘웹툴’(`./index.html#tools`)에서 연결된다.
 
 | 웹툴 | 한국어 | 영문 | 전용 자산 |
 | --- | --- | --- | --- |
 | 01 AI API 비용 계산기 | `tools/ai-cost/` | `en/tools/ai-cost/` | `assets/ai-cost-tool.css`·`.js` |
 | 02 견적서·인보이스 생성기 | `tools/estimate/` | `en/tools/estimate/` | `assets/estimate-tool.css`·`.js` |
 | 03 소상공인 세금·서류 묶음 | `tools/biz-calc/` | 없음(한국 세법 전용) | `assets/biz-calc-tool.css`·`.js` + `estimate-tool.css` |
+| 04 프리랜서 시급·세금 역산 계산기 | `tools/freelance-rate/` | `en/tools/freelance-rate/` | `assets/freelance-rate-tool.css`·`.js` |
 
 - 견적서·인보이스 생성기는 한 쌍의 HTML(`tools/estimate/`, `en/tools/estimate/`)이 같은 `assets/estimate-tool.js`·`.css`를 쓰고, 페이지마다 `<script>window.ESTIMATE_I18N = { lang: 'ko' | 'en' }</script>`로 언어만 바꿔 준다. 문서 종류별 표기는 JS의 `DOCS`, 화면 문구는 `TXT`, 업종 프리셋은 `PRESETS`에 모여 있으니 문구·샘플 단가를 고칠 때는 그 세 곳만 손보면 된다.
 - 소상공인 세금·서류 묶음(`tools/biz-calc/`)은 한국 세법이 대상이라 영문판을 두지 않는다. 그래서 이 페이지만 헤더에 언어 전환 링크가 없고, `hreflang` 대신 `canonical`만 둔다. 네 탭(부가세 계산기·3.3% 원천징수·세금계산서 역산·거래명세서)을 한 페이지에서 `role="tab"`으로 전환하며, 계산 기준값은 JS 상단 `LIMIT_SIMPLE`(1억 400만 원)·`LIMIT_EXEMPT`(4,800만 원)·`INDUSTRIES`(업종별 부가가치율)에 모여 있다. 법령이 바뀌면 이 세 곳과 본문 표·FAQ의 조문 표기를 함께 고친다.
 - 웹툴 03의 문서 서식(거래명세서 미리보기·인쇄)은 `estimate-tool.css`의 `sheet-*` 클래스와 `@media print` 규칙을 그대로 재사용한다. 2호의 엔진을 그대로 쓰므로, 인쇄 규칙을 고칠 때는 두 웹툴을 함께 확인한다.
-- 두 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 다섯 개 웹툴 URL, `llms.txt`의 `## Tools` 다섯 줄을 다시 만들 때도 빠뜨리지 않는다.
-- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css` 값은 `?v=20261217-1`·`biz-calc-tool.js` 값은 `?v=20261217-2`.
+- 웹툴 04(`tools/freelance-rate/`, `en/tools/freelance-rate/`)는 같은 `assets/freelance-rate-tool.js`·`.css`를 쓰고 페이지 `lang`에 따라 갈린다. 영문판은 미국 자영업세(순이익의 92.35%에 15.3%, 절반 소득세 공제)와 연방+주 실효소득세율, 국문판은 3.3% 원천징수 모드와 종합소득세 누진세율(소득세법 제55조, 지방소득세 10%) 모드를 쓴다. 세율·구간은 JS 상단 상수(`US_SE_BASE`, `US_SE_RATE`, `US_INCOME_RATE`, `KR_BRACKETS`, `KR_WH_RATE`)와 두 페이지의 표·FAQ를 함께 고친다.
+- 모든 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 열여덟 개 웹툴 URL, `llms.txt`의 `## Tools` 열여덟 줄을 다시 만들 때도 빠뜨리지 않는다.
+- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css` 값은 `?v=20261217-1`·`biz-calc-tool.js` 값은 `?v=20261217-2`, `freelance-rate-tool.css`·`.js` 값은 `?v=20261219-1`. 공통 `style.css`는 `?v=20261219-4`, `affiliates.css`·`affiliates.js`는 `?v=20261219-2`.
 
 ## 제휴(어필리에이트) 슬롯
 
-- 공통 파일은 `assets/affiliates.json`(설정·문구), `assets/affiliates.js`(렌더러), `assets/affiliates.css`(카드 스타일·인쇄 숨김) 세 개다. 모든 페이지에서 상대 경로(`../assets/affiliates.css?v=20261219-1`, `../assets/affiliates.js?v=20261219-1` 등)로 불러온다.
+- 공통 파일은 `assets/affiliates.json`(설정·문구), `assets/affiliates.js`(렌더러), `assets/affiliates.css`(카드 스타일·인쇄 숨김) 세 개다. 모든 페이지에서 상대 경로(`../assets/affiliates.css?v=20261219-2`, `../assets/affiliates.js?v=20261219-2` 등)로 불러온다.
 - 각 페이지에는 `<div class="aff-slot" data-aff-slot="..." data-aff-lang="ko|en"></div>` 한 줄을 둔다. JS가 `affiliates.json`의 `slots[<id>]`를 보고, 해당 프로그램의 `url`이 비어 있으면 아무것도 그리지 않고 슬롯을 `hidden` 처리한다(빈 div는 CSS `.aff-slot:empty { display:none }`).
 - **제휴 링크를 받으면 `assets/affiliates.json`의 `programs.<key>.url` 값만 채우고 커밋·푸시하면 된다.** 코드·HTML은 다시 손댈 필요가 없다. 모든 `url`은 받기 전까지 `""`로 둔다.
-- 슬롯 ID: 영문 견적 9종 `estimate-en-hub`·`estimate-en-roofing`·`-hvac`·`-plumbing`·`-painting`·`-electrical`·`-landscaping`·`-cleaning`·`-handyman`, 국문 견적 `estimate-ko`, 소상공인 `bizcalc-ko-hub`·`bizcalc-ko-vat`·`bizcalc-ko-wh`·`bizcalc-ko-st`, AI 비용 `aicost-ko`·`aicost-en`, 블로그 `market-post-ko`·`market-post-en`·`ai-post-ko`·`ai-post-en`.
+- 슬롯 ID: 영문 견적 9종 `estimate-en-hub`·`estimate-en-roofing`·`-hvac`·`-plumbing`·`-painting`·`-electrical`·`-landscaping`·`-cleaning`·`-handyman`, 국문 견적 `estimate-ko`, 소상공인 `bizcalc-ko-hub`·`bizcalc-ko-vat`·`bizcalc-ko-wh`·`bizcalc-ko-st`, AI 비용 `aicost-ko`·`aicost-en`, 프리랜서 단가 `freelance-ko`·`freelance-en`, 블로그 `market-post-ko`·`market-post-en`·`ai-post-ko`·`ai-post-en`.
+- `freelance-en` 슬롯은 1차 `wise`, 대체 `invoiceninja`(현재 활성 URL), 보조 `payoneer` 순서다. Wise·Payoneer는 `programs`에 이름과 CTA만 있고 `url`이 비어 있어 지금은 Invoice Ninja 카드만 보이며, 링크를 받으면 `url`만 채우면 된다. `freelance-ko`는 1차 `kr-tax-refund-cpa`, 대체 `coupang-book-freelance`, 보조 `coupang-invoice-forms`다.
+- 블로그 글 본문의 인라인 웹툴 카드(`<aside class="tool-box" data-tool="…">`)는 제휴 슬롯과 별개인 내부 링크 박스로, 스타일은 `affiliates.css`의 `.tool-box`, 클릭 추적은 `affiliates.js`의 GA4 `tool_click` 이벤트를 쓴다. 링크는 정적 HTML로 들어가고 `rel="sponsored"`를 붙이지 않는다.
 - 국문 세금 슬롯(`estimate-ko`, `bizcalc-ko-hub`, `bizcalc-ko-vat`, `bizcalc-ko-wh`)은 1차 `program`(국내 CPA 캠페인)이 비어 있으면 `fallback`(쿠팡 상품)으로 자동 대체되고, CPA 링크가 들어오면 1차 카드 + 쿠팡 보조 텍스트 링크로 바뀐다.
 - 카드에는 `광고 · 제휴`/`Ad · Affiliate` 배지, 고지 문구(`disclosures`), `rel="sponsored noopener"`·`target="_blank"` 링크, GA4 `affiliate_click` 이벤트(`slot`, `program`, `page`, `placement`)가 들어간다.
 - `@media print`에서 `.aff-slot`과 카드를 숨기므로 견적·세금 도구의 PDF 인쇄물에는 제휴 카드가 찍히지 않는다.

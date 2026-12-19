@@ -29,6 +29,8 @@
 - [부가세 계산기](https://mj-kiyo.github.io/tools/biz-calc/vat/): 소상공인 세금·서류 묶음의 부가세 탭 전용 페이지. 공급가액 ↔ 합계금액(부가세 10%) 양방향 계산, 일반과세자·간이과세자 연 납부세액 비교(간이과세 1억 400만 원·납부면제 4,800만 원 미만·업종별 부가가치율 15~40%), 2026년 기준표와 근거 조문, 부가세 FAQ.
 - [3.3% 원천징수 계산기](https://mj-kiyo.github.io/tools/biz-calc/withholding-33/): 프리랜서 3.3% 원천징수 전용 페이지. 세전 계약금 ↔ 실수령액 양방향 역산, 소득세 3%·개인지방소득세 0.3% 분리 표시, 5월 종합소득세 정산과 근거 조문(소득세법 제129조·지방세법 제103조의13), FAQ.
 - [거래명세서 무료 작성기](https://mj-kiyo.github.io/tools/biz-calc/statement/): 거래명세서 전용 페이지. 공급자·공급받는자 정보와 품목·규격·수량·단가를 넣어 공급가액·세액·합계금액을 계산하고 A4 한 장 인쇄·PDF 저장, 입력 내용은 브라우저에 자동 저장.
+- [프리랜서 시급·세금 역산 계산기](https://mj-kiyo.github.io/tools/freelance-rate/): 목표 연 실수령액에서 거꾸로 필요한 연 매출과 시간당 청구 단가·일당·월 매출 목표를 계산하는 무료 도구. 연 근무 주수·주당 청구 가능 시간·사업 경비와 3.3% 원천징수 또는 종합소득세 누진세율(소득세법 제55조)+지방소득세 10%를 반영하고, 5월 정산 추가납부·환급 예상액과 세율표·계산식·근거 법령을 본문에 그대로 실었습니다. 입력 내용은 브라우저에만 저장됩니다.
+- [Freelance Rate & Tax Calculator](https://mj-kiyo.github.io/en/tools/freelance-rate/): the same free calculator in English for US freelancers. Enter a target annual take-home income, working weeks, billable hours and business expenses to get the hourly rate, day rate and monthly revenue after 15.3% self-employment tax (on 92.35% of net earnings, half deductible) and an adjustable federal and state effective income tax rate, with a revenue and tax breakdown.
 
 ## Latest Briefings (KO)
 
