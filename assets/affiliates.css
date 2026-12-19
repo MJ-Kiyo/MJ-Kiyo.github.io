@@ -1,0 +1,151 @@
+/* 월가 & 코인 데일리 — 제휴(어필리에이트) 추천 카드
+   네이비(#0F1C2E)·샴페인 골드(#B89352) 톤. style.css 변수를 쓰고 라이트/다크 모드를 자동으로 따른다.
+   URL 이 비어 있는 슬롯은 JS 가 hidden 처리하며, 빈 div 도 공간을 차지하지 않는다. */
+
+.aff-slot:empty { display: none; }
+.aff-slot[hidden] { display: none !important; }
+
+.aff-card {
+  margin: clamp(28px, 4vw, 44px) 0 0;
+  padding: 20px 24px 18px;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--line, #e2ded4);
+  border-left: 3px solid var(--gold, #b89352);
+  border-radius: var(--radius, 3px);
+  color: var(--ink, #0f1c2e);
+  box-shadow: var(--shadow);
+}
+
+.aff-card .aff-badge,
+.aff-inline .aff-badge {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 9px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #f1eee7;
+  background: var(--navy, #0f1c2e);
+  border: 1px solid rgba(184, 147, 82, 0.55);
+  border-radius: 2px;
+}
+
+.aff-card .aff-title {
+  margin: 0 0 6px;
+  font-family: var(--font-serif, "Newsreader", "Noto Serif KR", Georgia, serif);
+  font-size: clamp(1.04rem, 1.9vw, 1.22rem);
+  font-weight: 600;
+  line-height: 1.42;
+  letter-spacing: -0.012em;
+  color: var(--ink, #0f1c2e);
+  word-break: keep-all;
+}
+
+.aff-card .aff-body {
+  max-width: 70ch;
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ink-2, #3e4c5c);
+}
+
+.aff-card .aff-cta {
+  margin: 0 0 12px;
+}
+
+.aff-card .aff-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-family: var(--font-sans, Pretendard, sans-serif);
+  font-size: 0.89rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #f1eee7;
+  text-decoration: none;
+  background: var(--navy, #0f1c2e);
+  border: 1px solid var(--gold, #b89352);
+  border-radius: 2px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.aff-card .aff-cta a:hover,
+.aff-card .aff-cta a:focus-visible {
+  color: #ffffff;
+  background: var(--navy-2, #16283f);
+}
+
+.aff-card .aff-note {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--ink-3, #6c7684);
+}
+
+.aff-card .aff-secondary {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line, #e2ded4);
+  font-size: 0.83rem;
+  line-height: 1.65;
+  color: var(--ink-3, #6c7684);
+}
+
+.aff-card .aff-secondary a {
+  color: var(--gold-ink, #8a6a32);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.aff-card .aff-secondary a:hover { color: var(--gold, #b89352); }
+
+.aff-card .aff-disclosure {
+  margin: 10px 0 0;
+  font-size: 0.73rem;
+  line-height: 1.6;
+  color: var(--ink-3, #6c7684);
+}
+
+.aff-inline {
+  margin: clamp(20px, 3vw, 30px) 0 0;
+  padding: 12px 16px;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--ink-2, #3e4c5c);
+  background: var(--surface-2, #f1efe9);
+  border: 1px solid var(--line, #e2ded4);
+  border-left: 3px solid var(--gold, #b89352);
+  border-radius: var(--radius, 3px);
+}
+
+.aff-inline .aff-badge { margin: 0 6px 0 0; }
+
+.aff-inline .aff-inline-link {
+  color: var(--gold-ink, #8a6a32);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.aff-inline .aff-disclosure {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.73rem;
+  color: var(--ink-3, #6c7684);
+}
+
+@media (max-width: 560px) {
+  .aff-card { padding: 16px 16px 14px; }
+  .aff-card .aff-cta a { width: 100%; justify-content: center; }
+}
+
+/* 인쇄·PDF 저장 시 제휴 카드는 절대 찍히지 않는다. */
+@media print {
+  .aff-slot { display: none !important; }
+  .aff-card,
+  .aff-inline { display: none !important; }
+}

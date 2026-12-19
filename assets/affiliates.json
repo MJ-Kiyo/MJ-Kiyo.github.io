@@ -1,0 +1,379 @@
+{
+  "updated": "2026-12-19",
+  "enabled": true,
+  "badges": {
+    "ko": "광고 · 제휴",
+    "en": "Ad · Affiliate"
+  },
+  "disclosures": {
+    "ko": "이 페이지에는 제휴 링크가 포함되어 있으며, 링크를 통한 가입·구매 시 일정 수수료를 받을 수 있습니다. 이용자에게 추가 비용은 없습니다.",
+    "en": "This page contains affiliate links. We may earn a commission if you sign up through them — at no extra cost to you.",
+    "coupang": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  },
+  "programs": {
+    "tradingview": {
+      "name": "TradingView",
+      "url": "",
+      "cta": { "ko": "TradingView에서 차트 보기 →", "en": "Open charts on TradingView →" },
+      "note": {
+        "ko": "투자 자문·권유가 아닙니다. TradingView는 차트·데이터 서비스로 거래소가 아닙니다.",
+        "en": "Not investment advice. TradingView is a charting and data service, not a broker or exchange."
+      }
+    },
+    "freshbooks": {
+      "name": "FreshBooks",
+      "url": "",
+      "cta": { "ko": "FreshBooks 무료 체험 →", "en": "Try FreshBooks free →" }
+    },
+    "jobber": {
+      "name": "Jobber",
+      "url": "",
+      "cta": { "ko": "Jobber 살펴보기 →", "en": "See Jobber →" }
+    },
+    "housecallpro": {
+      "name": "Housecall Pro",
+      "url": "",
+      "cta": { "ko": "Housecall Pro 살펴보기 →", "en": "See Housecall Pro →" }
+    },
+    "invoiceninja": {
+      "name": "Invoice Ninja",
+      "url": "",
+      "cta": { "ko": "Invoice Ninja 무료로 시작 →", "en": "Start Invoice Ninja free →" }
+    },
+    "digitalocean": {
+      "name": "DigitalOcean",
+      "url": "",
+      "cta": { "ko": "DigitalOcean 요금 보기 →", "en": "See DigitalOcean pricing →" }
+    },
+    "elevenlabs": {
+      "name": "ElevenLabs",
+      "url": "",
+      "cta": { "ko": "ElevenLabs 요금 보기 →", "en": "See ElevenLabs pricing →" }
+    },
+    "seekingalpha": {
+      "name": "Seeking Alpha",
+      "url": "",
+      "cta": { "ko": "Seeking Alpha 살펴보기 →", "en": "See Seeking Alpha →" }
+    },
+    "writesonic": {
+      "name": "Writesonic",
+      "url": "",
+      "cta": { "ko": "Writesonic 살펴보기 →", "en": "See Writesonic →" }
+    },
+    "coupang-invoice-forms": {
+      "name": "쿠팡 – 세금계산서·거래명세서 양식/용지",
+      "url": "",
+      "disclosureKey": "coupang",
+      "cta": { "ko": "쿠팡에서 양식·용지 보기 →", "en": "View forms and paper on Coupang →" }
+    },
+    "coupang-book-vat": {
+      "name": "쿠팡 – 부가세 신고 실무서",
+      "url": "",
+      "disclosureKey": "coupang",
+      "cta": { "ko": "쿠팡에서 부가세 실무서 보기 →", "en": "View VAT guides on Coupang →" }
+    },
+    "coupang-book-tax": {
+      "name": "쿠팡 – 부가세·종합소득세 실무서",
+      "url": "",
+      "disclosureKey": "coupang",
+      "cta": { "ko": "쿠팡에서 세무 실무서 보기 →", "en": "View tax guides on Coupang →" }
+    },
+    "coupang-book-freelance": {
+      "name": "쿠팡 – 프리랜서 세금 도서",
+      "url": "",
+      "disclosureKey": "coupang",
+      "cta": { "ko": "쿠팡에서 프리랜서 세금 도서 보기 →", "en": "View freelance tax books on Coupang →" }
+    },
+    "coupang-book-investing": {
+      "name": "쿠팡 – 투자·재테크 도서",
+      "url": "",
+      "disclosureKey": "coupang",
+      "cta": { "ko": "쿠팡에서 투자 도서 보기 →", "en": "View investing books on Coupang →" }
+    },
+    "kr-tax-cpa": {
+      "name": "세무기장 서비스",
+      "url": "",
+      "cta": { "ko": "세무기장 무료 상담·비용 비교 →", "en": "Compare bookkeeping services →" }
+    },
+    "kr-tax-refund-cpa": {
+      "name": "세금환급 서비스",
+      "url": "",
+      "cta": { "ko": "예상 환급액 확인 →", "en": "Check your refund →" }
+    }
+  },
+  "slots": {
+    "estimate-en-hub": {
+      "lang": "en",
+      "program": "freshbooks",
+      "secondary": "invoiceninja",
+      "copy": {
+        "en": {
+          "title": "The quote is done — now get paid and keep the books.",
+          "body": "This page builds the document. FreshBooks turns the same line items into invoices, tracks expenses and prepares tax reports for trades, freelancers and small teams."
+        }
+      }
+    },
+    "estimate-en-roofing": {
+      "lang": "en",
+      "program": "jobber",
+      "secondary": "housecallpro",
+      "copy": {
+        "en": {
+          "title": "Roofing crews: quote it, schedule it, collect on completion.",
+          "body": "Jobber handles scheduling, quotes and payments for home-service businesses."
+        }
+      }
+    },
+    "estimate-en-hvac": {
+      "lang": "en",
+      "program": "housecallpro",
+      "secondary": "jobber",
+      "copy": {
+        "en": {
+          "title": "Built for HVAC teams — dispatch, estimates, on-site payments.",
+          "body": "Housecall Pro is available in the US and Canada."
+        }
+      }
+    },
+    "estimate-en-plumbing": {
+      "lang": "en",
+      "program": "housecallpro",
+      "secondary": "jobber",
+      "copy": {
+        "en": {
+          "title": "Plumbing jobs: send the estimate, book the visit, take payment.",
+          "body": "Housecall Pro is built for US and Canada home-service teams."
+        }
+      }
+    },
+    "estimate-en-painting": {
+      "lang": "en",
+      "program": "jobber",
+      "secondary": "freshbooks",
+      "copy": {
+        "en": {
+          "title": "Painting crews: keep quotes, scheduling and invoices in one place.",
+          "body": "Jobber is made for home-service businesses."
+        }
+      }
+    },
+    "estimate-en-electrical": {
+      "lang": "en",
+      "program": "housecallpro",
+      "secondary": "jobber",
+      "copy": {
+        "en": {
+          "title": "Electrical work: estimate, schedule and invoice from one app.",
+          "body": "Housecall Pro covers US and Canada home-service teams."
+        }
+      }
+    },
+    "estimate-en-landscaping": {
+      "lang": "en",
+      "program": "jobber",
+      "secondary": "housecallpro",
+      "copy": {
+        "en": {
+          "title": "Lawn care and landscaping: recurring visits, quotes and invoices.",
+          "body": "Jobber is built for home-service businesses."
+        }
+      }
+    },
+    "estimate-en-cleaning": {
+      "lang": "en",
+      "program": "jobber",
+      "secondary": "freshbooks",
+      "copy": {
+        "en": {
+          "title": "Cleaning jobs: recurring schedules, checklists and payments.",
+          "body": "Jobber handles the admin so the crew stays on the job."
+        }
+      }
+    },
+    "estimate-en-handyman": {
+      "lang": "en",
+      "program": "jobber",
+      "secondary": "housecallpro",
+      "copy": {
+        "en": {
+          "title": "Handyman jobs: send the quote, book the visit, get paid.",
+          "body": "Jobber keeps quotes, jobs and invoices together."
+        }
+      }
+    },
+    "estimate-ko": {
+      "lang": "ko",
+      "program": "kr-tax-cpa",
+      "fallback": "coupang-invoice-forms",
+      "secondary": "coupang-invoice-forms",
+      "copy": {
+        "ko": {
+          "title": "견적서를 보냈다면, 다음은 입금과 장부입니다.",
+          "body": "혼자 신고하기 번거로우면 세무기장·환급 서비스를 비교해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "견적서를 보냈다면, 다음은 입금과 장부입니다.",
+          "body": "세금계산서·거래명세서 양식과 용지가 필요하다면 쿠팡에서 한 번에 준비하세요."
+        }
+      }
+    },
+    "bizcalc-ko-hub": {
+      "lang": "ko",
+      "program": "kr-tax-cpa",
+      "fallback": "coupang-book-tax",
+      "secondary": "coupang-book-tax",
+      "copy": {
+        "ko": {
+          "title": "계산은 끝났고, 신고와 장부가 남았습니다.",
+          "body": "세무기장 비용은 사업 규모에 따라 차이가 큽니다. 무료 상담·비용을 먼저 비교해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "계산은 끝났고, 신고와 장부가 남았습니다.",
+          "body": "부가세·종합소득세 신고를 직접 준비한다면 실무서 한 권을 곁에 두세요. 쿠팡에서 관련 도서를 볼 수 있습니다."
+        }
+      }
+    },
+    "bizcalc-ko-vat": {
+      "lang": "ko",
+      "program": "kr-tax-cpa",
+      "fallback": "coupang-book-vat",
+      "secondary": "coupang-book-vat",
+      "copy": {
+        "ko": {
+          "title": "부가세 신고는 숫자보다 증빙이 어렵습니다.",
+          "body": "장부 정리가 부담이면 세무기장 서비스를 먼저 비교해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "부가세 신고는 숫자보다 증빙이 어렵습니다.",
+          "body": "부가세 신고 실무서와 용지가 필요하다면 쿠팡에서 확인해 보세요."
+        }
+      }
+    },
+    "bizcalc-ko-wh": {
+      "lang": "ko",
+      "program": "kr-tax-refund-cpa",
+      "fallback": "coupang-book-freelance",
+      "secondary": "coupang-book-freelance",
+      "copy": {
+        "ko": {
+          "title": "3.3% 떼고 받은 프리랜서라면, 5월 종합소득세에서 돌려받을 금액이 있는지 확인해 보세요.",
+          "body": "무료로 예상 환급액을 확인할 수 있는 서비스를 먼저 비교해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "3.3% 프리랜서의 5월 종합소득세, 책으로 미리 정리해 보세요.",
+          "body": "3.3% 원천징수와 경비 처리, 종합소득세 신고 절차를 다룬 도서를 쿠팡에서 볼 수 있습니다."
+        }
+      }
+    },
+    "bizcalc-ko-st": {
+      "lang": "ko",
+      "program": "coupang-invoice-forms",
+      "secondary": "kr-tax-cpa",
+      "copy": {
+        "ko": {
+          "title": "A4로 뽑은 거래명세서, 장부에도 남겨 두세요.",
+          "body": "용지·양식이 떨어졌다면 쿠팡에서 한 번에."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "장부 정리와 신고가 부담되면 세무기장 서비스 비용을 먼저 비교해 보세요 →"
+      }
+    },
+    "aicost-ko": {
+      "lang": "ko",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "ko": {
+          "title": "월 API 비용은 나왔습니다. 이제 서버와 배포 비용을 비교해 보세요.",
+          "body": "DigitalOcean에서 앱을 올리면 월 비용을 한 화면에서 관리할 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "음성·오디오 기능이 필요하면 ElevenLabs 요금을 먼저 확인해 보세요 →"
+      }
+    },
+    "aicost-en": {
+      "lang": "en",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "en": {
+          "title": "Your API bill is only part of the cost — compare the server it runs on.",
+          "body": "Put the app on DigitalOcean and keep the bill in one place."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Need voice? Check ElevenLabs pricing first →"
+      }
+    },
+    "market-post-ko": {
+      "lang": "ko",
+      "program": "tradingview",
+      "secondary": "coupang-book-investing",
+      "position": "after-summary",
+      "copy": {
+        "ko": {
+          "title": "오늘 지수와 차트를 직접 확인하고 싶다면",
+          "body": "TradingView에서 S&P500·나스닥·비트코인 차트를 무료로 볼 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "국내 투자 도서가 필요하다면 쿠팡에서 투자·재테크 도서를 볼 수 있습니다 →"
+      }
+    },
+    "market-post-en": {
+      "lang": "en",
+      "program": "tradingview",
+      "secondary": "seekingalpha",
+      "position": "after-summary",
+      "copy": {
+        "en": {
+          "title": "Open the same charts this brief cites",
+          "body": "S&P 500, Nasdaq and bitcoin on TradingView."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Looking for deeper research? See Seeking Alpha's subscription plans →"
+      }
+    },
+    "ai-post-ko": {
+      "lang": "ko",
+      "program": "elevenlabs",
+      "secondary": "digitalocean",
+      "position": "before-disclaimer",
+      "copy": {
+        "ko": {
+          "title": "소식에 나온 기능을 직접 써 보기",
+          "body": "ElevenLabs의 음성·에이전트 API를 무료 플랜부터 확인해 보세요."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "API를 붙인 뒤 서버 비용이 궁금하다면 DigitalOcean 요금을 비교해 보세요 →"
+      }
+    },
+    "ai-post-en": {
+      "lang": "en",
+      "program": "elevenlabs",
+      "secondary": "digitalocean",
+      "position": "before-disclaimer",
+      "copy": {
+        "en": {
+          "title": "Try the voice and agent APIs from today's brief",
+          "body": "Start on ElevenLabs' free plan."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Wondering what it costs to host it? Compare DigitalOcean pricing →"
+      }
+    }
+  }
+}

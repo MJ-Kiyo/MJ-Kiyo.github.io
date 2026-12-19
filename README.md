@@ -157,6 +157,18 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 - 두 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 다섯 개 웹툴 URL, `llms.txt`의 `## Tools` 다섯 줄을 다시 만들 때도 빠뜨리지 않는다.
 - 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css` 값은 `?v=20261217-1`·`biz-calc-tool.js` 값은 `?v=20261217-2`.
 
+## 제휴(어필리에이트) 슬롯
+
+- 공통 파일은 `assets/affiliates.json`(설정·문구), `assets/affiliates.js`(렌더러), `assets/affiliates.css`(카드 스타일·인쇄 숨김) 세 개다. 모든 페이지에서 상대 경로(`../assets/affiliates.css?v=20261219-1`, `../assets/affiliates.js?v=20261219-1` 등)로 불러온다.
+- 각 페이지에는 `<div class="aff-slot" data-aff-slot="..." data-aff-lang="ko|en"></div>` 한 줄을 둔다. JS가 `affiliates.json`의 `slots[<id>]`를 보고, 해당 프로그램의 `url`이 비어 있으면 아무것도 그리지 않고 슬롯을 `hidden` 처리한다(빈 div는 CSS `.aff-slot:empty { display:none }`).
+- **제휴 링크를 받으면 `assets/affiliates.json`의 `programs.<key>.url` 값만 채우고 커밋·푸시하면 된다.** 코드·HTML은 다시 손댈 필요가 없다. 모든 `url`은 받기 전까지 `""`로 둔다.
+- 슬롯 ID: 영문 견적 9종 `estimate-en-hub`·`estimate-en-roofing`·`-hvac`·`-plumbing`·`-painting`·`-electrical`·`-landscaping`·`-cleaning`·`-handyman`, 국문 견적 `estimate-ko`, 소상공인 `bizcalc-ko-hub`·`bizcalc-ko-vat`·`bizcalc-ko-wh`·`bizcalc-ko-st`, AI 비용 `aicost-ko`·`aicost-en`, 블로그 `market-post-ko`·`market-post-en`·`ai-post-ko`·`ai-post-en`.
+- 국문 세금 슬롯(`estimate-ko`, `bizcalc-ko-hub`, `bizcalc-ko-vat`, `bizcalc-ko-wh`)은 1차 `program`(국내 CPA 캠페인)이 비어 있으면 `fallback`(쿠팡 상품)으로 자동 대체되고, CPA 링크가 들어오면 1차 카드 + 쿠팡 보조 텍스트 링크로 바뀐다.
+- 카드에는 `광고 · 제휴`/`Ad · Affiliate` 배지, 고지 문구(`disclosures`), `rel="sponsored noopener"`·`target="_blank"` 링크, GA4 `affiliate_click` 이벤트(`slot`, `program`, `page`, `placement`)가 들어간다.
+- `@media print`에서 `.aff-slot`과 카드를 숨기므로 견적·세금 도구의 PDF 인쇄물에는 제휴 카드가 찍히지 않는다.
+- 문구·순서 변경은 `assets/affiliates.json`의 `slots.<id>.copy`/`secondaryCopy`/`fallbackCopy`, 블로그 카드 위치는 `slots.<id>.position`(`after-summary` 또는 `before-disclaimer`)으로 정한다.
+- 새 글 템플릿 규칙은 `scheduled-actions/📰-월가-코인-데일리-자동-발행/action.md` 참고.
+
 ## 지켜야 할 규칙
 
 - **모든 내부 링크와 자산 경로는 상대 경로만 쓴다.** (`./style.css`, `../index.html`, `./posts/…`, `../en/about.html`)
