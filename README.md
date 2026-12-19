@@ -161,7 +161,7 @@ curl -s -o /dev/null -w '%{http_code}\n' https://mj-kiyo.github.io/en/feed.xml
 - 웹툴 03의 문서 서식(거래명세서 미리보기·인쇄)은 `estimate-tool.css`의 `sheet-*` 클래스와 `@media print` 규칙을 그대로 재사용한다. 2호의 엔진을 그대로 쓰므로, 인쇄 규칙을 고칠 때는 두 웹툴을 함께 확인한다.
 - 웹툴 04(`tools/freelance-rate/`, `en/tools/freelance-rate/`)는 같은 `assets/freelance-rate-tool.js`·`.css`를 쓰고 페이지 `lang`에 따라 갈린다. 영문판은 미국 자영업세(순이익의 92.35%에 15.3%, 절반 소득세 공제)와 연방+주 실효소득세율, 국문판은 3.3% 원천징수 모드와 종합소득세 누진세율(소득세법 제55조, 지방소득세 10%) 모드를 쓴다. 세율·구간은 JS 상단 상수(`US_SE_BASE`, `US_SE_RATE`, `US_INCOME_RATE`, `KR_BRACKETS`, `KR_WH_RATE`)와 두 페이지의 표·FAQ를 함께 고친다.
 - 모든 웹툴 페이지와 자산 파일은 매일 발행에서 건드리지 않는다. 내비게이션 링크, `sitemap.xml`의 열여덟 개 웹툴 URL, `llms.txt`의 `## Tools` 열여덟 줄을 다시 만들 때도 빠뜨리지 않는다.
-- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css` 값은 `?v=20261217-1`·`biz-calc-tool.js` 값은 `?v=20261217-2`, `freelance-rate-tool.css`·`.js` 값은 `?v=20261219-1`. 공통 `style.css`는 `?v=20261219-4`, `affiliates.css`·`affiliates.js`는 `?v=20261219-2`.
+- 웹툴의 CSS를 고치면 해당 HTML의 `?v=` 값도 함께 올린다. 현재 `estimate-tool.css`·`estimate-tool.js` 값은 `?v=20261217-1`, `biz-calc-tool.css` 값은 `?v=20261217-1`·`biz-calc-tool.js` 값은 `?v=20261217-2`, `freelance-rate-tool.css` 값은 `?v=20261219-1`·`freelance-rate-tool.js` 값은 `?v=20261219-2`. 공통 `style.css`는 `?v=20261219-4`, `affiliates.css`·`affiliates.js`는 `?v=20261219-2`.
 
 ## 제휴(어필리에이트) 슬롯
 
