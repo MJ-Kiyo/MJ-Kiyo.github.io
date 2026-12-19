@@ -348,7 +348,7 @@
       var txt;
       if (LANG === 'ko') {
         txt = T('sumNet', '목표 실수령') + ' <strong>' + money(state.n) + '</strong>' +
-          ' · <strong>' + num(state.w) + '주</strong> × 주 <strong>' + num(state.h) + '시간</strong>' +
+          ' · <strong>' + num(state.w) + '주</strong> × 주당 <strong>' + num(state.h) + '시간</strong>' +
           ' · 경비 <strong>' + money(state.e) + '</strong>' +
           (state.m === 'withholding' ? ' · <strong>3.3% 원천징수만</strong>' : ' · <strong>종합소득세 누진 반영</strong>');
       } else {
