@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 20 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>DeepMind's interpretability lead quits with an 'AI Chernobyl' warning as Nvidia and Musk push back on Anthropic; OpenAI's model proves a BSD rank conjecture</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html</guid>
+      <description>Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned on Dec 17 and warned of an 'AI Chernobyl'; he joins METR in January. After Anthropic's pretraining research block, Nvidia posted 'Trying to restrict research confuses us,' Elon Musk replied 'Good point,' and developers released an MIT + NO CLAUDE license. OpenAI published a model-generated proof of the rank case of the Birch and Swinnerton-Dyer conjecture with a Lean formalization. Also: NVIDIA Cascade-3, Prime Intellect INTELLECT-4 and Inworld STT-1.5.</description>
+      <content:encoded><![CDATA[<p>On Dec 17 Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned and warned of an 'AI Chernobyl.' After Anthropic's research block, Nvidia and Musk pushed back, and OpenAI released an AI-generated proof of the BSD rank conjecture with Lean code.</p>
+<h3>Key points</h3>
+<ul>
+<li>Neel Nanda resigned Dec 17: Guardian (Dec 18) "AI development is going too fast, I don't expect interpretability to be ready in time"; Washington Post (Dec 20) reading a model's stated reasoning will stop working as models grow stronger. Starts at METR in January. Second Google engineer to resign publicly after Jeff Klingner (Dec 10), AP.</li>
+<li>Nvidia's official AI account: "Trying to restrict research confuses us" (2.9 million views); Musk: "Good point"; an MIT + NO CLAUDE license excluding only Anthropic (about 9,900 stars). Sam McCandlish acknowledged the block will catch some legitimate research.</li>
+<li>OpenAI BSD rank conjecture (every elliptic curve over Q): model-generated proof and Lean formalization, an average of about three hours of ChatGPT Pro thinking compute per result across roughly 4,000 problems. Not the full BSD arithmetic formula; awaiting independent review.</li>
+<li>Open weights and voice: NVIDIA Nemotron-Labs Cascade-3-30B-A3B (SWE-bench Verified 75.7%, 1M context, OpenMDW 1.1), Prime Intellect INTELLECT-4 (284B total, 13B active, MIT, $0.10/$0.40), Inworld Realtime STT-1.5 (2.53% WER conversational English, $0.10/hour).</li>
+<li>In brief: Grok 4.8 due next week with data-training conditions, OpenAI Codex quota reset, Google Research Model Specializer, Japan's Noetra 110B/226B, lenders asking OpenAI for three-year loans.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Neel Nanda</category>
+      <category>Anthropic research block</category>
+      <category>OpenAI BSD conjecture</category>
+      <category>NVIDIA Cascade-3</category>
+      <category>INTELLECT-4</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png" type="image/png" length="1097200"/>
+    </item>
+    <item>
+      <title>Bitcoin slips to $46,000 as $97M of longs liquidate; Anthropic joins the Nasdaq-100 before Wednesday's PCE</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-21-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-21-market-brief.html</guid>
+      <description>On Dec 20 (US time) bitcoin rose to $47,415 before sliding to $45,857 and back to $46,000. Bitcoin futures longs worth $97.27 million were liquidated in 24 hours and open interest fell 4.8%. An OpenAI paper on elliptic curves revived crypto-security fears, though it offers no way to recover bitcoin private keys. Anthropic (ANT) joins the Nasdaq-100 before Monday's open, the Senate passed AI chip export curbs, and November PCE arrives Dec 23.</description>
+      <content:encoded><![CDATA[<p>Bitcoin rose to $47,415 on Dec 20 before sliding to $45,857 and back to $46,000. Longs worth $97.27 million were liquidated in 24 hours, and Anthropic joins the Nasdaq-100 before Monday's open.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $46,057 (−2.1%), ether $1,538 (−1.5%), XRP $0.779 (−1.9%), Solana $59.5 (−1.1%). Upbit bitcoin 62,583,000 won (−2.07%), Korea premium about +1.0%. Fear &amp; Greed 13, total market value $1.72 trillion.</li>
+<li>Bitcoin futures liquidations $134.05 million in 24 hours, $97.27 million (73%) long. Open interest $34.66 billion (−4.8%), funding 0.0049%. Deribit: 209,900 BTC, about $9.7 billion, of options expire Dec 25.</li>
+<li>OpenAI's BSD paper revived elliptic-curve security fears but is unrelated to bitcoin private keys; Waystone (P-521 + SHRINCS) and Hashcover are the developer alternatives. BitGo: downside option protection costs more than during the FTX collapse.</li>
+<li>Dec 21: Anthropic (ANT) joins the Nasdaq-100 and the S&amp;P 500 rebalances (JPMorgan estimates about $19 billion of index buying); the Senate passed AI chip export curbs and the House may vote; China LPR. Nov PCE Dec 23 (core seen +3.2~3.3%), early close Dec 24 and the Santa window opens, closed Dec 25.</li>
+<li>Hormuz: Iranian mine claims and a Basra drone strike that paused pumping; Houthis hit a Jeddah LPG facility. Brent $90.01 (+6.2% on the week), WTI $81.25. Trump–Eisenkot meeting Dec 22.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-21-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Daily Briefing</category>
+      <category>Bitcoin</category>
+      <category>Long liquidations</category>
+      <category>Anthropic Nasdaq-100</category>
+      <category>AI chip export curbs</category>
+      <category>November PCE</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Mon, 21 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-cover.png" type="image/png" length="1165183"/>
+    </item>
     <item>
       <title>Anthropic to block LLM pretraining research in its next Opus model, as Rattle and TinkerBench put AI verification to the test</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html</link>
@@ -44,7 +96,7 @@
       <category>Microsoft PQC</category>
       <dc:creator>WallSt &amp; Coin Daily</dc:creator>
       <dc:language>en</dc:language>
-      <pubDate>Sun, 20 Dec 2026 08:05:00 +0900</pubDate>
+      <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png" type="image/png" length="529204"/>
     </item>
     <item>
@@ -229,57 +281,6 @@
       <dc:language>en</dc:language>
       <pubDate>Thu, 17 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-cover.png" type="image/png" length="2201847"/>
-    </item>
-    <item>
-      <title>Two decision models in one day: Gemini Decision 2, Nemotron 3.5, and Argon's quiet exit</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html</guid>
-      <description>Google released Gemini Decision 2 and Nvidia released Nemotron 3.5 Decision on 15 December. Both score a list of answers instead of writing text. Google charges $0.10 per million input tokens with no output charge and ties the top of the Artificial Analysis decision index at 79; Nvidia published 8.5B open weights under OpenMDW 1.1. Also that day: gemini-4-argon was retired and now routes to carbon, Claude opened Home Screen widgets and VS Code terminal reading, and ChatGPT dots got an email address.</description>
-      <content:encoded><![CDATA[<p>Google and Nvidia shipped decision models on the same day. They do not write sentences; they return a probability for each option in a fixed list, which is what an agent needs dozens of times per task. The same day, Gemini 4 Argon quietly retired and its API calls began landing on Carbon.</p>
-<h3>Key points</h3>
-<ul>
-<li>Gemini Decision 2 costs $0.10 per million input tokens and nothing for output. It ties the top of the Artificial Analysis decision index at 79 and answers in 120 to 170 ms.</li>
-<li>Nemotron 3.5 Decision is about 8.5B dense parameters with a 128K context under OpenMDW 1.1. It needs 4 to 6 GB in 4-bit and can score 512 questions with up to 256 options each per request.</li>
-<li>Gemini 4 Argon can no longer be selected in AI Studio from 15 December, and requests naming it route automatically to gemini-4-carbon at Carbon rates. Nothing errors; latency and thinking-token spend just change.</li>
-<li>Anthropic opened Home Screen widgets for Claude in beta and let its VS Code extension read recent terminal commands and open tabs. Claude Code shipped 2.1.348 on 15 December.</li>
-<li>OpenAI gave ChatGPT dots their own email addresses; on Plus, Pro and Business they can email other people on the user's behalf, and only the account owner can give instructions.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-16-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Gemini Decision 2</category>
-      <category>Nemotron 3.5 Decision</category>
-      <category>gemini-4-argon</category>
-      <category>Claude widgets</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-ai-cover.png" type="image/png" length="1965636"/>
-    </item>
-    <item>
-      <title>The Dow falls 786 points and gives back its 2026 gain. Nvidia is half its peak.</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html</guid>
-      <description>US stocks closed lower on 15 December. The Dow lost 786.04 points (1.62%) and turned negative for the year for the first time in 2026, the S&amp;amp;P 500 fell 1.30% to 6,893.46 and the Nasdaq 0.87% to 23,106.43. Nvidia closed at $119.22, 50.2% below its October peak, after reports it halted some China chip shipments. November PPI headline −0.1% and core +0.4%; KOSPI 5,010.04; USD/KRW 1,344.4; bitcoin $45,044.</description>
-      <content:encoded><![CDATA[<p>All three New York indexes opened higher on 15 December and gave it all back into the close. The Dow lost 786.04 points and turned negative for 2026 for the first time this year, while Nvidia closed at $119.22, half its October peak. Core producer prices rose twice as fast as forecast, and KOSPI held 5,000 at 5,010.04.</p>
-<h3>Key points</h3>
-<ul>
-<li>Dow 47,713.51 (−1.62%), S&amp;P 500 6,893.46 (−1.30%), Nasdaq 23,106.43 (−0.87%). Both the Dow and the Nasdaq are below their end-2025 levels.</li>
-<li>Nvidia $119.22 (−3.56%) and 50.2% below its peak after Reuters reported a halt to shipments of four China-compliant AI chips. Oracle rose 9.86%.</li>
-<li>November PPI fell 0.1% on the month with core up 0.4%. The December Empire State index hit 15.9 against a forecast of 10.0, and January hike odds rose to 82.7%.</li>
-<li>KOSPI 5,010.04 (−2.36%) after trading as low as 4,899.99; foreigners sold 2.80 trillion won for an eighth session; USD/KRW 1,344.4 (+22.1).</li>
-<li>Bitcoin $45,044 (−1.61%) and fear at 5. US spot bitcoin ETFs lost $293.1 million on 14 December.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-16-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Brief</category>
-      <category>US equities</category>
-      <category>Nvidia</category>
-      <category>US producer prices</category>
-      <category>KOSPI</category>
-      <category>Bitcoin</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 16 Dec 2026 07:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-16-cover.png" type="image/png" length="1980147"/>
     </item>
   </channel>
 </rss>
