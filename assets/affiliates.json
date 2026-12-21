@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "enabled": true,
   "badges": {
     "ko": "광고 · 제휴",
@@ -14,7 +14,10 @@
     "tradingview": {
       "name": "TradingView",
       "url": "https://www.tradingview.com/?aff_id=1177974",
-      "cta": { "ko": "TradingView에서 차트 보기 →", "en": "Open charts on TradingView →" },
+      "cta": {
+        "ko": "TradingView에서 차트 보기 →",
+        "en": "Open charts on TradingView →"
+      },
       "note": {
         "ko": "투자 자문·권유가 아닙니다. TradingView는 차트·데이터 서비스로 거래소가 아닙니다.",
         "en": "Not investment advice. TradingView is a charting and data service, not a broker or exchange."
@@ -23,92 +26,143 @@
     "freshbooks": {
       "name": "FreshBooks",
       "url": "",
-      "cta": { "ko": "FreshBooks 무료 체험 →", "en": "Try FreshBooks free →" }
+      "cta": {
+        "ko": "FreshBooks 무료 체험 →",
+        "en": "Try FreshBooks free →"
+      }
     },
     "jobber": {
       "name": "Jobber",
       "url": "",
-      "cta": { "ko": "Jobber 살펴보기 →", "en": "See Jobber →" }
+      "cta": {
+        "ko": "Jobber 살펴보기 →",
+        "en": "See Jobber →"
+      }
     },
     "housecallpro": {
       "name": "Housecall Pro",
       "url": "",
-      "cta": { "ko": "Housecall Pro 살펴보기 →", "en": "See Housecall Pro →" }
+      "cta": {
+        "ko": "Housecall Pro 살펴보기 →",
+        "en": "See Housecall Pro →"
+      }
     },
     "invoiceninja": {
       "name": "Invoice Ninja",
       "url": "https://app.invoicing.co/#/register?rc=7mum7uhd8q2njqhtxwxlisnsvlahyrf4",
-      "cta": { "ko": "Invoice Ninja 무료로 시작 →", "en": "Start Invoice Ninja free →" }
+      "cta": {
+        "ko": "Invoice Ninja 무료로 시작 →",
+        "en": "Start Invoice Ninja free →"
+      }
     },
     "wise": {
       "name": "Wise",
       "url": "",
-      "cta": { "ko": "Wise Business 살펴보기 →", "en": "See Wise Business →" }
+      "cta": {
+        "ko": "Wise Business 살펴보기 →",
+        "en": "See Wise Business →"
+      }
     },
     "payoneer": {
       "name": "Payoneer",
       "url": "",
-      "cta": { "ko": "Payoneer 수수료 보기 →", "en": "See Payoneer fees →" }
+      "cta": {
+        "ko": "Payoneer 수수료 보기 →",
+        "en": "See Payoneer fees →"
+      }
     },
     "digitalocean": {
       "name": "DigitalOcean",
       "url": "",
-      "cta": { "ko": "DigitalOcean 요금 보기 →", "en": "See DigitalOcean pricing →" }
+      "cta": {
+        "ko": "DigitalOcean 요금 보기 →",
+        "en": "See DigitalOcean pricing →"
+      }
     },
     "elevenlabs": {
       "name": "ElevenLabs",
       "url": "",
-      "cta": { "ko": "ElevenLabs 요금 보기 →", "en": "See ElevenLabs pricing →" }
+      "cta": {
+        "ko": "ElevenLabs 요금 보기 →",
+        "en": "See ElevenLabs pricing →"
+      }
     },
     "seekingalpha": {
       "name": "Seeking Alpha",
       "url": "",
-      "cta": { "ko": "Seeking Alpha 살펴보기 →", "en": "See Seeking Alpha →" }
+      "cta": {
+        "ko": "Seeking Alpha 살펴보기 →",
+        "en": "See Seeking Alpha →"
+      }
     },
     "writesonic": {
       "name": "Writesonic",
       "url": "",
-      "cta": { "ko": "Writesonic 살펴보기 →", "en": "See Writesonic →" }
+      "cta": {
+        "ko": "Writesonic 살펴보기 →",
+        "en": "See Writesonic →"
+      }
     },
     "coupang-invoice-forms": {
       "name": "쿠팡 – 세금계산서·거래명세서 양식/용지",
       "url": "https://link.coupang.com/a/jBrdHRZVTM",
       "disclosureKey": "coupang",
-      "cta": { "ko": "쿠팡에서 양식·용지 보기 →", "en": "View forms and paper on Coupang →" }
+      "cta": {
+        "ko": "쿠팡에서 양식·용지 보기 →",
+        "en": "View forms and paper on Coupang →"
+      }
     },
     "coupang-book-vat": {
       "name": "쿠팡 – 부가세 신고 실무서",
       "url": "https://link.coupang.com/a/jBrfuBEr80",
       "disclosureKey": "coupang",
-      "cta": { "ko": "쿠팡에서 부가세 실무서 보기 →", "en": "View VAT guides on Coupang →" }
+      "cta": {
+        "ko": "쿠팡에서 부가세 실무서 보기 →",
+        "en": "View VAT guides on Coupang →"
+      }
     },
     "coupang-book-tax": {
       "name": "쿠팡 – 부가세·종합소득세 실무서",
       "url": "https://link.coupang.com/a/jBrhmTNo7M",
       "disclosureKey": "coupang",
-      "cta": { "ko": "쿠팡에서 세무 실무서 보기 →", "en": "View tax guides on Coupang →" }
+      "cta": {
+        "ko": "쿠팡에서 세무 실무서 보기 →",
+        "en": "View tax guides on Coupang →"
+      }
     },
     "coupang-book-freelance": {
       "name": "쿠팡 – 프리랜서 세금 도서",
       "url": "https://link.coupang.com/a/jBrjiyjYnA",
       "disclosureKey": "coupang",
-      "cta": { "ko": "쿠팡에서 프리랜서 세금 도서 보기 →", "en": "View freelance tax books on Coupang →" }
+      "cta": {
+        "ko": "쿠팡에서 프리랜서 세금 도서 보기 →",
+        "en": "View freelance tax books on Coupang →"
+      }
     },
     "coupang-book-investing": {
       "name": "쿠팡 – 투자·재테크 도서",
       "url": "https://link.coupang.com/a/jBrlnt2Lv2",
       "disclosureKey": "coupang",
-      "cta": { "ko": "쿠팡에서 투자 도서 보기 →", "en": "View investing books on Coupang →" }
+      "cta": {
+        "ko": "쿠팡에서 투자 도서 보기 →",
+        "en": "View investing books on Coupang →"
+      }
     },
     "kr-tax-cpa": {
       "name": "세무기장 서비스",
       "url": "",
-      "cta": { "ko": "세무기장 무료 상담·비용 비교 →", "en": "Compare bookkeeping services →" }
+      "cta": {
+        "ko": "세무기장 무료 상담·비용 비교 →",
+        "en": "Compare bookkeeping services →"
+      }
     },
     "kr-tax-refund-cpa": {
       "name": "세금환급 서비스",
       "url": "",
-      "cta": { "ko": "예상 환급액 확인 →", "en": "Check your refund →" }
+      "cta": {
+        "ko": "예상 환급액 확인 →",
+        "en": "Check your refund →"
+      }
     }
   },
   "slots": {
@@ -488,6 +542,215 @@
       },
       "secondaryCopy": {
         "ko": "프리랜서 거래에 필요한 세금계산서·거래명세서 양식은 쿠팡에서 →"
+      }
+    },
+    "live-kimchi-ko": {
+      "lang": "ko",
+      "program": "tradingview",
+      "secondary": "coupang-book-investing",
+      "copy": {
+        "ko": {
+          "title": "김치 프리미엄 숫자만 보지 말고, 차트와 환율을 함께 확인하세요.",
+          "body": "TradingView에서 업비트·글로벌 시세와 원·달러 환율 차트를 한 화면에 놓고 비교할 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "환율과 투자 공부에 필요한 책은 쿠팡에서 →"
+      }
+    },
+    "live-kimchi-en": {
+      "lang": "en",
+      "program": "tradingview",
+      "copy": {
+        "en": {
+          "title": "Don't trade the number alone — check the chart and the FX rate.",
+          "body": "TradingView lets you put Upbit prices, global quotes and the USD/KRW chart on one screen."
+        }
+      }
+    },
+    "aimodels-ko": {
+      "lang": "ko",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "ko": {
+          "title": "월 API 비용은 나왔습니다. 이제 그 모델을 돌릴 서버를 비교해 보세요.",
+          "body": "DigitalOcean에서 앱과 모델을 올리면 서버·배포 비용을 한 화면에서 관리할 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "음성·오디오 기능이 필요하면 ElevenLabs 요금을 먼저 확인해 보세요 →"
+      }
+    },
+    "aimodels-en": {
+      "lang": "en",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "en": {
+          "title": "You know the monthly API bill — now compare the server it runs on.",
+          "body": "Put the app and model gateway on DigitalOcean and keep infrastructure cost in one place."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Need voice? Check ElevenLabs pricing first →"
+      }
+    },
+    "calendar-ko": {
+      "lang": "ko",
+      "program": "tradingview",
+      "secondary": "coupang-book-investing",
+      "copy": {
+        "ko": {
+          "title": "PCE 발표 전에 차트와 금리 흐름을 준비해 두세요.",
+          "body": "TradingView에서 S&P500·나스닥·달러인덱스와 국채 금리 차트를 발표 전후로 함께 볼 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "금리·환율·투자 공부에 필요한 책은 쿠팡에서 →"
+      }
+    },
+    "calendar-en": {
+      "lang": "en",
+      "program": "tradingview",
+      "copy": {
+        "en": {
+          "title": "Set up the charts before the PCE print.",
+          "body": "TradingView keeps S&P 500, Nasdaq, DXY and Treasury-yield charts on one screen around release time."
+        }
+      }
+    },
+    "aicost-gemini-en": {
+      "lang": "en",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "en": {
+          "title": "Helium is cheap — the server hosting your app is the other bill.",
+          "body": "Put the app on DigitalOcean and keep the monthly bill in one place."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Need voice? Check ElevenLabs pricing first →"
+      }
+    },
+    "aicost-claude-en": {
+      "lang": "en",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "en": {
+          "title": "Claude handles the hard cases — pick up your invoice tool for the rest.",
+          "body": "Invoice Ninja turns billable hours into a branded invoice with a payment link, free to start — or host your app on DigitalOcean."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Need voice? Check ElevenLabs pricing first →"
+      }
+    },
+    "aicost-deepseek-en": {
+      "lang": "en",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "en": {
+          "title": "Running cheap API models at scale? Compare the hosting bill too.",
+          "body": "Put the app on DigitalOcean and keep compute and model costs in one place."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Need voice? Check ElevenLabs pricing first →"
+      }
+    },
+    "localllm-en": {
+      "lang": "en",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "en": {
+          "title": "No GPU at hand? Rent one by the hour instead of buying.",
+          "body": "DigitalOcean GPU droplets let you test a model size before you commit to a 24GB or 32GB card."
+        }
+      },
+      "secondaryCopy": {
+        "en": "Need voice? Check ElevenLabs pricing first →"
+      }
+    },
+    "aicost-gemini-ko": {
+      "lang": "ko",
+      "program": "digitalocean",
+      "secondary": "elevenlabs",
+      "copy": {
+        "ko": {
+          "title": "모델 비용은 나왔습니다. 이제 서버·배포 비용을 비교해 보세요.",
+          "body": "DigitalOcean에서 앱을 올리면 월 비용을 한 화면에서 관리할 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "음성·오디오 기능이 필요하면 ElevenLabs 요금을 먼저 확인해 보세요 →"
+      }
+    },
+    "nhis-dependent-ko": {
+      "lang": "ko",
+      "program": "kr-tax-cpa",
+      "fallback": "coupang-book-tax",
+      "secondary": "coupang-book-investing",
+      "copy": {
+        "ko": {
+          "title": "피부양자 정리는 소득·세금 신고와 이어져 있습니다.",
+          "body": "사업소득·종합소득세 정리가 부담이면 세무기장 서비스를 먼저 비교해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "피부양자 정리는 소득·세금 신고와 이어져 있습니다.",
+          "body": "사업소득과 종합소득세 신고 절차를 다룬 실무서를 쿠팡에서 볼 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "절세·재테크 공부에 필요한 책은 쿠팡에서 →"
+      }
+    },
+    "dsr-ko": {
+      "lang": "ko",
+      "program": "kr-tax-refund-cpa",
+      "fallback": "coupang-book-investing",
+      "secondary": "coupang-book-tax",
+      "copy": {
+        "ko": {
+          "title": "대출 한도를 확인했으면, 금리와 상환 계획을 함께 세워 보세요.",
+          "body": "세금 환급이나 자금 계획을 먼저 점검해 볼 수 있습니다."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "대출 한도를 확인했으면, 금리와 투자 공부를 함께 해 보세요.",
+          "body": "금리·환율·재테크 기초를 다룬 책을 쿠팡에서 볼 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "종합소득세·부가세 실무서는 쿠팡에서 →"
+      }
+    },
+    "takehome-ko": {
+      "lang": "ko",
+      "program": "kr-tax-cpa",
+      "fallback": "coupang-book-tax",
+      "secondary": "coupang-book-investing",
+      "copy": {
+        "ko": {
+          "title": "실수령액을 확인했으면, 2월 연말정산과 세금 신고도 준비해 두세요.",
+          "body": "장부와 신고가 부담이면 세무기장 서비스를 먼저 비교해 보세요."
+        }
+      },
+      "fallbackCopy": {
+        "ko": {
+          "title": "실수령액을 확인했으면, 연말정산과 세금 신고도 준비해 두세요.",
+          "body": "종합소득세·부가세 신고 절차를 다룬 실무서를 쿠팡에서 볼 수 있습니다."
+        }
+      },
+      "secondaryCopy": {
+        "ko": "절세·재테크 공부에 필요한 책은 쿠팡에서 →"
       }
     }
   }

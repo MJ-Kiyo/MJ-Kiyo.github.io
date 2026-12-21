@@ -474,4 +474,118 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/privacy.html"/>
   </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/live/kimchi-premium/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/live/kimchi-premium/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/live/kimchi-premium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/live/kimchi-premium/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/live/kimchi-premium/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/live/kimchi-premium/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/live/kimchi-premium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/live/kimchi-premium/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/ai-models/pricing/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/ai-models/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/ai-models/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/ai-models/pricing/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/ai-models/pricing/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/ai-models/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/ai-models/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/ai-models/pricing/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/calendar/fomc-pce/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/calendar/fomc-pce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/calendar/fomc-pce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/calendar/fomc-pce/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/calendar/fomc-pce/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/calendar/fomc-pce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/calendar/fomc-pce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/calendar/fomc-pce/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/ai-cost/gemini-helium-vs-gpt-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/ai-cost/gemini-helium-vs-gpt-6/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/ai-cost/gemini-helium-vs-gpt-6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/ai-cost/claude-opus-vs-sonnet/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/ai-cost/claude-opus-vs-sonnet/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/ai-cost/deepseek-v4-vs-openai/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/ai-cost/deepseek-v4-vs-openai/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/biz-calc/nhis-dependent/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/nhis-dependent/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/biz-calc/dsr-calculator/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/dsr-calculator/"/>
+  </url>
+  <url>
+    <loc>https://mj-kiyo.github.io/tools/biz-calc/take-home-salary/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/biz-calc/take-home-salary/"/>
+  </url>
 </urlset>

@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBQRZ5W8ZC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YBQRZ5W8ZC');
+</script>
+<title>제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기 (2026년 12월) | 월가 &amp; 코인 데일리</title>
+<meta name="description" content="제미나이 헬륨($1.50/$7.50), GPT-6.3 Astra($8/$40)·GPT-6.2 Sol($2/$10), Claude Opus 5.5($4/$20)·Sonnet 5.5($2/$10)를 같은 업무량으로 비교합니다. 월 요청 수·입출력 토큰·캐시 적중률을 넣으면 입력 272K 초과 2배 단가와 배치 50% 할인, 헬륨 출력 40% 절감 여부까지 반영해 달러와 원화로 보여 줍니다.">
+<meta name="keywords" content="제미나이 헬륨 가격, Gemini Helium 가격, GPT-6.3 Astra 가격, Claude Opus 5.5 가격, Claude Sonnet 5.5 가격, AI API 비용 계산기, LLM 단가 비교, 제미나이 vs GPT vs 클로드, 토큰 비용 계산, 272K 컨텍스트 단가">
+<meta name="author" content="월가 &amp; 코인 데일리">
+<link rel="canonical" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/">
+<link rel="alternate" hreflang="ko" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/">
+<link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/ai-cost/gemini-helium-vs-gpt-6/">
+<link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="월가 &amp; 코인 데일리">
+<meta property="og:title" content="제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기 (2026년 12월) | 월가 &amp; 코인 데일리">
+<meta property="og:description" content="제미나이 헬륨($1.50/$7.50), GPT-6.3 Astra($8/$40)·GPT-6.2 Sol($2/$10), Claude Opus 5.5($4/$20)·Sonnet 5.5($2/$10)를 같은 업무량으로 비교합니다. 월 요청 수·입출력 토큰·캐시 적중률을 넣으면 입력 272K 초과 2배 단가와 배치 50% 할인, 헬륨 출력 40% 절감 여부까지 반영해 달러와 원화로 보여 줍니다.">
+<meta property="og:url" content="https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/">
+<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="AI 모델 API 단가 비교를 상징하는 네이비·골드 데이터 화면">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기 (2026년 12월) | 월가 &amp; 코인 데일리">
+<meta name="twitter:description" content="제미나이 헬륨($1.50/$7.50), GPT-6.3 Astra($8/$40)·GPT-6.2 Sol($2/$10), Claude Opus 5.5($4/$20)·Sonnet 5.5($2/$10)를 같은 업무량으로 비교합니다. 월 요청 수·입출력 토큰·캐시 적중률을 넣으면 입력 272K 초과 2배 단가와 배치 50% 할인, 헬륨 출력 40% 절감 여부까지 반영해 달러와 원화로 보여 줍니다.">
+<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314487f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../../style.css?v=20261219-4">
+<link rel="stylesheet" href="../../../assets/freelance-rate-tool.css?v=20261221-1">
+<link rel="stylesheet" href="../../../assets/hub-tools.css?v=20261221-1">
+<link rel="stylesheet" href="../../../assets/affiliates.css?v=20261219-2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/#app",
+      "name": "제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기",
+      "url": "https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/",
+      "description": "제미나이 헬륨($1.50/$7.50), GPT-6.3 Astra($8/$40)·GPT-6.2 Sol($2/$10), Claude Opus 5.5($4/$20)·Sonnet 5.5($2/$10)를 같은 업무량으로 비교합니다. 월 요청 수·입출력 토큰·캐시 적중률을 넣으면 입력 272K 초과 2배 단가와 배치 50% 할인, 헬륨 출력 40% 절감 여부까지 반영해 달러와 원화로 보여 줍니다.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": [
+        "ko-KR",
+        "en"
+      ],
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "제미나이 헬륨·GPT-6.3/6.2·클로드 Opus 5.5·Sonnet 5.5 동시 비교",
+        "272K 초과 2배 단가 자동 반영",
+        "헬륨 출력 40% 절감 토글",
+        "캐시 적응률·배치 50% 할인",
+        "달러·원화 동시 환산"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "WallSt & Coin Daily",
+        "url": "https://mj-kiyo.github.io/en/"
+      },
+      "alternateName": "Gemini Helium vs GPT-6.2 / 6.3 API Cost Calculator",
+      "applicationSubCategory": "LLM API cost calculator"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://mj-kiyo.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI API 비용 계산기",
+          "item": "https://mj-kiyo.github.io/tools/ai-cost/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기",
+          "item": "https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mj-kiyo.github.io/tools/ai-cost/gemini-helium-vs-gpt-6/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "제미나이 헬륨과 GPT-6.3 Astra의 가격 차이는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "제미나이 헬륨은 입력 $1.50·캐시 $0.075·출력 $7.50, GPT-6.3 Astra는 입력 $8·캐시 $0.40·출력 $40으로 모든 항목이 약 5.3배 차이입니다. 입력이 272,000 토큰을 넘으면 OpenAI는 요청 전체에 2배 단가($16/$60)를 적용해 차이가 약 10배로 벌어지고, 헬륨은 길이와 무관하게 같은 가격입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "헬륨은 GPT-6.2 Sol·클로드 Sonnet 5.5보다 얼마나 싼가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "헬륨 $1.50/$7.50은 GPT-6.2 Sol과 Claude Sonnet 5.5의 $2/$10보다 입력·출력 모두 25% 쌉니다. 캐시 입력은 헬륨 $0.075, Sol $0.10, Sonnet $0.10입니다. 클로드 Opus 5.5($4/$20)의 약 37.5%, GPT-6.3 Astra($8/$40)의 약 19% 수준입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "헬륨이 출력 토큰을 40% 줄인다는 것은 정말인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "구글 주장이고 CNBC는 구글 자체 비교 추정치라고 짚었습니다. Artificial Analysis의 독립 측정(v5.1)에서는 헬륨을 최대 추론(xhigh)으로 돌릴 때 지능지수 과제당 평균 16만 6,000개의 출력 토큰을 써 과제당 약 $3.80이 들었다고 밝혔습니다. 위 계산기의 '헬륨 출력 40% 절감'을 켜면 같은 업무량에서 출력 토큰이 0.6배로 계산됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "272K 초과 2배 규칙은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OpenAI의 GPT-6 모델은 한 요청의 입력이 272,000 토큰을 넘으면 그 요청 전체에 긴 컨텍스트 단가를 매깁니다. GPT-6.3 Astra는 $16/$60, GPT-6.2 Sol은 $4/$20입니다. 헬륨과 클로드 모델은 입력 길이와 관계없이 같은 단가를 씁니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "캐시 적중률과 배치 할인은 어떻게 반영되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "캐시 적중률은 요청당 입력 토큰 중 반복되는 시스템 프롬프트·문서의 비중입니다. 캐시에 맞은 토큰은 '캐시 $/1M' 단가로, 나머지는 일반 입력 단가로 계산합니다. 배치 API 할인을 켜면 OpenAI·앤트로픽·구글 모델의 입력·캐시·출력 단가가 모두 50%로 내려갑니다. 캐시 쓰기 비용과 검색 그라운딩 비용은 계산하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "원화 환산에는 어떤 환율을 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본값은 2026년 12월 21일 브리핑 기준 1달러 1,345원입니다. 환율 입력칸에서 직접 바꾸면 결과가 즉시 다시 계산되고, 실제 카드 결제에는 카드사 환율과 수수료가 별도로 붙습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../../index.html">
+      <span class="brand-mark">월가 &amp; 코인</span>
+      <span class="brand-text">데일리</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../../../index.html">홈</a>
+      <a href="../../../index.html#tools" aria-current="page">웹툴</a>
+      <a href="../../../about.html">소개</a>
+      <a href="../../../privacy.html">개인정보처리방침</a>
+      <a class="lang" href="../../../en/tools/ai-cost/gemini-helium-vs-gpt-6/" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+
+  <section class="tool-head">
+    <p class="t-eyebrow">무료 AI 비용 도구 · 05</p>
+    <h1>제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기</h1>
+    <p class="lede">구글 제미나이 헬륨은 입력 $1.50·출력 $7.50으로 GPT-6.2 Sol($2/$10)·클로드 Sonnet 5.5($2/$10)의 75% 수준이고, GPT-6.3 Astra($8/$40)와 Claude Opus 5.5($4/$20)보다 크게 저렴합니다. 월 요청 수와 평균 토큰, 캐시 적중률을 한 번 넣으면 다섯 모델의 월 비용을 달러와 원화로 나란히 보여 줍니다.</p>
+    <ul class="t-chips">
+      <li>헬륨 vs GPT-6 vs 클로드</li>
+      <li>272K 초과 2배 자동 반영</li>
+      <li>헬륨 출력 40% 절감 토글</li>
+      <li>캐시·배치 할인</li>
+      <li>달러·원화 동시 환산</li>
+    </ul>
+  </section>
+
+  <section class="t-calc" id="calculator" aria-label="제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기">
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">1 · 업무량</h2>
+        <p class="t-panel-hint">프리셋을 고르거나 직접 입력하세요. 모든 결과가 즉시 다시 계산됩니다.</p>
+      </div>
+      <div class="t-presets" role="group" aria-label="프리셋"><button type="button" class="t-preset" data-preset="short" aria-pressed="true">짧은 요청 · 1만 건</button><button type="button" class="t-preset" data-preset="chat" aria-pressed="false">고객 상담 챗봇 · 6만 건</button><button type="button" class="t-preset" data-preset="cached" aria-pressed="false">캐시 문서 · 1만 건</button><button type="button" class="t-preset" data-preset="long" aria-pressed="false">긴 입력 300K · 2천 건</button></div>
+      <div class="t-fields" style="margin-top:22px">
+        
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-req">월 요청 수</label><span class="t-sub">한 달 API 호출 횟수</span></div>
+          <div class="t-input"><input type="number" id="in-req" value="10000" min="0" step="1" inputmode="decimal"><span class="t-unit">건/월</span></div>
+        </div>
+        
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-in">요청당 입력 토큰</label><span class="t-sub">프롬프트 + 시스템 + 문맥</span></div>
+          <div class="t-input"><input type="number" id="in-in" value="20000" min="0" step="100" inputmode="decimal"><span class="t-unit">토큰</span></div>
+        </div>
+        
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-out">요청당 출력 토큰</label><span class="t-sub">응답 + 사고(thinking) 토큰</span></div>
+          <div class="t-input"><input type="number" id="in-out" value="2000" min="0" step="100" inputmode="decimal"><span class="t-unit">토큰</span></div>
+        </div>
+        
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-cache">캐시 적중률</label><span class="t-sub">입력 중 캐시에 맞는 비중</span></div>
+          <div class="t-input"><input type="number" id="in-cache" value="0" min="0" step="1" inputmode="decimal"><span class="t-unit">%</span></div>
+        </div>
+        
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-fx">환율</label><span class="t-sub">원화 환산 기준</span></div>
+          <div class="t-input"><input type="number" id="in-fx" value="1345" min="0" step="0.01" inputmode="decimal"><span class="t-unit">원/$</span></div>
+        </div>
+      </div>
+      <div class="t-checkline">
+        <label class="t-check"><input type="checkbox" id="chk-batch"> 배치 API 50% 할인 (24시간 처리, 지원 모델)</label>
+        <label class="t-check"><input type="checkbox" id="chk-hel40"> 제미나이 헬륨 출력 토큰 40% 절감 반영 (구글 주장)</label>
+      </div>
+      <p class="t-msg" id="long-note" hidden role="status"></p>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">2 · 월 비용 비교</h2>
+        <p class="t-panel-hint">위 업무량 기준 월 비용(USD). 가장 저렴한 모델을 강조합니다.</p>
+      </div>
+      <div class="t-results" id="result-cards"></div>
+      <p id="calc-summary" class="t-summary" style="margin-top:18px">—</p>
+
+      <div class="hub-table-wrap">
+        <table class="hub-table">
+          <thead>
+            <tr>
+              <th scope="col">모델</th>
+              <th scope="col" class="num">입력 $/1M</th>
+              <th scope="col" class="num">캐시 $/1M</th>
+              <th scope="col" class="num">출력 $/1M</th>
+              <th scope="col" class="num">월 비용</th>
+              <th scope="col" class="num">월 원화</th>
+              <th scope="col" class="num">연간</th>
+              <th scope="col" class="num">최저가 대비</th>
+            </tr>
+          </thead>
+          <tbody id="result-rows"><tr><td colspan="8">계산 중…</td></tr></tbody>
+        </table>
+      </div>
+
+      <div class="t-summary">
+        <div class="t-actions">
+          <button type="button" class="t-btn" id="copy-link">이 조건 링크 복사</button>
+          <button type="button" class="t-btn" id="reset-calc">초기화</button>
+        </div>
+      </div>
+      <p class="t-msg" id="calc-msg" role="status"></p>
+      <noscript>
+        <p class="t-note">이 계산기는 브라우저 자바스크립트로 동작합니다. 아래 단가표로 직접 계산해 확인할 수 있습니다.</p>
+      </noscript>
+    </div>
+  </section>
+
+  <div class="aff-slot" data-aff-slot="aicost-gemini-ko" data-aff-lang="ko"></div>
+
+  <section class="t-section" aria-labelledby="price-title">
+    <h2 id="price-title">이 계산기에 쓴 단가 (2026-12-21 확인)</h2>
+    <div class="hub-table-wrap t-table">
+      <table>
+        <thead><tr><th scope="col">모델</th><th scope="col">제공사</th><th scope="col" class="num">입력 $/1M</th><th scope="col" class="num">캐시 입력 $/1M</th><th scope="col" class="num">출력 $/1M</th><th scope="col">컨텍스트</th><th scope="col">AA 지능지수</th><th scope="col">비고</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Gemini Helium</th><td>Google</td><td class="num">$1.50</td><td class="num">$0.075</td><td class="num">$7.50</td><td>1,048,576</td><td class="num">55</td><td>길이와 무관한 단일 요금 · 무료 API 티어 · 암시적 캐싱만 · 출력 토큰 40% 절감(구글 주장)</td></tr>
+          <tr><th scope="row">GPT-6.3 Astra</th><td>OpenAI</td><td class="num">$8.00</td><td class="num">$0.40</td><td class="num">$40.00</td><td>1.05M(최대 입력 922K)</td><td class="num">61</td><td>입력 272K 초과 시 요청 전체 $16/$60 (2배)</td></tr>
+          <tr><th scope="row">GPT-6.2 Sol</th><td>OpenAI</td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td>1M</td><td class="num">54</td><td>입력 272K 초과 시 2배</td></tr>
+          <tr><th scope="row">Claude Opus 5.5</th><td>Anthropic</td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td>1M</td><td class="num">55</td><td>5분 캐시 쓰기 $5 · 1시간 $8</td></tr>
+          <tr><th scope="row">Claude Sonnet 5.5</th><td>Anthropic</td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td>1M</td><td class="num">—</td><td>5분 캐시 쓰기 $2.50 · 1시간 $4</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="t-note"><p>Standard 유료 티어 리스트 단가, 100만 토큰당 USD. OpenAI·앤트로픽·구글 모두 배치 API는 50% 할인입니다. 구글 캐싱은 암시적 캐싱만 있어 별도 캐시 쓰기 요금이 없습니다.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="math-title">
+    <h2 id="math-title">계산식</h2>
+    <ol class="t-steps">
+      <li><strong>새 입력</strong> = 요청 수 × 입력 토큰 × (1 − 캐시 적중률) → 입력 단가 적용</li>
+      <li><strong>캐시 입력</strong> = 요청 수 × 입력 토큰 × 캐시 적중률 → 캐시 입력 단가 적용(헬륨 $0.075, Astra $0.40, Opus $0.20, Sol·Sonnet $0.10)</li>
+      <li><strong>출력</strong> = 요청 수 × 출력 토큰 → 출력 단가 적용(사고 토큰 포함). '헬륨 출력 40% 절감'을 켜면 헬륨 출력 토큰이 0.6배가 됩니다.</li>
+      <li><strong>긴 입력</strong>: 입력이 272,000 토큰을 넘으면 GPT-6.3 Astra는 $16/$60, GPT-6.2 Sol은 $4/$20이 요청 전체에 적용됩니다. 헬륨·클로드는 그대로입니다.</li>
+      <li><strong>배치</strong>: 체크하면 지원 모델의 입력·캐시·출력 단가가 모두 50%로 내려갑니다.</li>
+      <li><strong>월 비용</strong> = 요청 1건 비용 × 월 요청 수. 원화는 월 비용 × 환율입니다.</li>
+    </ol>
+    <div class="t-note"><p>캐시 쓰기 비용, 구글 검색 그라운딩(월 5,000건 무료 후 1,000건당 $14), 지역별 할증, 세금, 모델별 토크나이저 차이는 반영하지 않았습니다.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="table-title">
+    <h2 id="table-title">같은 요청을 다섯 모델로 계산하면</h2>
+    <p>모든 모델에 같은 토큰 수를 넣고 도구·캐시 쓰기·지역 할증 없이 리스트 단가로 계산한 값입니다.</p>
+    <div class="hub-table-wrap t-table">
+      <table>
+        <thead><tr><th scope="col">요청</th><th scope="col" class="num">Gemini Helium</th><th scope="col" class="num">GPT-6.2 Sol</th><th scope="col" class="num">GPT-6.3 Astra</th><th scope="col" class="num">Claude Sonnet 5.5</th><th scope="col" class="num">Claude Opus 5.5</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">짧음: 입력 20,000 · 출력 2,000</th><td class="num">$0.045</td><td class="num">$0.06</td><td class="num">$0.24</td><td class="num">$0.06</td><td class="num">$0.12</td></tr>
+          <tr><th scope="row">같은 요청 10,000건</th><td class="num">$450</td><td class="num">$600</td><td class="num">$2,400</td><td class="num">$600</td><td class="num">$1,200</td></tr>
+          <tr><th scope="row">같은 요청 10,000건 — 배치</th><td class="num">$225</td><td class="num">$300</td><td class="num">$1,200</td><td class="num">$300</td><td class="num">$600</td></tr>
+          <tr><th scope="row">캐시: 입력 100,000(80,000 캐시) · 출력 5,000</th><td class="num">$0.0735</td><td class="num">$0.098</td><td class="num">$0.392</td><td class="num">$0.098</td><td class="num">$0.196</td></tr>
+          <tr><th scope="row">긴 입력: 입력 300,000 · 출력 10,000</th><td class="num">$0.525</td><td class="num">$1.35</td><td class="num">$5.40</td><td class="num">$0.70</td><td class="num">$1.40</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="t-note"><p>입력 300,000 토큰에서는 OpenAI의 긴 컨텍스트 단가가 붙어 헬륨과 Astra의 격차가 약 5배에서 약 10배로 벌어집니다. 실제 청구액은 토크나이저와 사고(thinking) 길이에 따라 달라지므로, 내 프롬프트로 '완료된 작업당 비용'을 측정해 비교하는 것이 가장 정확합니다.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="pick-title">
+    <h2 id="pick-title">어느 모델을 골라야 하나요</h2>
+    <ul class="t-srcs">
+      <li><strong>Gemini Helium — 고빈도 일상 업무, 긴 문서, 비용에 민감한 에이전트</strong> <span>$1.50/$7.50은 GPT-6.3 Astra의 5.3분의 1 가격이고, 272K 토큰을 넘어도 단가가 그대로이며 무료 API 티어가 있습니다. Artificial Analysis 지능지수 v5.1(xhigh) 55로 Claude Opus 5.5(max)와 같은 점수이며, 과제당 비용은 약 $3.80으로 Opus 5.5의 $11.99의 약 32%입니다. 다만 최대 추론에서는 과제당 평균 16만 6,000개의 출력 토큰을 써서 '출력 40% 절감'은 사고량에 따라 달라집니다.</span></li>
+      <li><strong>GPT-6.2 Sol — 오픈AI 라인의 중간</strong> <span>$2/$10, 지능지수 54(max). 헬륨(55, xhigh)보다 1점 낮으면서 토큰당 가격은 33% 비쌉니다. 이미 OpenAI 스택이나 1.05M 문맥·도구 생태계가 필요할 때 유리합니다.</span></li>
+      <li><strong>GPT-6.3 Astra — 실패 한 번이 토큰보다 비싼 소수의 어려운 작업</strong> <span>지능지수 v5.1 61, TinkerBench-AA 30.5(Claude Fable 5.2의 27.2보다 높음). 단가가 헬륨의 5.3배이고 272K 초과 시 2배이므로 대량 호출보다는 큰 코드베이스 수정·고난도 추론에 씁니다.</span></li>
+      <li><strong>Claude Opus 5.5·Sonnet 5.5 — 코딩·에이전트 라우팅</strong> <span>Opus 5.5는 $4/$20(지능지수 55), Sonnet 5.5는 $2/$10으로 Opus의 절반입니다. 구글 모델 카드에서 헬륨은 Terminal-Bench 4.1이 60.0%로 Sonnet 5.5(63.9%)에 뒤지고, AutomationBench v1.5는 52.0%였습니다. 어려운 작업만 Opus에 보내고 나머지는 Sonnet이나 헬륨으로 돌리는 혼합 라우팅이 비용을 가장 많이 줄입니다.</span></li>
+    </ul>
+  </section>
+
+  <section class="t-section" aria-labelledby="brief-title">
+    <h2 id="brief-title">관련 브리핑</h2>
+    <div class="hub-related">
+      <a href="../../../posts/2026-12-19-ai-brief.html">2026-12-19 AI: 제미나이 헬륨·GPT-Live 1.2·뮤즈 글리머 1.5<span>헬륨 출시와 가격, 출력 토큰 40% 절감 주장</span></a>
+      <a href="../../../posts/2026-12-20-ai-brief.html">2026-12-20 AI: 앤트로픽 프리트레이닝 차단·TinkerBench<span>Fable 5.2 27.2 · Sonnet 5.5 24.5 · Opus 5.5 23.8 · GPT-6.3 30.5</span></a>
+      <a href="../../../tools/ai-cost/">AI API 비용 계산기<span>GPT·클로드·제미나이 11개 모델 기본 계산기</span></a>
+      <a href="../../../ai-models/pricing/">AI 모델 API 단가·스펙 허브<span>최신 16개 모델 단가표와 월 비용 시뮬레이터</span></a>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="src-title">
+    <h2 id="src-title">출처</h2>
+    <ul class="t-srcs">
+      <li><a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener nofollow">Google — Gemini API pricing (Gemini Helium)</a> <span>— $1.50 / $0.075 / $7.50, 검색 그라운딩 5,000건 무료 후 1,000건당 $14</span></li>
+      <li><a href="https://developers.openai.com/api/docs/pricing" rel="noopener nofollow">OpenAI — API pricing (GPT-6.3 Astra / 6.2 Sol)</a> <span>— $8/$0.40/$40, 272K 초과 2배, 배치 50%</span></li>
+      <li><a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener nofollow">Anthropic — Claude Platform pricing</a> <span>— Opus 5.5 $4/$0.20/$20, Sonnet 5.5 $2/$0.10/$10</span></li>
+      <li><a href="https://artificialanalysis.ai/articles/gemini-helium" rel="noopener nofollow">Artificial Analysis — Gemini Helium</a> <span>— 지능지수 v5.1 55(xhigh), 과제당 $3.80 vs Opus 5.5 $11.99</span></li>
+    </ul>
+    <p style="margin-top:14px;font-size:0.84rem;color:var(--ink-3)">확인일 2026년 12월 21일. 단가와 모델 구성은 각사 사정으로 바뀔 수 있습니다.</p>
+    <div class="t-note"><p>모든 단가는 2026년 12월 21일 각사 공식 가격 페이지에서 확인한 Standard 리스트 단가이며, 구글의 40% 절감 주장과 Artificial Analysis 비용 수치는 제3자·제공사 추정치로 사용자 업무량을 보장하지 않습니다. 특정 모델의 구매를 권유하지 않습니다.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">자주 묻는 질문</h2>
+    <div class="t-faq">
+      <details>
+        <summary>제미나이 헬륨과 GPT-6.3 Astra의 가격 차이는 얼마인가요?</summary>
+        <p>제미나이 헬륨은 입력 $1.50·캐시 $0.075·출력 $7.50, GPT-6.3 Astra는 입력 $8·캐시 $0.40·출력 $40으로 모든 항목이 약 5.3배 차이입니다. 입력이 272,000 토큰을 넘으면 OpenAI는 요청 전체에 2배 단가($16/$60)를 적용해 차이가 약 10배로 벌어지고, 헬륨은 길이와 무관하게 같은 가격입니다.</p>
+      </details>
+      <details>
+        <summary>헬륨은 GPT-6.2 Sol·클로드 Sonnet 5.5보다 얼마나 싼가요?</summary>
+        <p>헬륨 $1.50/$7.50은 GPT-6.2 Sol과 Claude Sonnet 5.5의 $2/$10보다 입력·출력 모두 25% 쌉니다. 캐시 입력은 헬륨 $0.075, Sol $0.10, Sonnet $0.10입니다. 클로드 Opus 5.5($4/$20)의 약 37.5%, GPT-6.3 Astra($8/$40)의 약 19% 수준입니다.</p>
+      </details>
+      <details>
+        <summary>헬륨이 출력 토큰을 40% 줄인다는 것은 정말인가요?</summary>
+        <p>구글 주장이고 CNBC는 구글 자체 비교 추정치라고 짚었습니다. Artificial Analysis의 독립 측정(v5.1)에서는 헬륨을 최대 추론(xhigh)으로 돌릴 때 지능지수 과제당 평균 16만 6,000개의 출력 토큰을 써 과제당 약 $3.80이 들었다고 밝혔습니다. 위 계산기의 '헬륨 출력 40% 절감'을 켜면 같은 업무량에서 출력 토큰이 0.6배로 계산됩니다.</p>
+      </details>
+      <details>
+        <summary>272K 초과 2배 규칙은 무엇인가요?</summary>
+        <p>OpenAI의 GPT-6 모델은 한 요청의 입력이 272,000 토큰을 넘으면 그 요청 전체에 긴 컨텍스트 단가를 매깁니다. GPT-6.3 Astra는 $16/$60, GPT-6.2 Sol은 $4/$20입니다. 헬륨과 클로드 모델은 입력 길이와 관계없이 같은 단가를 씁니다.</p>
+      </details>
+      <details>
+        <summary>캐시 적중률과 배치 할인은 어떻게 반영되나요?</summary>
+        <p>캐시 적중률은 요청당 입력 토큰 중 반복되는 시스템 프롬프트·문서의 비중입니다. 캐시에 맞은 토큰은 '캐시 $/1M' 단가로, 나머지는 일반 입력 단가로 계산합니다. 배치 API 할인을 켜면 OpenAI·앤트로픽·구글 모델의 입력·캐시·출력 단가가 모두 50%로 내려갑니다. 캐시 쓰기 비용과 검색 그라운딩 비용은 계산하지 않습니다.</p>
+      </details>
+      <details>
+        <summary>원화 환산에는 어떤 환율을 쓰나요?</summary>
+        <p>기본값은 2026년 12월 21일 브리핑 기준 1달러 1,345원입니다. 환율 입력칸에서 직접 바꾸면 결과가 즉시 다시 계산되고, 실제 카드 결제에는 카드사 환율과 수수료가 별도로 붙습니다.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="rel-title">
+    <h2 id="rel-title">함께 보면 좋은 도구</h2>
+    <div class="hub-related">
+      <a href="../../../en/tools/ai-cost/gemini-helium-vs-gpt-6/">Gemini Helium vs GPT-6.2 / 6.3 Calculator (English)<span>영문판 — 같은 계산기</span></a>
+      <a href="../../../tools/ai-cost/">AI API 비용 계산기<span>GPT·클로드·제미나이 11개 모델 비교</span></a>
+      <a href="../../../ai-models/pricing/">AI 모델 API 단가·스펙 허브<span>16개 모델 단가표와 시뮬레이터</span></a>
+      <a href="../../../live/kimchi-premium/">실시간 김치 프리미엄 &amp; 환율 갭 허브<span>원·달러 환율도 함께 확인</span></a>
+    </div>
+  </section>
+
+  <div class="t-footnav">
+    <a href="../../../index.html">← 월가 &amp; 코인 데일리 홈</a>
+    <a href="../../../tools/ai-cost/">AI API 비용 계산기 →</a>
+    <a href="../../../en/tools/ai-cost/gemini-helium-vs-gpt-6/" hreflang="en" lang="en">English version →</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-disclaimer">
+      <strong>단가 정보 유의사항</strong> — 이 계산기의 단가는 2026년 12월 21일 각사 공식 가격 페이지에서 확인한 Standard 리스트 단가이며 이후 변경될 수 있습니다. 계산 결과는 예상치로, 실제 청구액은 캐시 쓰기·사고 토큰·검색 그라운딩·부가 기능·환율·세금에 따라 달라집니다. 특정 모델이나 서비스의 구매를 권유하지 않습니다.
+    </p>
+    <div class="footer-bottom">
+      <span>© 2026 월가 &amp; 코인 데일리 (WallSt &amp; Coin Daily)</span>
+      <nav class="footer-links" aria-label="바닥글 메뉴">
+        <a href="./index.html">제미나이 헬륨 vs GPT-6·클로드 API 비용 비교 계산기</a>
+        <a href="../../../about.html">소개 및 편집 원칙</a>
+        <a href="../../../privacy.html">개인정보처리방침</a>
+        <a href="https://github.com/MJ-Kiyo/MJ-Kiyo.github.io" rel="noopener">GitHub</a>
+        
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.AI_COMPARE = {
+  "models": [
+    "gemini-helium",
+    "gpt-6.3-astra",
+    "gpt-6.2-sol",
+    "claude-opus-5.5",
+    "claude-sonnet-5.5"
+  ],
+  "cards": [
+    "gemini-helium",
+    "gpt-6.3-astra",
+    "claude-opus-5.5"
+  ],
+  "defaults": {
+    "req": 10000,
+    "inTok": 20000,
+    "outTok": 2000,
+    "cache": 0,
+    "fx": 1345,
+    "batch": false,
+    "hel40": false
+  },
+  "opts": {
+    "hel40": true,
+    "fx": true
+  },
+  "presets": {
+    "short": {
+      "req": 10000,
+      "inTok": 20000,
+      "outTok": 2000,
+      "cache": 0
+    },
+    "chat": {
+      "req": 60000,
+      "inTok": 1800,
+      "outTok": 220,
+      "cache": 70
+    },
+    "cached": {
+      "req": 10000,
+      "inTok": 100000,
+      "outTok": 5000,
+      "cache": 80
+    },
+    "long": {
+      "req": 2000,
+      "inTok": 300000,
+      "outTok": 10000,
+      "cache": 0
+    }
+  }
+};
+window.AI_COMPARE.i18n = {
+  "best": "최저 비용",
+  "perMonth": "/월",
+  "month": "월",
+  "perReq": "요청당",
+  "per1k": "1,000건당",
+  "perYear": "연간",
+  "vsCheapest": "최저가 대비",
+  "cheapest": "최저가",
+  "summaryLine": "월 <strong>{req}</strong>건 · 요청당 입력 <strong>{inp}</strong> 토큰 · 출력 <strong>{out}</strong> 토큰 · 캐시 <strong>{cache}%</strong> 기준: 가장 저렴한 <strong>{cheap}</strong> {cheapCost}/월, 가장 비싼 <strong>{dear}</strong> {dearCost}/월 대비 <strong>{save}%</strong> 절감.",
+  "longActive": "입력이 272,000 토큰을 넘어 OpenAI 모델에는 요청 전체에 2배 단가가 적용됐고, Claude Haiku 5.5는 100K 초과 단가가 적용됐습니다.",
+  "copied": "이 조건의 결과 링크를 복사했습니다.",
+  "copyFail": "주소창의 링크를 직접 복사해 주세요."
+};
+</script>
+<script src="../../../assets/ai-pricing-data.js?v=20261221-1" defer></script>
+<script src="../../../assets/ai-compare-tool.js?v=20261221-1" defer></script>
+<script src="../../../assets/affiliates.js?v=20261219-2" defer></script>
+</body>
+</html>

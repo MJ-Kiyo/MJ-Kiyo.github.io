@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YBQRZ5W8ZC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YBQRZ5W8ZC');
+</script>
+<title>Local LLM GPU VRAM &amp; Quantization Calculator — 8B to 400B (FP16, INT8, INT4, Q4_K_M) | WallSt &amp; Coin Daily</title>
+<meta name="description" content="Calculate the GPU VRAM a local LLM needs: weights by quantization (BF16, FP8, INT8, Q4_K_M, INT4), KV cache by context length and layers, plus runtime overhead — for 8B to 400B dense and MoE models — and see which GPU (RTX 3090, 4090, 5090, Mac Studio, Strix Halo) fits, with a memory-bandwidth speed ceiling.">
+<meta name="keywords" content="local LLM VRAM calculator, GPU VRAM calculator, Q4_K_M size, INT4 model size, 70B VRAM, 30B MoE VRAM, KV cache calculator, llama.cpp VRAM, Ollama VRAM, RTX 5090 LLM, Mac Studio LLM, quantization calculator">
+<meta name="author" content="WallSt &amp; Coin Daily">
+<link rel="canonical" href="https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/">
+<link rel="alternate" hreflang="en" href="https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/">
+<link rel="alternate" hreflang="x-default" href="https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WallSt &amp; Coin Daily">
+<meta property="og:title" content="Local LLM GPU VRAM &amp; Quantization Calculator — 8B to 400B (FP16, INT8, INT4, Q4_K_M) | WallSt &amp; Coin Daily">
+<meta property="og:description" content="Calculate the GPU VRAM a local LLM needs: weights by quantization (BF16, FP8, INT8, Q4_K_M, INT4), KV cache by context length and layers, plus runtime overhead — for 8B to 400B dense and MoE models — and see which GPU (RTX 3090, 4090, 5090, Mac Studio, Strix Halo) fits, with a memory-bandwidth speed ceiling.">
+<meta property="og:url" content="https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/">
+<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="GPU and memory module illustration for a local LLM VRAM calculator">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Local LLM GPU VRAM &amp; Quantization Calculator — 8B to 400B (FP16, INT8, INT4, Q4_K_M) | WallSt &amp; Coin Daily">
+<meta name="twitter:description" content="Calculate the GPU VRAM a local LLM needs: weights by quantization (BF16, FP8, INT8, Q4_K_M, INT4), KV cache by context length and layers, plus runtime overhead — for 8B to 400B dense and MoE models — and see which GPU (RTX 3090, 4090, 5090, Mac Studio, Strix Halo) fits, with a memory-bandwidth speed ceiling.">
+<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png">
+<meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314487f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300..700&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../../../style.css?v=20261219-4">
+<link rel="stylesheet" href="../../../../assets/freelance-rate-tool.css?v=20261221-1">
+<link rel="stylesheet" href="../../../../assets/hub-tools.css?v=20261221-1">
+<link rel="stylesheet" href="../../../../assets/affiliates.css?v=20261219-2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/#app",
+      "name": "Local LLM GPU VRAM & Quantization Calculator",
+      "url": "https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/",
+      "description": "Calculate the GPU VRAM a local LLM needs: weights by quantization (BF16, FP8, INT8, Q4_K_M, INT4), KV cache by context length and layers, plus runtime overhead — for 8B to 400B dense and MoE models — and see which GPU (RTX 3090, 4090, 5090, Mac Studio, Strix Halo) fits, with a memory-bandwidth speed ceiling.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Weights by quantization for 8B–400B dense and MoE models",
+        "KV cache by layers, KV heads, head dim, context length and precision",
+        "Runtime overhead",
+        "GPU fit and bandwidth-based tokens/s ceiling",
+        "Quantization ladder table"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "WallSt & Coin Daily",
+        "url": "https://mj-kiyo.github.io/en/"
+      },
+      "applicationSubCategory": "LLM VRAM and quantization calculator"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mj-kiyo.github.io/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI tools",
+          "item": "https://mj-kiyo.github.io/en/tools/ai-cost/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local LLM GPU VRAM Calculator",
+          "item": "https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mj-kiyo.github.io/en/tools/ai-cost/local-llm-vram/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much VRAM does a 70B model need at Q4_K_M?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weights are about 39.1 GiB at 0.60 bytes per parameter. At 8K context with FP16 KV cache (80 layers, 8 KV heads, 128 head dim) the cache adds about 2.7 GiB and overhead about 2 GiB, for roughly 44 GiB. That fits 2× RTX 3090/4090 (48GB) tightly or a 96GB Mac Studio comfortably; at 32K context the KV cache alone grows to about 10.7 GiB and pushes the total past 50 GiB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a 30B MoE model need VRAM for all 30B parameters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a mixture-of-experts model only the active experts compute each token, but all expert weights still have to be resident in VRAM for fast inference. Cascade-3-30B-A3B and Muse Glimmer 1.5 have about 30B total parameters with roughly 3B active, so weights are sized on 30B while speed is set by the 3B active fraction — which is why MoE models run so much faster per gigabyte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Q4_K_M and INT4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Q4_K_M is a llama.cpp GGUF quantization averaging about 4.8–4.9 bits per weight (0.60 bytes per parameter) with mixed precision for sensitive tensors, which is why it keeps quality better than a flat 4-bit. INT4 / AWQ / GPTQ at 0.55 bytes per parameter is used by serving engines such as vLLM and TensorRT-LLM; Muse Glimmer 1.5 is about 22GiB at INT4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much VRAM does the KV cache take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KV cache bytes = layers × KV heads × head dim × 2 (key and value) × bytes per value × context tokens. A Llama-3.1-8B layout (32 layers, 8 KV heads, 128 head dim) uses 128 KiB per token in FP16 — 4 GiB at 32K context and 16 GiB at 128K. FP8 KV cache halves it; Q4 quarters it. The calculator fills in layer, KV-head and head-dimension fields from the preset, and you can overwrite them with your model's config.json values."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much speed should I expect from the bandwidth ceiling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Decoding reads the active weights once per token, so tokens per second cannot exceed memory bandwidth ÷ active weight bytes. A 24GB RTX 4090 (1,008 GB/s) reading a 4 GiB active footprint tops out around 150 tokens/s before efficiency losses; the table shows bandwidth × 0.6 ÷ active GiB as a rough ceiling. Real throughput is lower with batching, long prompts and prefill."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which GPU should I buy for local LLMs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Buy for VRAM first, bandwidth second. A 16GB card runs 8B–14B models at Q4_K_M with a 32K context. For 30B-class models and 70B at Q4_K_M, 24GB (RTX 3090/4090), 32GB (RTX 5090) or a 48GB two-card split are the usual stops; 96GB (RTX PRO 6000) or a 96–256GB unified-memory Mac covers 110B and 284B MoE classes. For a card running inference 24/7, pick a triple-fan or hybrid-cooled partner model — a 2-slot blower is meant for servers, not a quiet desk."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../../../en/index.html">
+      <span class="brand-mark">WallSt</span>
+      <span class="brand-text">&amp; Coin</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../../../../en/index.html">Home</a>
+      <a href="../../../../en/index.html#tools" aria-current="page">Tools</a>
+      <a href="../../../../en/about.html">About</a>
+      <a href="../../../../en/privacy.html">Privacy</a>
+
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+
+  <section class="tool-head">
+    <p class="t-eyebrow">Free AI cost tool · 08</p>
+    <h1>Local LLM GPU VRAM &amp; Quantization Calculator</h1>
+    <p class="lede">How much VRAM does an 8B, 70B or 284B model actually need? This calculator adds the quantized weights, the KV cache for your context length and a runtime overhead, then shows which GPUs hold it — from a 16GB RTX 5070 Ti to a 512GB Mac Studio — with a rough memory-bandwidth ceiling in tokens per second.</p>
+    <ul class="t-chips">
+      <li>8B to 400B dense and MoE</li><li>FP16 / FP8 / INT8 / Q4_K_M / INT4</li><li>KV cache by context length</li><li>GPU fit + speed ceiling</li><li>Open-weight models</li>
+    </ul>
+  </section>
+
+  <section class="t-calc" id="calculator" aria-label="Local LLM GPU VRAM and quantization calculator">
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">1 · Model, quantization and context</h2>
+        <p class="t-panel-hint">A preset fills the model layout. Overwrite layer, KV-head or head-dim entries with your model's config.json for an exact KV cache.</p>
+      </div>
+      <div class="t-fields">
+        <div class="t-field" style="grid-column:1/-1">
+          <div class="t-field-top"><label for="in-preset">Model preset</label><span class="t-sub">Dense or mixture-of-experts class</span></div>
+          <div class="t-input"><select id="in-preset" style="width:100%;padding:10px 8px;border:0;background:transparent;color:var(--ink);font-family:inherit;font-size:0.92rem"><option value="8b">8B dense — Llama 3.1 8B class</option><option value="14b">14B dense — Qwen 3 14B class</option><option value="30b-moe">30B MoE, ~3B active — Cascade-3-30B-A3B / Muse Glimmer 1.5</option><option value="32b">32B dense — Qwen 3 32B class</option><option value="70b">70B dense — Llama 3.3 70B class</option><option value="110b">110B dense open weights — Noetra 110B class</option><option value="284b-moe">284B MoE, 13B active — INTELLECT-4 class</option><option value="400b-moe">400B MoE, ~17B active — Llama 4 Maverick class</option></select></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-quant">Quantization</label><span class="t-sub">Weights size per parameter</span></div>
+          <div class="t-input"><select id="in-quant" style="width:100%;padding:10px 8px;border:0;background:transparent;color:var(--ink);font-family:inherit;font-size:0.9rem"><option value="fp16">BF16 / FP16 — 2.00 bytes/param</option><option value="fp8">FP8 — 1.00 bytes/param</option><option value="q8">INT8 / Q8_0 — 1.06 bytes/param</option><option value="q6">Q6_K — 0.82 bytes/param</option><option value="q5">Q5_K_M — 0.71 bytes/param</option><option value="q4km" selected>Q4_K_M — 0.60 bytes/param</option><option value="int4">INT4 / AWQ / GPTQ — 0.55 bytes/param</option><option value="q3">Q3_K_M — 0.48 bytes/param</option><option value="q2">Q2_K — 0.36 bytes/param</option></select></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-ctx">Context length</label><span class="t-sub">Tokens; KV cache grows linearly</span></div>
+          <div class="t-input"><input type="number" id="in-ctx" value="32768" min="1024" max="1048576" step="1024" inputmode="numeric"><span class="t-unit">tokens</span></div>
+          <div class="t-presets" style="margin-top:8px">
+            <button type="button" class="t-preset" data-ctx="8192" aria-pressed="false">8K</button>
+            <button type="button" class="t-preset" data-ctx="32768" aria-pressed="true">32K</button>
+            <button type="button" class="t-preset" data-ctx="131072" aria-pressed="false">128K</button>
+            <button type="button" class="t-preset" data-ctx="262144" aria-pressed="false">256K</button>
+            <button type="button" class="t-preset" data-ctx="1048576" aria-pressed="false">1M</button>
+          </div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-kvquant">KV cache precision</label></div>
+          <div class="t-input"><select id="in-kvquant" style="width:100%;padding:10px 8px;border:0;background:transparent;color:var(--ink);font-family:inherit;font-size:0.9rem"><option value="fp16" selected>FP16 (2 bytes)</option><option value="fp8">FP8 / Q8 (1 byte)</option><option value="q4">Q4 (0.5 bytes)</option></select></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-overhead">Runtime overhead</label><span class="t-sub">Compute buffers, CUDA context, fragmentation</span></div>
+          <div class="t-input"><input type="number" id="in-overhead" value="5" min="0" max="40" step="1" inputmode="numeric"><span class="t-unit">% of weights</span></div>
+        </div>
+      </div>
+      <div class="t-checkline" style="border-top:0;padding-top:0">
+        <span class="t-sub">Advanced — KV cache shape (from the preset; edit to match your model)</span>
+      </div>
+      <div class="t-fields" style="margin-top:10px">
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-params">Total parameters</label></div>
+          <div class="t-input"><input type="number" id="in-params" value="8" min="0.1" max="2000" step="0.1" inputmode="decimal"><span class="t-unit">B</span></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-active">Active parameters</label><span class="t-sub">= total for dense models</span></div>
+          <div class="t-input"><input type="number" id="in-active" value="8" min="0.1" max="2000" step="0.1" inputmode="decimal"><span class="t-unit">B</span></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-layers">Layers</label></div>
+          <div class="t-input"><input type="number" id="in-layers" value="32" min="1" max="300" step="1" inputmode="numeric"><span class="t-unit">layers</span></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-kvheads">KV heads</label><span class="t-sub">GQA: fewer than attention heads</span></div>
+          <div class="t-input"><input type="number" id="in-kvheads" value="8" min="1" max="128" step="1" inputmode="numeric"><span class="t-unit">heads</span></div>
+        </div>
+        <div class="t-field">
+          <div class="t-field-top"><label for="in-headdim">Head dimension</label></div>
+          <div class="t-input"><input type="number" id="in-headdim" value="128" min="16" max="512" step="1" inputmode="numeric"><span class="t-unit">dim</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">2 · Required VRAM and GPU fit</h2>
+        <p class="t-panel-hint">Weights + KV cache + overhead vs each GPU's usable memory.</p>
+      </div>
+      <div class="hub-kpis" id="vram-kpis"></div>
+      <p id="vram-summary" class="t-summary" style="margin-top:16px">—</p>
+      <div class="hub-table-wrap">
+        <table class="hub-table">
+          <thead><tr><th scope="col">GPU</th><th scope="col" class="num">VRAM</th><th scope="col" class="num">Bandwidth</th><th scope="col">Fit</th><th scope="col" class="num">Rough ceiling</th></tr></thead>
+          <tbody id="gpu-rows"><tr><td colspan="5">Calculating…</td></tr></tbody>
+          <tfoot><tr><td colspan="5">Rough ceiling = memory bandwidth × 0.6 ÷ active weight bytes per token. Real tokens/s is lower with batching, long prompts and prefill. Unified-memory figures assume 70–85% of RAM is available to the GPU.</td></tr></tfoot>
+        </table>
+      </div>
+      <p class="t-note">Overhead defaults to 5% of weights for compute buffers, the CUDA context and fragmentation. Add a little more if you also drive a display from the same GPU.</p>
+    </div>
+
+    <div class="t-panel">
+      <div class="t-panel-head">
+        <h2 class="t-panel-title">3 · Quantization ladder for this model</h2>
+        <p class="t-panel-hint">Same model and context, from BF16 down to Q2_K.</p>
+      </div>
+      <div class="hub-table-wrap">
+        <table class="hub-table">
+          <thead><tr><th scope="col">Quantization</th><th scope="col" class="num">Bytes/param</th><th scope="col" class="num">Weights</th><th scope="col" class="num">KV cache</th><th scope="col" class="num">Total</th><th scope="col">Smallest GPU</th></tr></thead>
+          <tbody id="quant-rows"><tr><td colspan="6">Calculating…</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="aff-slot" data-aff-slot="localllm-en" data-aff-lang="en"></div>
+
+  <section class="t-section" aria-labelledby="how-title">
+    <h2 id="how-title">How the VRAM number is built</h2>
+    <ol class="t-steps">
+      <li><strong>Weights</strong> = parameters × bytes per parameter × 0.9313 (GiB). At Q4_K_M (0.60 bytes/param) an 8B model is 4.5 GiB, 30B is 16.8 GiB, 70B is 39.1 GiB and 284B is 158.7 GiB. Mixture-of-experts models are sized on total parameters — all experts stay in memory.</li>
+      <li><strong>KV cache</strong> = layers × KV heads × head dim × 2 × KV bytes × context tokens ÷ 2³⁰. A Llama-3.1-8B layout is 128 KiB per token in FP16: 4 GiB at 32K, 16 GiB at 128K. FP8 halves it; Q4 quarters it.</li>
+      <li><strong>Overhead</strong> = a percentage of weights (5% by default) for compute buffers, CUDA context and fragmentation.</li>
+      <li><strong>Fit</strong> = required VRAM against 92% of a discrete GPU's VRAM (or 70–85% of unified memory). 'Comfortably' means below 88% of usable memory; 'tight' is between 88% and 100%.</li>
+      <li><strong>Speed ceiling</strong> = memory bandwidth × 0.6 ÷ active weight bytes per token. Only active parameters are read per token, which is why a 30B MoE with 3B active can run several times faster than a 30B dense model on the same card.</li>
+    </ol>
+    <div class="t-note"><p>The layer, KV-head and head-dimension presets are typical layouts for each size class, not a specific model's config.json. Attention variants such as sliding-window or hybrid Mamba layers (Cascade-3-30B-A3B uses 23 Mamba, 23 MoE and 6 attention layers) change the real KV cache; replace the advanced fields with your model's config values for a closer estimate.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="table-title">
+    <h2 id="table-title">Model weights by quantization (GiB, weights only)</h2>
+    <p>No KV cache or overhead in this table — use the calculator above for those. One GiB = 1.0737 GB.</p>
+    <div class="hub-table-wrap t-table">
+      <table>
+        <thead><tr><th scope="col">Model class</th><th scope="col" class="num">BF16 / FP16</th><th scope="col" class="num">FP8 / INT8</th><th scope="col" class="num">INT4 / AWQ</th><th scope="col" class="num">Q4_K_M</th><th scope="col" class="num">Q8_0</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">8B dense</th><td class="num">14.9 GiB</td><td class="num">7.5 GiB</td><td class="num">4.1 GiB</td><td class="num">4.5 GiB</td><td class="num">7.9 GiB</td></tr><tr><th scope="row">14B dense</th><td class="num">26.1 GiB</td><td class="num">13.0 GiB</td><td class="num">7.2 GiB</td><td class="num">7.8 GiB</td><td class="num">13.8 GiB</td></tr><tr><th scope="row">30B MoE (~3B active)</th><td class="num">55.9 GiB</td><td class="num">27.9 GiB</td><td class="num">15.4 GiB</td><td class="num">16.8 GiB</td><td class="num">29.6 GiB</td></tr><tr><th scope="row">32B dense</th><td class="num">59.6 GiB</td><td class="num">29.8 GiB</td><td class="num">16.4 GiB</td><td class="num">17.9 GiB</td><td class="num">31.6 GiB</td></tr><tr><th scope="row">70B dense</th><td class="num">130.4 GiB</td><td class="num">65.2 GiB</td><td class="num">35.9 GiB</td><td class="num">39.1 GiB</td><td class="num">69.1 GiB</td></tr><tr><th scope="row">110B dense</th><td class="num">204.9 GiB</td><td class="num">102.4 GiB</td><td class="num">56.3 GiB</td><td class="num">61.5 GiB</td><td class="num">108.6 GiB</td></tr><tr><th scope="row">284B MoE (13B active)</th><td class="num">529.0 GiB</td><td class="num">264.5 GiB</td><td class="num">145.5 GiB</td><td class="num">158.7 GiB</td><td class="num">280.4 GiB</td></tr><tr><th scope="row">400B MoE (~17B active)</th><td class="num">745.1 GiB</td><td class="num">372.5 GiB</td><td class="num">204.9 GiB</td><td class="num">223.5 GiB</td><td class="num">394.9 GiB</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="t-note"><p>Worth knowing: NVIDIA says Cascade-3-30B-A3B's BF16 weights exceed 60GB, so 24–32GB workstations need FP8, NVFP4 or GGUF quantization first; Muse Glimmer 1.5 is about 22GiB at INT4; INTELLECT-4 is 284B total with 13B active, so Q4_K_M weights alone are about 159 GiB and need a 256GB unified-memory machine or multi-GPU box.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="gpu-title">
+    <h2 id="gpu-title">GPU buying guide for local inference</h2>
+    <div class="hub-table-wrap t-table">
+      <table>
+        <thead><tr><th scope="col">Class</th><th scope="col">Cards</th><th scope="col">What it runs at Q4_K_M</th><th scope="col">Notes</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">16GB</th><td>RTX 4060 Ti 16GB, RTX 4070 Ti SUPER, RTX 5070 Ti, RTX 5080</td><td>8B–14B with 32K context</td><td>16GB is the hard ceiling; pick the fastest bandwidth you can afford</td></tr>
+          <tr><th scope="row">24GB</th><td>RTX 3090, RTX 4090</td><td>14B at long context, 30B MoE, 32B at short context</td><td>Triple-fan partner cards are the quiet choice for a 24/7 desk machine</td></tr>
+          <tr><th scope="row">32GB</th><td>RTX 5090</td><td>30B MoE at long context, 70B at Q2/Q3, 32B dense at 32K</td><td>1,792 GB/s; triple-fan 600W coolers — check case airflow and PSU</td></tr>
+          <tr><th scope="row">48GB</th><td>2× RTX 3090/4090, RTX A6000, RTX 6000 Ada</td><td>70B dense at Q4_K_M with 8K context</td><td>Two-card split adds latency for dense models; one 48GB card is simpler</td></tr>
+          <tr><th scope="row">80–96GB</th><td>H100 80GB, RTX PRO 6000 Blackwell 96GB</td><td>110B dense Q4_K_M, 70B at long context</td><td>Blower/workstation cooling — meant for racks or ventilated cases</td></tr>
+          <tr><th scope="row">Unified memory</th><td>Mac mini M4 Pro 64GB, Mac Studio M3 Ultra 96–512GB, Strix Halo 128GB, DGX Spark 128GB</td><td>70B to 400B MoE classes by RAM size</td><td>Slower bandwidth than RTX cards, but fits models no single consumer card can</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="t-note"><p>Pair this calculator with the <a href="../">AI API cost calculator</a> or the <a href="../../../../en/ai-models/pricing/">API pricing hub</a>: if you only send a few million tokens a month, an API is usually cheaper than a GPU. Self-hosting pays off at steady high volume, when data must stay on-premises, or when you want a fine-tuned model. The <a href="../../../../en/ai-models/pricing/">pricing hub</a> lists the open-weight models that have API options too.</p></div>
+  </section>
+
+  <section class="t-section" aria-labelledby="src-title">
+    <h2 id="src-title">Sources and assumptions</h2>
+    <ul class="t-srcs">
+      <li><a href="https://github.com/ggml-org/llama.cpp" rel="noopener nofollow">llama.cpp / ggml quantization docs</a> <span>— Q4_K_M, Q5_K_M, Q6_K, Q8_0 bit sizes and KV cache layout</span></li>
+      <li><a href="https://huggingface.co/docs/transformers/main/en/kv_cache" rel="noopener nofollow">Hugging Face Transformers — KV cache</a> <span>— KV cache bytes = 2 × layers × KV heads × head dim × precision × tokens</span></li>
+      <li><a href="../../../../en/posts/2026-12-21-ai-brief.html">Dec 21 AI briefing — Cascade-3-30B-A3B and INTELLECT-4</a> <span>— parameter counts, context, BF16 footprint</span></li>
+      <li><a href="../../../../en/posts/2026-12-19-ai-brief.html">Dec 19 AI briefing — Muse Glimmer 1.5</a> <span>— 30B, Apache 2.0, about 22GiB at INT4</span></li>
+    </ul>
+    <p style="margin-top:14px;font-size:0.84rem;color:var(--ink-3)">Checked 21 December 2026. GPU memory and bandwidth are vendor specifications; usable memory on unified-memory systems depends on the OS and driver settings.</p>
+  </section>
+
+  <section class="t-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <div class="t-faq">
+      <details>
+        <summary>How much VRAM does a 70B model need at Q4_K_M?</summary>
+        <p>Weights are about 39.1 GiB at 0.60 bytes per parameter. At 8K context with FP16 KV cache (80 layers, 8 KV heads, 128 head dim) the cache adds about 2.7 GiB and overhead about 2 GiB, for roughly 44 GiB. That fits 2× RTX 3090/4090 (48GB) tightly or a 96GB Mac Studio comfortably; at 32K context the KV cache alone grows to about 10.7 GiB and pushes the total past 50 GiB.</p>
+      </details>
+      <details>
+        <summary>Why does a 30B MoE model need VRAM for all 30B parameters?</summary>
+        <p>In a mixture-of-experts model only the active experts compute each token, but all expert weights still have to be resident in VRAM for fast inference. Cascade-3-30B-A3B and Muse Glimmer 1.5 have about 30B total parameters with roughly 3B active, so weights are sized on 30B while speed is set by the 3B active fraction — which is why MoE models run so much faster per gigabyte.</p>
+      </details>
+      <details>
+        <summary>What is the difference between Q4_K_M and INT4?</summary>
+        <p>Q4_K_M is a llama.cpp GGUF quantization averaging about 4.8–4.9 bits per weight (0.60 bytes per parameter) with mixed precision for sensitive tensors, which is why it keeps quality better than a flat 4-bit. INT4 / AWQ / GPTQ at 0.55 bytes per parameter is used by serving engines such as vLLM and TensorRT-LLM; Muse Glimmer 1.5 is about 22GiB at INT4.</p>
+      </details>
+      <details>
+        <summary>How much VRAM does the KV cache take?</summary>
+        <p>KV cache bytes = layers × KV heads × head dim × 2 (key and value) × bytes per value × context tokens. A Llama-3.1-8B layout (32 layers, 8 KV heads, 128 head dim) uses 128 KiB per token in FP16 — 4 GiB at 32K context and 16 GiB at 128K. FP8 KV cache halves it; Q4 quarters it. The calculator fills in layer, KV-head and head-dimension fields from the preset, and you can overwrite them with your model's config.json values.</p>
+      </details>
+      <details>
+        <summary>How much speed should I expect from the bandwidth ceiling?</summary>
+        <p>Decoding reads the active weights once per token, so tokens per second cannot exceed memory bandwidth ÷ active weight bytes. A 24GB RTX 4090 (1,008 GB/s) reading a 4 GiB active footprint tops out around 150 tokens/s before efficiency losses; the table shows bandwidth × 0.6 ÷ active GiB as a rough ceiling. Real throughput is lower with batching, long prompts and prefill.</p>
+      </details>
+      <details>
+        <summary>Which GPU should I buy for local LLMs?</summary>
+        <p>Buy for VRAM first, bandwidth second. A 16GB card runs 8B–14B models at Q4_K_M with a 32K context. For 30B-class models and 70B at Q4_K_M, 24GB (RTX 3090/4090), 32GB (RTX 5090) or a 48GB two-card split are the usual stops; 96GB (RTX PRO 6000) or a 96–256GB unified-memory Mac covers 110B and 284B MoE classes. For a card running inference 24/7, pick a triple-fan or hybrid-cooled partner model — a 2-slot blower is meant for servers, not a quiet desk.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="t-section" aria-labelledby="rel-title">
+    <h2 id="rel-title">Related tools</h2>
+    <div class="hub-related">
+      <a href="../../../../en/ai-models/pricing/">AI Model API Pricing &amp; Specs Hub<span>All 16 current models and prices</span></a>
+      <a href="../">AI API Cost Calculator<span>Compare GPT, Claude and Gemini side by side</span></a>
+      <a href="../gemini-helium-vs-gpt-6/">Gemini Helium vs GPT-6.2 / 6.3 Calculator<span>Cloud vs cloud cost</span></a>
+      <a href="../deepseek-v4-vs-openai/">DeepSeek V4.1 Flash vs OpenAI &amp; Gemini<span>Cheapest hosted API options</span></a>
+      <a href="../../../../en/live/kimchi-premium/">Live Kimchi Premium &amp; FX Gap Hub<span>Upbit vs global crypto prices</span></a>
+    </div>
+  </section>
+
+  <div class="t-footnav">
+    <a href="../../../../en/index.html">← WallSt &amp; Coin Daily home</a>
+    <a href="../../../../en/tools/ai-cost/">All AI cost tools →</a>
+    <a href="../../../../en/index.html#tools">All free tools →</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-disclaimer">
+      <strong>About these figures</strong> — the calculator is an estimating aid built on published quantization bit sizes and the standard transformer KV-cache formula. Real VRAM use depends on your runtime (llama.cpp, vLLM, Ollama), attention variant, batch size and driver overhead. Check the model's config.json for exact layer and KV-head counts. Nothing here is a recommendation to buy a particular GPU or service.
+    </p>
+    <div class="footer-bottom">
+      <span>© 2026 WallSt &amp; Coin Daily</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="./index.html">Local LLM GPU VRAM &amp; Quantization Calculator</a>
+        <a href="../../../../en/about.html">About &amp; editorial policy</a>
+        <a href="../../../../en/privacy.html">Privacy policy</a>
+        <a href="https://github.com/MJ-Kiyo/MJ-Kiyo.github.io" rel="noopener">GitHub</a>
+        
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../../../../assets/local-llm-vram-tool.js?v=20261221-1" defer></script>
+<script src="../../../../assets/affiliates.js?v=20261219-2" defer></script>
+</body>
+</html>
