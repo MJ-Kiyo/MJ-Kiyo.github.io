@@ -69,7 +69,7 @@
         "priceCurrency": "USD"
       },
       "featureList": [
-        "Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 on one workload",
+        "Claude Fable 5.2, Opus 5.5 and Sonnet 5.5 on one workload (Haiku 5.5 rates listed below)",
         "Cache-hit pricing ($0.20 / $0.20 / $0.10 / $0.01) and 50% batch discount",
         "Mixed-routing simulator: Opus for hard cases, Sonnet for the rest",
         "Monthly, yearly and per-request cost with a shareable link"
@@ -420,8 +420,7 @@ window.AI_COMPARE = {
   "models": [
     "claude-fable-5.2",
     "claude-opus-5.5",
-    "claude-sonnet-5.5",
-    "claude-haiku-5.5"
+    "claude-sonnet-5.5"
   ],
   "cards": [
     "claude-fable-5.2",
@@ -475,7 +474,7 @@ window.AI_COMPARE.i18n = {
   "vsCheapest": "vs cheapest",
   "cheapest": "Cheapest",
   "summaryLine": "For <strong>{req}</strong> requests a month ({inp} input / {out} output tokens, {cache}% cache): the cheapest option is <strong>{cheap}</strong> at {cheapCost}/month — <strong>{save}%</strong> below <strong>{dear}</strong> at {dearCost}/month.",
-  "longActive": "Haiku 5.5 moves to its $0.50/$2.50 long-context rate above 100,000 input tokens.",
+  "longActive": "Input is above 272,000 tokens. Claude models shown here keep one rate at any length — the 2× long-context rule is specific to OpenAI's GPT-6 models (which are not in this comparison).",
   "mixCost": "Mixed routing — monthly cost",
   "mixVsOpus": "vs all-Opus",
   "mixVsFable": "vs all-Fable",
@@ -485,7 +484,7 @@ window.AI_COMPARE.i18n = {
 </script>
 
 <script src="../../../../assets/ai-pricing-data.js?v=20261221-1" defer></script>
-<script src="../../../../assets/ai-compare-tool.js?v=20261221-1" defer></script>
+<script src="../../../../assets/ai-compare-tool.js?v=20261221-2" defer></script>
 <script src="../../../../assets/affiliates.js?v=20261219-2" defer></script>
 </body>
 </html>
