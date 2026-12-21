@@ -141,7 +141,7 @@
           + '<td class="num">' + g.vram + ' GB' + (g.use < 0.9 ? ' <small>(' + fmt(g.vram * g.use, 0) + ' usable)</small>' : '') + '</td>'
           + '<td class="num">' + g.bw + ' GB/s</td>'
           + '<td>' + label + '</td>'
-          + '<td class="num">~' + fmt(tps, tps < 10 ? 1 : 0) + ' tok/s</td>'
+          + '<td class="num">~' + fmt(r.tps, r.tps < 10 ? 1 : 0) + ' tok/s</td>'
           + '</tr>';
       });
       if (fits.length > 0 && noFit.length > 0) {

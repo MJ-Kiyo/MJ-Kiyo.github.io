@@ -232,11 +232,17 @@
       krwUsdt = amt; usdUsdt = amt / usdt;
     }
     var unit = cur === 'USD' ? T('unitUsd', '달러') : T('unitKrw', '원');
+    var mainVal = cur === 'USD' ? krw(krwVal) : usd(usdVal);
+    var subFormula = cur === 'USD' ? (usd(amt) + ' × ' + fxText(fx)) : (krw(amt) + ' ÷ ' + fxText(fx));
+    var otherVal = cur === 'USD' ? krw(krwUsdt) : usd(usdUsdt);
+    var subOther = cur === 'USD' ? (usd(amt) + ' × ' + fxText(usdt)) : (krw(amt) + ' ÷ ' + fxText(usdt));
+    var diffVal = cur === 'USD' ? (krwUsdt - krwVal) : (usdUsdt - usdVal);
+    var diffText = cur === 'USD' ? krw(Math.abs(diffVal)) : usd(Math.abs(diffVal));
     out.innerHTML = ''
       + '<div class="hub-kpis">'
-      + '<div class="hub-kpi"><span class="k-label">' + T('convFxA', '시장 환율 적용') + ' (' + fxText(fx) + ')</span><span class="k-value">' + (cur === 'USD' ? krw(krwVal) : usd(usdVal)) + '</span><span class="k-sub">' + num(amt) + unit + ' → ' + (cur === 'USD' ? usd(usdVal) : krw(krwVal)) + '</span></div>'
-      + '<div class="hub-kpi"><span class="k-label">' + T('convUsdt', '업비트 USDT 환율 적용') + ' (' + fxText(usdt) + ')</span><span class="k-value">' + (cur === 'USD' ? krw(krwUsdt) : usd(usdUsdt)) + '</span><span class="k-sub">' + T('convGap', 'USDT 환율과 시장 환율 차이') + ' ' + pct((usdt / fx - 1) * 100) + '</span></div>'
-      + '<div class="hub-kpi"><span class="k-label">' + T('convOther', '반대 방향') + '</span><span class="k-value">' + (cur === 'USD' ? usd(amt) : krw(amt)) + '</span><span class="k-sub">' + (cur === 'USD' ? T('convInputUsd', '입력: 달러') : T('convInputKrw', '입력: 원화')) + '</span></div>'
+      + '<div class="hub-kpi"><span class="k-label">' + T('convFxA', '시장 환율 적용') + ' (' + fxText(fx) + ')</span><span class="k-value">' + mainVal + '</span><span class="k-sub">' + subFormula + '</span></div>'
+      + '<div class="hub-kpi"><span class="k-label">' + T('convUsdt', '업비트 USDT 환율 적용') + ' (' + fxText(usdt) + ')</span><span class="k-value">' + otherVal + '</span><span class="k-sub">' + subOther + '</span></div>'
+      + '<div class="hub-kpi"><span class="k-label">' + T('convGap', 'USDT 환율과 시장 환율 차이') + '</span><span class="k-value ' + (diffVal > 0 ? 'pos' : (diffVal < 0 ? 'neg' : 'neutral')) + '">' + (diffVal >= 0 ? '+' : '−') + diffText + '</span><span class="k-sub">' + pct((usdt / fx - 1) * 100) + ' · ' + T('convGapSub', 'USDT 환율이 더 비쌀수록 원화로 바꿀 때 불리') + '</span></div>'
       + '</div>';
   }
 
