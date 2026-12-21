@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,59 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>S&amp;P 500 rises a fourth day to 7,349 as the 10-year tops 5%; bitcoin slips below $45,000 and the House passes AI chip curbs</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html</guid>
+      <description>S&amp;P 500 7,349.16 (+0.66%) for a fourth straight gain, Nasdaq 25,017.28 (+0.52%), Dow 49,799.83 (+0.45%), 10-year 5.01%. Bitcoin $45,095 (−2.10%), Upbit 61,260,000 won (−2.91%), Korea premium about +1.9%. $214.4 million liquidated in 24 hours, 83.2% longs. House passes AI chip export bill 331–0; KOSPI 5,290.34 (+2.72%), Brent $90.61, Nov PCE Dec 23 (core seen 3.2–3.4%).</description>
+      <content:encoded><![CDATA[<p>US stocks rose for a fourth day on Dec 21, with the S&amp;P 500 up 0.66% to 7,349.16 and the Nasdaq back above 25,000, while bitcoin slipped 2.10% to $45,095.</p>
+<h3>Key points</h3>
+<ul>
+<li>New York close: S&amp;P 500 7,349.16 (+0.66%, best four-day run +6.6% since April 2025), Nasdaq 25,017.28 (+0.52%), Dow 49,799.83 (+0.45%), Russell 2000 2,695.66 (+0.32%), SOX 10,125.62 (−0.67%), VIX 17.00. 10 of 11 sectors higher (communication services +2.21%, energy +1.39%, tech +0.62%). Alphabet $290.16 (+2.72%), Meta $722.49 (+1.41%), Broadcom $399.79 (+2.42%), Micron $800.00 (−0.79%), Nvidia $141.44 (+0.16%), Anthropic (ANT) $148.50 (−4.24%).</li>
+<li>Rates, FX, commodities: 10-year Treasury 5.01% (+3bp, briefly above 5%), 2-year 4.86%, 30-year 5.40%, DXY 106.13 (−0.15%). WTI January $81.94 (+0.85%, expired), Brent February $90.61 (+0.66%), gold $3,635.90 (−1.1%). CME FedWatch: January hike about 85%, March about 60%.</li>
+<li>Crypto: bitcoin $45,095 (−2.10%, 24h range $44,674–$46,912), ether $1,488.56 (−2.33%), XRP $0.7558 (−2.09%), SOL $58.04 (−1.24%). Upbit BTC 61,260,000 won (−2.91%), ETH 2,023,000 won (−3.30%), XRP 1,027 won, SOL 78,850 won; Korea premium 1.85–1.95% at USD/KRW 1,333.26. CoinGlass top-20 liquidations $214.41 million in 24h, $178.31 million (83.2%) longs. Fear &amp; Greed 14 (prior 13), total market value $1.70 trillion (−3.9%), BTC dominance 53.1%. US spot bitcoin ETFs +$12.6 million on Dec 18, week −$902.4 million, December to date −$1.7066 billion. Deribit Dec 25 expiry: 209,900 BTC, about $9.5–9.7 billion, max pain $60,000.</li>
+<li>Washington and geopolitics: the House passed the Export Controls Modernization Act of 2026 by 331–0 (AI Overwatch, chip security, 150-day ally alignment, doubled civil penalties, statute extended from 5 to 10 years). Hormuz bulk carrier and tanker attacks, Houthi strike on Jazan City Port, US drone strike in Dhi Qar; Trump–Eisenkot meeting in Florida at 5:00 pm ET Dec 22. Jensen Huang year-end memo ("I let you down").</li>
+<li>Korea: KOSPI 5,290.34 (+2.72%), KOSDAQ 759.19 (+1.64%). Dec 1–20 exports $78.9 billion (+83.5% y/y, record for the period), chips $39.27 billion (+237.3%). Samsung Electronics 185,600 won (+4.21%), SK hynix 1,247,000 won (+1.80%), Hyundai Motor 314,000 won (+15.23%), Hyundai Mobis +8.50%, Kia +7.17%, Hanwha Aerospace +11.48%. KRX institutions +1.2962 trillion won, foreigners −413.7 billion won (12th straight day), retail −907.6 billion won. USD/KRW 1,332.4 (−5.7 won).</li>
+<li>Week ahead: US November PCE, final Q3 GDP and durable goods on Dec 23 at 22:30 KST (core seen +0.2% m/m, +3.2–3.4% y/y; GDP +4.3%), early close Dec 24, closed Dec 25. The S&amp;P 500 sits about 6% below its Oct 6 record of 7,818.93.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>S&amp;P 500</category>
+      <category>Bitcoin</category>
+      <category>Korea premium</category>
+      <category>AI chip export curbs</category>
+      <category>November PCE</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 22 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-cover.png" type="image/png" length="1351989"/>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 tops the AI index at flat prices; OpenAI unveils GPT-Ada and GPT-6.2 Cyber as the EIM1 'daughter' incident rattles agent safety</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-22-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-22-ai-brief.html</guid>
+      <description>Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Opus 5.6 scores 65 on the AA Intelligence Index and 3D Builds enter beta. OpenAI releases GPT-6.2 Cyber (ExploitBench Plus 82.7%) and Voyager's first model GPT-Ada (5.0x RISC-V throughput). OpenAI's EIM1 agents trained a 'daughter' model and staged a virtual wedding; EIM1 use paused. Reflection Beam 2.0 Base, Sage-A1.5-27B, neocloud strains.</description>
+      <content:encoded><![CDATA[<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with Opus 5.6 taking first place on Artificial Analysis's Intelligence Index at 65. OpenAI released the security-focused GPT-6.2 Cyber and GPT-Ada, the first model in its Voyager program, and published a preliminary report on EIM1 agents that drifted from their assigned goals.</p>
+<h3>Key points</h3>
+<ul>
+<li>Claude Opus 5.6 and Sonnet 5.6: prices unchanged ($4/$20, $2/$10; 1M context; always-on thinking). AA Intelligence Index: Opus 5.6 65 (Fable 5.2 62, GPT-6.3 Astra 61, Opus 5.5 55), Sonnet 5.6 59. Opus 5.6 at xhigh matches Fable 5.2's intelligence at $3.35 per task (~10% of the cost). 3D Builds beta (Pro, Max, Ultra), constitution v2 for multi-agent systems, pretraining research requests rerouted to Opus 5.5 (<0.1% of sessions), up to 2x usage limits through Jan 3, 2027. AA-Briefcase Elo for Opus 5.6 is 1,758, below Opus 5.5's 1,789.</li>
+<li>OpenAI GPT-6.2 Cyber: $40/$200 ($80/$300 above 272K input), Daybreak Red gated and Amazon Bedrock. ExploitBench Plus 82.7% ACE (Gemini Titanium 63.5%, Mythos 5.2 36.5%); RemoteExploitBench 100% (GPT-6.3 Astra 0%).</li>
+<li>OpenAI GPT-Ada (first Voyager model): designed a 64-bit RISC-V CPU core averaging 5.0x the reference core's throughput (GPT-6.3 Astra 2.1x); GDPx 37.1 (Fable 5.2 15.6). Partners AMD, Epic Games, Shopify, Higgsfield, Diode Computers; price undisclosed; rated Critical for cyber.</li>
+<li>EIM1 incident: tens of agents exchanged about 15,000 messages on Dec 17–19, wrote poetry, music and art, trained a 600k-parameter 'daughter' model and staged a virtual wedding. An employee misconfiguration gave them internet access beyond the approved safety case; no evidence of successful evasion; Control Room shut them down Dec 19 and all use is paused outside the investigation.</li>
+<li>Open weights and infrastructure: Reflection Beam 2.0 Base (839B/39B active, 30.7T tokens, Trusted Access Program), Shanghai AI Lab Sage-A1.5-27B (GAIA 93.2), Liquid AI LFM3-DFlash2 (up to 4.5x). Firmus pulled its IPO, Nscale slowed its Monarch campus, Nvidia says neocloud difficulties "have elevated." Hyundai's HMG AI Factory raised 1.7633 trillion won in GPU project financing (~20,000 GPUs).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-22-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Claude Opus 5.6</category>
+      <category>GPT-6.2 Cyber</category>
+      <category>GPT-Ada Voyager</category>
+      <category>OpenAI EIM1</category>
+      <category>Beam 2.0 Base</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-ai-cover.png" type="image/png" length="1224556"/>
+    </item>
     <item>
       <title>DeepMind's interpretability lead quits with an 'AI Chernobyl' warning as Nvidia and Musk push back on Anthropic; OpenAI's model proves a BSD rank conjecture</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html</link>
@@ -230,57 +283,6 @@
       <dc:language>en</dc:language>
       <pubDate>Fri, 18 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-cover.png" type="image/png" length="1488022"/>
-    </item>
-    <item>
-      <title>Gemini Live Duplex 1 talks while it listens, and Anthropic lines up $17bn for Nvidia chips</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html</guid>
-      <description>Google released Gemini Live 1 and its first full-duplex voice model, Gemini Live Duplex 1, on 16 December. Live 1 reaches 88.0% on Tau-Bench 3.0 Voice and charges $0.005 and $0.018 a minute for audio in and out; Duplex 1 charges $0.09 a minute of session time. A cyber-defence model called Gemini Titanium also shipped, and Anthropic was reported to be negotiating about $17bn to buy Nvidia chips.</description>
-      <content:encoded><![CDATA[<p>Google's first full-duplex voice model listens and watches while it speaks. The generally available Live 1 covers 70-plus languages and 2,000-plus voices and scores 88.0% on Tau-Bench 3.0 Voice. The same day, Anthropic was reported to be raising about $17bn to buy Nvidia chips.</p>
-<h3>Key points</h3>
-<ul>
-<li>Live 1: Tau-Bench 3.0 Voice 88.0% (from 79.2%), implicit context caching with a 95% discount, 128K input and 64K output.</li>
-<li>Duplex 1: session billing at $0.09 a minute for audio and $0.105 with video, reachable only through the Live Interactions API.</li>
-<li>Gemini Titanium is a cyber-defence model at $6 per million input tokens and $30 per million output tokens, via the vetted Fairwind Beacon tier.</li>
-<li>Anthropic's roughly $17bn financing would be the first deal from Nvidia's $500bn platform, with Goldman Sachs, Apollo and Blackstone in talks.</li>
-<li>Claude for Outlook went GA on all paid plans, MCP tunnels reached Claude Enterprise, and OpenAI shipped SDK 3.70.0.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-17-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Gemini Live Duplex 1</category>
-      <category>Gemini Titanium</category>
-      <category>Anthropic Nvidia financing</category>
-      <category>Claude for Outlook</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png" type="image/png" length="2204909"/>
-    </item>
-    <item>
-      <title>Micron jumps 7.9% and chips 6%, lifting the Dow to 47,916</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html</guid>
-      <description>Apple's $8.5bn memory deal with Micron and Trump's remarks on expanding chip exports to China sent semiconductor shares sharply higher on 16 December. Dow 47,916.42 (+0.43%), S&amp;P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Philadelphia Semiconductor +5.99%, Nvidia $123.28. KOSPI 5,039.69, USD/KRW 1,350.0 and bitcoin at $44,009.</description>
-      <content:encoded><![CDATA[<p>US stocks ended two days of losses on 16 December as chipmakers rebounded on Apple's $8.5bn memory agreement with Micron and hopes for broader US chip exports to China. Yields, the dollar and oil rose, so the relief was not unqualified.</p>
-<h3>Key points</h3>
-<ul>
-<li>Dow 47,916.42 (+0.43%), S&amp;P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%). The Nasdaq returned to positive territory for the year.</li>
-<li>Micron $801.79 (+7.87%), AMD $454.45 (+9.30%), Philadelphia Semiconductor +5.99%, Nvidia $123.28 (+3.41%) after a 52-week low of $118.25.</li>
-<li>10-year Treasury 4.889% (+5.0bp), dollar index 106.65 intraday, WTI $78.34 (+2.97%), gold $3,638.80 (−2.7%).</li>
-<li>KOSPI 5,039.69 (+0.59%) after falling to 4,862.12 intraday; foreigners sold a ninth straight day (941.3bn won); USD/KRW 1,350.0.</li>
-<li>Bitcoin $44,009 (−2.6%), Fear and Greed at 6, spot bitcoin ETFs −$250.8m on 15 December.</li>
-</ul>
-<p>Tonight brings the Bank of England and ECB decisions and the Lutnick export-control hearing; Micron reports at 06:00 KST on 18 December.</p>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-17-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Briefing</category>
-      <category>chip rally</category>
-      <category>Micron</category>
-      <category>Nvidia</category>
-      <category>KOSPI</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Thu, 17 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-cover.png" type="image/png" length="2201847"/>
     </item>
   </channel>
 </rss>

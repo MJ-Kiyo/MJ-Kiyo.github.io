@@ -1,9 +1,9 @@
-/* AI 모델 API 단가 데이터 — 2026-12-21 확인, USD / 1M tokens, Standard(리스트) 단가
+/* AI 모델 API 단가 데이터 — 2026-12-22 확인, USD / 1M tokens, Standard(리스트) 단가
    · Google   https://ai.google.dev/gemini-api/docs/pricing  (Gemini Helium / 4 Neon / 4 Carbon)
-   · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
-   · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Sol / 6.1 Terra / 6 Luna)
+   · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
+   · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Cyber / 6.2 Sol / 6.1 Terra / 6 Luna)
    · DeepSeek https://api-docs.deepseek.com/quick_start/pricing (V4.1 Flash, 피크 단가, 비수기 50%)
-   · Mistral / Prime Intellect / NVIDIA / Meta: 각 공식 발표·OpenRouter (확인일 2026-12-21)
+   · Mistral / Prime Intellect / NVIDIA / Meta: 각 공식 발표·OpenRouter (확인일 2026-12-22)
    값이 바뀌면 이 파일만 고치면 모든 AI 비용 페이지·허브에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -33,6 +33,18 @@
       context: '1M', aa: 62, batch: true, longAt: 0,
       note: '장기 추론·에이전트 최상위. 5분 캐시 쓰기 $10, 1시간 $16.'
     },
+    'claude-opus-5.6': {
+      vendor: 'Anthropic', name: 'Claude Opus 5.6', short: 'Opus 5.6',
+      input: 4.00, cached: 0.20, output: 20.00,
+      context: '1M', aa: 65, batch: true, longAt: 0,
+      note: 'AA 지능지수 65 1위. 5분 캐시 쓰기 $5, 1시간 $8. 사고 상시 켜짐.'
+    },
+    'claude-sonnet-5.6': {
+      vendor: 'Anthropic', name: 'Claude Sonnet 5.6', short: 'Sonnet 5.6',
+      input: 2.00, cached: 0.10, output: 10.00,
+      context: '1M', aa: 59, batch: true, longAt: 0,
+      note: '무료 플랜 기본 모델·고빈도 작업. 5분 캐시 쓰기 $2.50, 1시간 $4.'
+    },
     'claude-opus-5.5': {
       vendor: 'Anthropic', name: 'Claude Opus 5.5', short: 'Opus 5.5',
       input: 4.00, cached: 0.20, output: 20.00,
@@ -57,6 +69,13 @@
       input: 8.00, cached: 0.40, output: 40.00,
       context: '1.05M(최대 입력 922K)', aa: 61, batch: true, longAt: 272000, longMul: 2,
       note: '플래그십. 입력 272K 초과 시 요청 전체 $16/$60(2배).'
+    },
+    'gpt-6.2-cyber': {
+      vendor: 'OpenAI', name: 'GPT-6.2 Cyber', short: '6.2 Cyber',
+      input: 40.00, cached: 2.00, output: 200.00,
+      context: '272K 기준 · 승인제', aa: null, batch: true, longAt: 272000,
+      longRate: { input: 80.00, cached: 4.00, output: 300.00 },
+      note: 'Daybreak Red 승인제 보안 모델. 272K 초과 시 요청 전체 $80/$300, 아마존 베드록 제공.'
     },
     'gpt-6.2-sol': {
       vendor: 'OpenAI', name: 'GPT-6.2 Sol', short: '6.2 Sol',
@@ -192,6 +211,6 @@
     ratesFor: ratesFor,
     cost: cost,
     blended: blended,
-    checked: '2026-12-21'
+    checked: '2026-12-22'
   };
 })();

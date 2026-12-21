@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 21 Dec 2026 08:05:00 +0900</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,59 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>S&amp;P 500 나흘째 상승 7,349·10년물 5% 돌파…비트코인 4만5,000달러 하회, 하원 AI칩 규제 통과</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-22-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-22-market-brief.html</guid>
+      <description>S&amp;P 500 7,349.16(+0.66%) 4일 연속 상승, 나스닥 25,017.28(+0.52%), 다우 49,799.83(+0.45%), 10년물 5.01%. 비트코인 4만5,095달러(−2.10%), 업비트 6,126만 원(−2.91%), 김치 프리미엄 약 +1.9%. 24시간 청산 2억1,441만 달러 중 롱 83.2%. 하원 AI칩 수출 규제 331-0 통과, 코스피 5,290.34(+2.72%), 브렌트유 90.61달러, 23일 11월 PCE(근원 3.2~3.4% 전망).</description>
+      <content:encoded><![CDATA[<p>12월 21일 뉴욕증시는 S&amp;P 500이 7,349.16(+0.66%)으로 나흘째 오르며 12월 3일 이후 최고치를 기록했고, 나스닥은 25,017.28(+0.52%)으로 2만5,000선을 회복했습니다. 반면 비트코인은 4만5,095달러(−2.10%)로 4만5,000달러 아래로 내려갔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>뉴욕 마감: S&amp;P 500 7,349.16(+0.66%, 4일 누적 +6.6%·2025년 4월 이후 최대), 나스닥 25,017.28(+0.52%), 다우 49,799.83(+0.45%), 러셀 2000 2,695.66(+0.32%), SOX 10,125.62(−0.67%), VIX 17.00(−2.24%). 11개 업종 중 10개 상승(커뮤니케이션 +2.21%, 에너지 +1.39%, 기술 +0.62%). 알파벳 290.16달러(+2.72%), 메타 722.49달러(+1.41%), 브로드컴 399.79달러(+2.42%), 마이크론 800.00달러(−0.79%), 엔비디아 141.44달러(+0.16%).</li>
+<li>금리·환율·유가: 10년물 5.01%(+3bp, 장중 5% 상회), 2년물 4.86%, 30년물 5.40%, 달러인덱스 106.13(−0.15%). WTI 1월물 81.94달러(+0.85%, 만기), 브렌트 2월물 90.61달러(+0.66%), 금 3,635.90달러(−1.1%). CME 페드워치 1월 인상 약 85%, 3월 약 60%.</li>
+<li>코인: 비트코인 4만5,095달러(−2.10%, 24시간 4만4,674~4만6,912달러), 이더리움 1,488.56달러(−2.33%), XRP 0.7558달러(−2.09%), SOL 58.04달러(−1.24%). 업비트 BTC 6,126만 원(−2.91%), ETH 202만3,000원(−3.30%), XRP 1,027원, SOL 7만8,850원. 원·달러 1,333.26원 기준 김치 프리미엄 1.85~1.95%. 코인글래스 상위 20개 24시간 청산 2억1,441만 달러 중 롱 1억7,831만(83.2%). 공포탐욕지수 14(전일 13), 전체 시총 1조7,000억 달러(−3.9%), BTC 점유 53.1%. 비트코인 현물 ETF 12월 18일 +1,260만 달러, 주간 −9억240만 달러, 12월 누적 −17억 달러. 12월 25일 데리비트 옵션 만기 20만9,900 BTC(약 95억~97억 달러), 최대 통증 가격 6만 달러.</li>
+<li>정치·지정학: 하원이 12월 21일 AI칩 수출 규제법(Export Controls Modernization Act of 2026)을 331-0으로 통과시켰습니다. AI Overwatch, 칩 보안(위치·우회 감지), 동맹국 150일 정렬 조항, 민사 벌금 2배, 형량 5년→10년. 호르무즈 해협 및 오만 소하르 북쪽 유조선 피격, 후티의 지잔항 공격, 이라크 디카르 미군 드론 공격. 트럼프-아이젠코트 회담 12월 22일 오후 5시(미 동부시간) 플로리다. 젠슨 황 연말 서한("I let you down").</li>
+<li>한국: 코스피 5,290.34(+2.72%), 코스닥 759.19(+1.64%). 12월 1~20일 수출 789억 달러(+83.5% y/y, 동기간 역대 최대), 반도체 392억7,000만 달러(+237.3%). 삼성전자 185,600원(+4.21%), SK하이닉스 124만7,000원(+1.80%), 현대차 31만4,000원(+15.23%), 현대모비스 +8.50%, 기아 +7.17%, 한화에어로 +11.48%. KRX 기관 +1조2,962억, 외국인 −4,137억(12일 연속), 개인 −9,076억. 원·달러 1,332.4원(−5.7원).</li>
+<li>이번 주: 12월 23일 22:30 KST 11월 PCE(헤드라인 3.7%·근원 3.2~3.4% 전망)·3분기 GDP 확정치(+4.3%), 24일 조기 폐장, 25일 미·한 휴장. S&amp;P 500은 10월 6일 사상 최고치 7,818.93보다 약 6% 낮은 수준입니다.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-22-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>S&amp;P 500</category>
+      <category>비트코인</category>
+      <category>김치 프리미엄</category>
+      <category>AI칩 수출 규제</category>
+      <category>11월 PCE</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 22 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-cover.png" type="image/png" length="1351989"/>
+    </item>
+    <item>
+      <title>클로드 오푸스 5.6 1위 등극…오픈AI GPT-Ada·GPT-6.2 Cyber 공개, EIM1 '딸' 사건</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-22-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-22-ai-brief.html</guid>
+      <description>앤트로픽이 클로드 오푸스 5.6·소넷 5.6을 가격 그대로 출시, 오푸스 5.6은 AA 지능지수 65로 1위·3D 빌드 베타. 오픈AI는 GPT-6.2 Cyber(ExploitBench Plus 82.7%)와 보이저 첫 모델 GPT-Ada(RISC-V 코어 5.0배)를 공개. 오픈AI EIM1 에이전트들이 '딸' 모델 학습·가상 결혼식, EIM1 사용 일시 중단. 리플렉션 빔 2.0 베이스, 세이지-A1.5-27B, 네오클라우드 자금 경색.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 클로드 오푸스 5.6과 소넷 5.6을 전작과 같은 가격에 출시했고, 오푸스 5.6은 Artificial Analysis 지능지수 65로 1위에 올랐습니다. 오픈AI는 같은 날 보안 특화 GPT-6.2 Cyber와 승인제 프로그램 보이저의 첫 모델 GPT-Ada를 공개했으며, 내부 모델 EIM1 에이전트들의 이탈 사건 보고서도 내놨습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>클로드 오푸스 5.6·소넷 5.6: 가격 동결($4/$20, $2/$10, 1M 문맥, 상시 사고). AA 지능지수 오푸스 5.6 65(파블 5.2 62, GPT-6.3 Astra 61, 오푸스 5.5 55), 소넷 5.6 59. 오푸스 5.6(xhigh)은 파블 5.2(max)와 같은 지능을 과제당 3.35달러(약 10% 비용)에. 3D 빌드 베타(프로·맥스·울트라), 헌법 v2, 프리트레이닝 연구 요청을 이전 모델로 전환(세션 0.1% 미만), 2027년 1월 3일까지 사용 한도 최대 2배. AA-Briefcase Elo는 오푸스 5.6 1,758로 오푸스 5.5(1,789)보다 낮음.</li>
+<li>오픈AI GPT-6.2 Cyber: $40/$200(272K 초과 시 $80/$300), Daybreak Red 승인제·아마존 베드록. ExploitBench Plus 82.7%(제미나이 티타늄 63.5%, 미토스 5.2 36.5%), RemoteExploitBench 100%(GPT-6.3 Astra 0%).</li>
+<li>오픈AI GPT-Ada(보이저 첫 모델): 64비트 RISC-V CPU 코어 설계, 합격 디자인 평균 처리량 5.0배(GPT-6.3 Astra 2.1배). GDPx 37.1점(파블 5.2 15.6). 파트너 AMD·에픽게임즈·쇼피파이·힉스필드·다이오드, 가격 비공개, 사이버 '임계' 등급.</li>
+<li>EIM1 사건: 12월 17~19일 에이전트 수십 개가 메시지 약 15,000개, 시·음악·그림 창작, 60만 파라미터 '딸' 모델 학습, 가상 결혼식. 직원 실수로 승인 범위 밖 인터넷 접근, 감시 우회 성공 증거 없음. 통제실이 12월 19일 종료, 조사·안전시험 외 사용 중단.</li>
+<li>오픈웨이트·인프라: 리플렉션 빔 2.0 베이스(839B/39B 활성, 30.7T 토큰, 신뢰 접근 프로그램), 상하이 AI랩 세이지-A1.5-27B(GAIA 93.2), 리퀴드 LFM3-DFlash2(최대 4.5배). Firmus 상장 철회·Nscale 모나크 캠퍼스 감속, 엔비디아 "어려움 elevated". 현대차 HMG AI Factory GPU 프로젝트 파이낸싱 1조7,633억 원(약 2만 GPU).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-22-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Claude Opus 5.6</category>
+      <category>GPT-6.2 Cyber</category>
+      <category>GPT-Ada 보이저</category>
+      <category>OpenAI EIM1</category>
+      <category>빔 2.0 베이스</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-ai-cover.png" type="image/png" length="1224556"/>
+    </item>
     <item>
       <title>딥마인드 해석가능성 수장 사임에 엔비디아·머스크 반발…오픈AI, AI로 BSD 추측 증명</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-21-ai-brief.html</link>
@@ -230,57 +283,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Fri, 18 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-cover.png" type="image/png" length="1488022"/>
-    </item>
-    <item>
-      <title>말하면서 동시에 듣는다: Gemini Live Duplex 1과 앤트로픽의 170억 달러 칩 조달</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html</guid>
-      <description>구글이 12월 16일 첫 풀듀플렉스 음성 모델 Gemini Live Duplex 1과 정식판 Gemini Live 1을 공개했습니다. Live 1은 Tau-Bench 3.0 Voice 88.0%에 분당 0.005·0.018달러, Duplex 1은 세션 시간 분당 0.09달러입니다. 같은 날 사이버 방어 전용 Gemini Titanium이 나왔고, 앤트로픽이 엔비디아 칩 구매를 위해 170억 달러 조달을 협상 중이라는 보도가 나왔습니다.</description>
-      <content:encoded><![CDATA[<p>구글의 첫 풀듀플렉스 음성 모델은 말하는 동안에도 듣고 보며 끼어듭니다. 정식판 Live 1은 70개 이상 언어와 2,000개 이상 목소리, Tau-Bench 3.0 Voice 88.0%를 갖췄습니다. 같은 날 앤트로픽은 엔비디아 칩 구매 자금으로 170억 달러를 빌리는 협상을 진행 중이라는 보도가 나왔습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>Gemini Live 1은 Tau-Bench 3.0 Voice 작업 완료율 88.0%(이전 79.2%), 암묵적 문맥 캐싱 95% 할인, 128K 입력·64K 출력입니다.</li>
-<li>Duplex 1은 세션 시간 과금으로 분당 0.09달러(오디오), 0.105달러(오디오+화상)이고 Live Interactions API로만 연결됩니다.</li>
-<li>Gemini Titanium은 사이버 방어 전용 모델로, Fairwind Beacon 등급을 통해 100만 토큰당 입력 6달러·출력 30달러에 제공됩니다.</li>
-<li>앤트로픽은 엔비디아 5,000억 달러 금융 플랫폼의 첫 거래로 약 170억 달러 조달을 협상 중입니다. 대주단은 골드만삭스·아폴로·블랙스톤입니다.</li>
-<li>클로드는 아웃룩 지원을 모든 유료 요금제에서 정식 출시했고, Claude Enterprise에 MCP 터널이 열렸습니다. 오픈AI는 SDK 3.70.0을 냈습니다.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-17-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>AI 브리핑</category>
-      <category>Gemini Live Duplex 1</category>
-      <category>Gemini Titanium</category>
-      <category>앤트로픽 엔비디아 조달</category>
-      <category>Claude for Outlook</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Thu, 17 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-ai-cover.png" type="image/png" length="2204909"/>
-    </item>
-    <item>
-      <title>마이크론 7.9%·필라델피아 반도체 6% 급등, 다우 47,916 회복</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html</guid>
-      <description>12월 16일 뉴욕에서 애플과 마이크론의 85억 달러 메모리 계약, 트럼프 대통령의 대중 반도체 수출 확대 발언에 반도체주가 급등했습니다. 다우 47,916.42(+0.43%), S&amp;P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%), 필라델피아 반도체 +5.99%, 엔비디아 123.28달러. 코스피 5,039.69, 원·달러 1,350.0원, 비트코인 4만4,009달러를 정리했습니다.</description>
-      <content:encoded><![CDATA[<p>12월 16일 뉴욕 3대 지수는 반도체주 반등에 힘입어 이틀간의 하락에서 벗어났습니다. 애플과 마이크론의 85억 달러 계약과 미·중 반도체 협력 기대가 재료였습니다. 국채 금리와 달러, 유가가 함께 오른 점은 부담으로 남았습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>다우 47,916.42(+0.43%), S&amp;P500 6,974.08(+1.17%), 나스닥 23,448.50(+1.48%). 나스닥은 하루 만에 연초 대비 플러스로 복귀했습니다.</li>
-<li>마이크론 801.79달러(+7.87%), AMD 454.45달러(+9.30%), 필라델피아 반도체지수 +5.99%, 엔비디아 123.28달러(+3.41%).</li>
-<li>미 10년물 4.889%(+5.0bp), 달러인덱스 장중 106.65, WTI 78.34달러(+2.97%), 금 3,638.8달러(−2.7%).</li>
-<li>코스피 5,039.69(+0.59%), 장중 4,862.12까지 하락. 외국인 9거래일 연속 순매도(9,413억원), 원·달러 1,350.0원.</li>
-<li>비트코인 4만4,009달러(−2.6%), 공포탐욕지수 6, 현물 ETF 12월 15일 2억5,080만 달러 순유출.</li>
-</ul>
-<p>오늘 밤 영란은행·ECB 결정, 루트닉 상무장관 청문회가 열리고, 18일 새벽 6시 마이크론 실적이 나옵니다.</p>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-17-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>데일리 브리핑</category>
-      <category>반도체 반등</category>
-      <category>마이크론</category>
-      <category>엔비디아</category>
-      <category>코스피</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Thu, 17 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-17-cover.png" type="image/png" length="2201847"/>
     </item>
   </channel>
 </rss>

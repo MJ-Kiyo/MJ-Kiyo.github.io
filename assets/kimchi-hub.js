@@ -2,7 +2,7 @@
    · 업비트 공개 시세 API (KRW-BTC/ETH/XRP/SOL/USDT)
    · 글로벌 USD 시세: Coinbase spot API (CORS 허용)
    · 원/달러 환율: open.er-api.com (CORS 허용)
-   셋 중 하나라도 실패하면 2026-12-21 07:35 KST 브리핑 기준 스냅샷으로 채우고,
+   셋 중 하나라도 실패하면 2026-12-22 07:41 KST 브리핑 기준 스냅샷으로 채우고,
    사용자가 표의 글로벌 가격·환율을 직접 고쳐 계산할 수 있습니다. */
 (function () {
   'use strict';
@@ -19,13 +19,13 @@
     { sym: 'USDT', name: 'Tether', upbit: 'KRW-USDT', cb: 'USDT-USD' }
   ];
 
-  /* 2026-12-21 07:35 KST 브리핑 기준 스냅샷 (환율 1,345원 적용) */
+  /* 2026-12-22 07:41 KST 브리핑 기준 스냅샷 (환율 1,333원 적용) */
   var SNAPSHOT = {
-    asOf: '2026-12-21 07:35 KST',
-    fx: 1345,
-    upbit: { BTC: 62583000, ETH: 2069000, XRP: 1049, SOL: 79900, USDT: 1355 },
-    usd: { BTC: 46057, ETH: 1538, XRP: 0.779, SOL: 59.5, USDT: 1.0 },
-    chg: { BTC: -2.07, ETH: -2.54, XRP: -2.60, SOL: -2.44, USDT: -0.22 }
+    asOf: '2026-12-22 07:41 KST',
+    fx: 1333,
+    upbit: { BTC: 61260000, ETH: 2023000, XRP: 1027, SOL: 78850, USDT: 1357 },
+    usd: { BTC: 45063, ETH: 1486, XRP: 0.755, SOL: 58.0, USDT: 0.999 },
+    chg: { BTC: -2.91, ETH: -3.30, XRP: -2.84, SOL: -2.41, USDT: -0.07 }
   };
 
   var state = {
