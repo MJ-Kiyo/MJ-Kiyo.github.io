@@ -23,7 +23,7 @@
   var SNAPSHOT = {
     asOf: '2026-12-21 07:35 KST',
     fx: 1345,
-    upbit: { BTC: 62583000, ETH: 2069000, XRP: 1049, SOL: 79900, USDT: 1358 },
+    upbit: { BTC: 62583000, ETH: 2069000, XRP: 1049, SOL: 79900, USDT: 1355 },
     usd: { BTC: 46057, ETH: 1538, XRP: 0.779, SOL: 59.5, USDT: 1.0 },
     chg: { BTC: -2.07, ETH: -2.54, XRP: -2.60, SOL: -2.44, USDT: -0.22 }
   };
