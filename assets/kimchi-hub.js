@@ -19,7 +19,7 @@
     { sym: 'USDT', name: 'Tether', upbit: 'KRW-USDT', cb: 'USDT-USD' }
   ];
 
-  /* 2026-12-23 07:33 KST 브리핑 기준 스냅샷 (환율 1,333원 적용) */
+  /* 2026-12-23 07:33 KST 브리핑 기준 스냅샷 (환율 1,339원 적용) */
   var SNAPSHOT = {
     asOf: '2026-12-23 07:33 KST',
     fx: 1339,
