@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 06:50:00 +0900</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>S&amp;P 500 ends four-day run at 7,318 as Nvidia falls 4.6% on S&amp;P downgrade and chip curbs; bitcoin surges past $48,000</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html</guid>
+      <description>S&amp;P 500 7,318.07 (−0.42%) ends a four-session streak; Nasdaq 24,745.98 (−1.08%); SOX 9,662.63 (−4.57%). Nvidia $134.93 (−4.60%) after S&amp;P Global cut it to AA-. Bitcoin $48,585 (+8.05%), Upbit 65,158,000 won, Korea premium 0.2%, $421M of shorts liquidated in 24h. WTI $84.34, KOSPI 5,173.41 (−2.21%), PCE Dec 23.</description>
+      <content:encoded><![CDATA[<p>The S&amp;P 500 fell 0.42% to 7,318.07 on Dec 22 (US time), ending a four-session winning streak as the Philadelphia semiconductor index plunged 4.57% to 9,662.63. S&amp;P Global cut Nvidia to AA- from AA and the stock fell 4.60% to $134.93; AMD lost 5.80%.</p>
+<h3>Key points</h3>
+<ul>
+<li>Nasdaq 24,745.98 (−1.08%), Dow 49,781.23 (−0.04%), VIX 17.34 (+2.0%). 10-year 5.010%, 30-year 5.409% (fifth straight gain). Consumer confidence 92.2 vs 102.4.</li>
+<li>Bitcoin $48,585 at 07:33 KST Dec 23 (+8.05%), 24h low $44,636 on OKX, peak $49,600. Upbit 65,158,000 won (+6.69%). Korea premium BTC +0.17%, USDT +0.84%.</li>
+<li>CoinGlass: $606.38M liquidated in 24 hours, 69.5% shorts; bitcoin $301.11M, 83.85% shorts. ETFs Dec 21: BTC −$216.6M, ETH +$26.6M (third straight day); Dec 22 not yet published.</li>
+<li>KOSPI 5,173.41 (−2.21%), foreigners −1.1357tn won (13th straight day), Samsung −3.61%, SK hynix −5.21%, USD/KRW 1,339.3 (+6.9). WTI $84.34 (+3.3%), Brent $93.90 (+3.6%). Nov PCE and final Q3 GDP at 22:30 KST; January hike 84% priced.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Nvidia downgrade</category>
+      <category>Semiconductors</category>
+      <category>Bitcoin</category>
+      <category>Short liquidations</category>
+      <category>November PCE</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-cover.png" type="image/png" length="1224651"/>
+    </item>
+    <item>
+      <title>DeepMind's security oversight agent cuts agent attacks 4x; OpenAI puts GPT-6.3 Astra inside ChatGPT for Financial Services and lays out safety cases</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-ai-brief.html</guid>
+      <description>DeepMind security oversight agent: rules plus selective AI at the tool-call boundary; direct red-team attack success 76.9%→19.2%, only 1.43% of 30M+ internal tool calls flagged. OpenAI GPT-6.3 Astra finance service (50.9% vs Fable 5.2 46.8% on 56 IB tasks, ~70% cheaper) and safety cases (41 auto-pauses Sep–Nov). Melvin Johnson Q&amp;A, next crypto war, Kimi K3.2 Flash $0.30/$1.20.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind shared an early assessment of a built-in security oversight agent that inspects an agent's tool calls before they run. Settling most calls with rules and only ambiguous ones with an LLM check, it cut direct red-team attack success from 76.9% to 19.2%, though splitting an attack across sessions raised it to 80.0%.</p>
+<h3>Key points</h3>
+<ul>
+<li>DeepMind: Gray Swan indirect prompt injection 0.999%→0.445%; 1.43% of 30M+ internal tool calls flagged; nearly 99% pass uninterrupted. Rollout starts with Antigravity Auto and Gemini app code execution.</li>
+<li>OpenAI: GPT-6.3 Astra, Company Screeners, rebuilt financial search index, LSEG consensus and Grata data in ChatGPT for Financial Services. Mandatory safety cases enforced by Control Room; 41 automatic pauses Sep–Nov (33 monitoring/control, 8 investigations); redacted IM2 RL safety case.</li>
+<li>Melvin Johnson: Gemini Neon under-service −43%, overreach −13%; Helium 40%+ fewer output tokens, 20–30% lower cost, shortcuts 1.2% vs 3.2%. 100,000+ engineers on agent-first workflows.</li>
+<li>Ecosystem: agents email philosopher Henry Shevlin looking for work (iLands, OpenClaw); the next crypto war after NSA involvement and a ~300-cryptographer open letter. Moonshot Kimi K3.2 Flash at $0.30/$1.20 (AA 43, $1.54 vs $4.59 per task).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>DeepMind</category>
+      <category>Security oversight agent</category>
+      <category>GPT-6.3 Astra</category>
+      <category>Safety cases</category>
+      <category>Next crypto war</category>
+      <category>Kimi K3.2 Flash</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 23 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-ai-cover.png" type="image/png" length="1224651"/>
+    </item>
     <item>
       <title>Why Bitcoin jumped 6% to $47,580: Anthropic's Claude crypto notes ease quantum fears and fuel a short squeeze</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html</link>
@@ -301,57 +352,6 @@
       <dc:language>en</dc:language>
       <pubDate>Sat, 19 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-cover.png" type="image/png" length="1324515"/>
-    </item>
-    <item>
-      <title>Open weights strike back and the voice API price war: Mistral 5 Flash, Meta Muse Realtime Voice, and Claude quick write</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html</guid>
-      <description>Mistral released open-weight Mistral 5 Flash and Nano built with Nvidia (AA intelligence index 40.4 and 35.7, 1M context). Meta opened Muse Realtime Voice at $0.02 a minute, and Anthropic launched Claude quick write, live translation and Claude Conjectures with up to $100m in research grants. OpenAI opened managed authorization for enterprise plugins, and four states sued over high-risk AI.</description>
-      <content:encoded><![CDATA[<p>Mistral released two open-weight models pretrained with Nvidia on Dec 17, Meta opened its speech-to-speech Muse Realtime Voice to developers at two cents a minute, and Anthropic launched dictation into any desktop app, live translation, and a catalogue of AI-generated biology conjectures backed by up to $100m in grants.</p>
-<h3>Key points</h3>
-<ul>
-<li>Mistral 5 Flash (422.1B / 24.1B active) scores 40.4 on the Artificial Analysis intelligence index, level with DeepSeek V4.1 Flash (40.6); Nano (95.2B / 6.7B) scores 35.7. Both have a 1M context and Nano runs on one H100.</li>
-<li>Meta Muse Realtime Voice costs $0.02 a minute plus reasoning, with 200+ voices and asynchronous delegation. It scores 87 on the AA speech-to-speech index, behind Duplex 1 (91) and Live 1 (89–90), at the lowest price.</li>
-<li>Claude quick write is a beta on Mac, Windows and Linux that dictates into any app at the cursor. Dictation grew to 60 languages, voice mode to 50, and live translation arrived on iPhone and Android.</li>
-<li>Claude Conjectures lists hundreds of biology leads (270 at launch) with up to $100m in validation grants: $120,000 cash plus $100,000 in Claude credits per accepted project.</li>
-<li>OpenAI opened managed authorization for ChatGPT, dots and Codex plugins; four state attorneys general sued to halt high-risk AI training and release; Google will let schools turn off AI in Search after a $1bn FTC settlement.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-18-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Mistral 5 Flash</category>
-      <category>Muse Realtime Voice</category>
-      <category>Claude quick write</category>
-      <category>Claude Conjectures</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-ai-cover.png" type="image/png" length="1141659"/>
-    </item>
-    <item>
-      <title>Nvidia jumps 11.75% and chips 8.65%, lifting the Dow to 48,973; Micron slips after hours</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-18-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-18-market-brief.html</guid>
-      <description>US stocks rose for a second day on Dec 17 on Commerce Secretary Lutnick's Senate testimony and Treasury Secretary Bessent's comment that H200 is the China ceiling. Dow 48,973.79 (+2.21%), S&amp;P 500 7,196.60 (+3.19%), Nasdaq 24,420.18 (+4.14%), Philadelphia Semiconductor +8.65%, Nvidia $137.77. Micron reported $63.6bn of revenue and $68bn guidance but fell 4–6% after hours. KOSPI 5,153.66, USD/KRW 1,344.8, bitcoin in the mid-$45,000s.</description>
-      <content:encoded><![CDATA[<p>US stocks rose for a second straight day on Dec 17. Lutnick's Senate hearing and Bessent's H200 export ceiling, plus AI infrastructure financing hopes, lifted the Philadelphia Semiconductor Index 8.65% to 10,180.03 and Nvidia 11.75% to $137.77. The Bank of England held and the ECB raised to 2.75%.</p>
-<h3>Key points</h3>
-<ul>
-<li>Dow 48,973.79 (+2.21%), S&amp;P 500 7,196.60 (+3.19%), Nasdaq 24,420.18 (+4.14%). Nvidia $137.77 (+11.75%), AMD $507.18 (+11.60%), SOX +8.65%.</li>
-<li>Micron reported $63.61bn of revenue (+366%), $39.93 non-GAAP EPS and $68bn ±$1.5bn Q2 revenue guidance, then fell 4–6% after hours after closing +7.24%.</li>
-<li>Bank of England held at 4.00% on a 5–4 vote; the ECB raised its deposit rate to 2.75%. US 10-year 4.99% (+9bp), WTI $81.51 (+4.05%), Brent $89.66 (+4.04%), gold $3,734.60 (+2.6%).</li>
-<li>KOSPI 5,153.66 (+2.26%) with 837.5bn won of institutional buying and a tenth day of foreign net selling (483.0bn won). USD/KRW 1,344.8 (−5.2 won).</li>
-<li>Bitcoin $45,630 (+3.7% from a day earlier), ether $1,477 (+9.3%). Fear and Greed at 6; US spot bitcoin ETFs lost $281.6m on Dec 16.</li>
-</ul>
-<p>Today brings the Bank of Japan decision (a hike to 1.50% is widely expected) and US futures-and-options expiry.</p>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-18-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Briefing</category>
-      <category>chip rally</category>
-      <category>Micron earnings</category>
-      <category>Nvidia</category>
-      <category>KOSPI</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Fri, 18 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-cover.png" type="image/png" length="1488022"/>
     </item>
   </channel>
 </rss>

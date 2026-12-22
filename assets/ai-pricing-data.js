@@ -1,9 +1,9 @@
-/* AI 모델 API 단가 데이터 — 2026-12-22 확인, USD / 1M tokens, Standard(리스트) 단가
+/* AI 모델 API 단가 데이터 — 2026-12-23 확인, USD / 1M tokens, Standard(리스트) 단가
    · Google   https://ai.google.dev/gemini-api/docs/pricing  (Gemini Helium / 4 Neon / 4 Carbon)
    · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
    · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Cyber / 6.2 Sol / 6.1 Terra / 6 Luna)
    · DeepSeek https://api-docs.deepseek.com/quick_start/pricing (V4.1 Flash, 피크 단가, 비수기 50%)
-   · Mistral / Prime Intellect / NVIDIA / Meta: 각 공식 발표·OpenRouter (확인일 2026-12-22)
+   · Mistral / Prime Intellect / NVIDIA / Meta: 각 공식 발표·OpenRouter (확인일 2026-12-23)
    값이 바뀌면 이 파일만 고치면 모든 AI 비용 페이지·허브에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -211,6 +211,6 @@
     ratesFor: ratesFor,
     cost: cost,
     blended: blended,
-    checked: '2026-12-22'
+    checked: '2026-12-23'
   };
 })();

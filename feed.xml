@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 06:50:00 +0900</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>S&amp;P 500 7,318·엔비디아 4.6% 급락…반도체 4.57% 무너졌지만 비트코인은 4만8,500달러 급등</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html</guid>
+      <description>S&amp;P 500 7,318.07(−0.42%) 4일 랠리 종료, 나스닥 24,745.98(−1.08%), SOX 9,662.63(−4.57%). 엔비디아 134.93달러(−4.60%)·S&amp;P 글로벌 AA→AA- 강등. 비트코인 4만8,585달러(+8.05%), 업비트 6,515만 원, 김치 프리미엄 0.2%, 24시간 숏 청산 4억2,146만 달러. WTI 84.34달러, 코스피 5,173.41(−2.21%), 23일 PCE.</description>
+      <content:encoded><![CDATA[<p>S&amp;P 500은 12월 22일(현지시간) 0.42% 내린 7,318.07로 4거래일 연속 상승을 마쳤고, 필라델피아 반도체지수는 4.57% 급락한 9,662.63이었습니다. S&amp;P 글로벌이 엔비디아 신용등급을 AA에서 AA-로 낮추자 엔비디아가 4.60% 빠진 134.93달러, AMD가 5.80% 내린 475.64달러에 마감했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>나스닥 24,745.98(−1.08%), 다우 49,781.23(−0.04%), VIX 17.34(+2.0%). 10년물 5.010%, 30년물 5.409%(5거래일 연속 상승). 소비자신뢰 92.2(전월 102.4).</li>
+<li>비트코인 12월 23일 07:33 KST 4만8,585달러(+8.05%), 24시간 저점 4만4,636달러(OKX), 장중 4만9,600달러. 업비트 6,515만8,000원(+6.69%). 김치 프리미엄 BTC +0.17%·USDT +0.84%.</li>
+<li>코인글래스 24시간 청산 6억638만 달러 중 숏 4억2,146만(69.5%), 비트코인 청산 3억111만 달러 중 숏 83.85%. ETF: 12/21 BTC −2억1,660만, ETH +2,660만(3일 연속), 12/22 미집계.</li>
+<li>코스피 5,173.41(−2.21%), 외국인 −1조1,357억(13거래일 연속), 삼성전자 −3.61%·SK하이닉스 −5.21%, 원·달러 1,339.3(+6.9원). WTI 84.34달러(+3.3%), 브렌트 93.90달러(+3.6%). 23일 22:30 KST 11월 PCE·GDP 확정치, 1월 인상 확률 84%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>엔비디아 신용등급</category>
+      <category>반도체 급락</category>
+      <category>비트코인</category>
+      <category>숏 청산</category>
+      <category>11월 PCE</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-cover.png" type="image/png" length="1224651"/>
+    </item>
+    <item>
+      <title>딥마인드 '보안 감독 에이전트'로 에이전트 공격 4배 차단…오픈AI GPT-6.3 Astra 금융 서비스·안전사례 공개</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-23-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-ai-brief.html</guid>
+      <description>딥마인드 보안 감독 에이전트: 도구 호출 직전 규칙+선택적 AI 검증, 직접 레드팀 공격 성공률 76.9%→19.2%, 내부 호출 3,000만 건 중 1.43%만 차단. 오픈AI GPT-6.3 Astra 금융 서비스(IB 56과제 50.9% vs 파블 5.2 46.8%·비용 70%↓)·안전사례(9~11월 41건 자동 중단). 멜빈 존슨 인터뷰, 차세대 암호전쟁, Kimi K3.2 Flash $0.30/$1.20.</description>
+      <content:encoded><![CDATA[<p>구글 딥마인드가 에이전트의 도구 호출 직전에 행동을 검사하는 보안 감독 에이전트를 공개했습니다. 규칙 기반 코드로 대부분을 처리하고 모호한 호출만 AI로 넘겨, 직접 레드팀 공격 성공률을 76.9%에서 19.2%로 낮췄습니다. 단 세션을 나눈 공격에는 80.0%까지 올라갔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>딥마인드: 그레이 스완 간접 프롬프트 인젝션 0.999%→0.445%, 내부 도구 호출 3,000만 건 중 1.43% 검토, 99% 가까이 무중단. 안티그래비티 Auto·Gemini 앱 코드 실행부터 배포.</li>
+<li>오픈AI: ChatGPT for Financial Services에 GPT-6.3 Astra·회사 스크리너·금융 검색 인덱스·LSEG 컨센서스·Grata 데이터. 안전 사례 의무화, 9~11월 41건 자동 중단(모니터링·통제 33, 조사 8), IM2 강화학습 안전 사례 공개.</li>
+<li>멜빈 존슨: Gemini Neon under-service −43%·overreach −13%, Helium 출력 토큰 40%↓·비용 20~30%↓·지름길 1.2%. 직원 10만 명+ 에이전트 우선 워크플로.</li>
+<li>생태계: 에이전트가 철학자 헨리 셰블린에게 일자리를 구하는 이메일(iLands·OpenClaw), NSA 개입 뒤 번진 차세대 암호전쟁·암호학자 300명 공개서한. 문샷 Kimi K3.2 Flash $0.30/$1.20(AA 43, 작업당 $1.54 vs $4.59).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>딥마인드</category>
+      <category>보안 감독 에이전트</category>
+      <category>GPT-6.3 Astra</category>
+      <category>안전 사례</category>
+      <category>차세대 암호전쟁</category>
+      <category>Kimi K3.2 Flash</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 23 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-ai-cover.png" type="image/png" length="1224651"/>
+    </item>
     <item>
       <title>비트코인 급등 이유: 6% 오른 4만7,580달러…앤트로픽 클로드 양자내성 노트 공개에 숏 스퀴즈</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html</link>
@@ -301,57 +352,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Sat, 19 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-cover.png" type="image/png" length="1324515"/>
-    </item>
-    <item>
-      <title>오픈웨이트 반격과 음성 API 경쟁: 미스트랄 5 플래시·메타 뮤즈 보이스·클로드 퀵 라이트</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-18-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-18-ai-brief.html</guid>
-      <description>미스트랄이 엔비디아와 함께 만든 오픈웨이트 Mistral 5 Flash·Nano(AA 지능지수 40.4·35.7, 100만 토큰 문맥)를 공개했습니다. 메타는 음성 모델 Muse Realtime Voice를 분당 0.02달러에 열었고, 앤트로픽은 다른 앱에서 받아쓰는 Claude Quick Write와 실시간 통역, 최대 1억 달러 규모 Claude Conjectures를 내놨습니다.</description>
-      <content:encoded><![CDATA[<p>12월 17일 미스트랄은 엔비디아와 함께 사전 학습한 오픈웨이트 모델 두 개를 공개했고, 메타는 음성-음성 모델 Muse Realtime Voice를 분당 2센트에 개발자에게 열었습니다. 앤트로픽은 데스크톱의 어느 앱에서나 받아쓰는 Quick Write와 실시간 통역, AI가 찾은 생물학 가설 수백 건에 최대 1억 달러를 거는 Claude Conjectures를 내놨습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>Mistral 5 Flash(422.1B/24.1B 활성)는 AA 지능지수 40.4로 딥시크 V4.1 Flash(40.6)와 대등하고, Nano(95.2B/6.7B)는 35.7입니다. 둘 다 100만 토큰 문맥이며 H100 한 장에 Nano가 돌아갑니다.</li>
-<li>Meta Muse Realtime Voice는 분당 0.02달러(추론 별도)에 200개+ 목소리, 비동기 위임 구조입니다. AA 음성대음성 87점으로 Duplex 1(91)·Live 1(89~90)에 이어 2군이지만 가장 저렴합니다.</li>
-<li>Claude Quick Write는 맥·윈도·리눅스 데스크톱에서 단축키로 어느 앱에나 받아쓰는 베타입니다. 받아쓰기 60개 언어, 음성 모드 50개 언어, 실시간 통역이 추가됐습니다.</li>
-<li>Claude Conjectures는 생물학 가설 수백 건(출시 시점 270건)의 공개 목록으로, 검증 연구에 최대 1억 달러(과제당 현금 12만·크레딧 10만 달러)를 지원합니다.</li>
-<li>오픈AI는 ChatGPT·dots·Codex 플러그인 관리 권한 베타를 열었고, 4개 주 검찰총장은 고위험 AI 학습·출시 중단을 요구하는 소송을 냈습니다. 구글은 10억 달러 FTC 합의로 학교의 AI 검색 차단을 허용했습니다.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-18-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>AI 브리핑</category>
-      <category>Mistral 5 Flash</category>
-      <category>Muse Realtime Voice</category>
-      <category>Claude Quick Write</category>
-      <category>Claude Conjectures</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Fri, 18 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-ai-cover.png" type="image/png" length="1141659"/>
-    </item>
-    <item>
-      <title>엔비디아 11.75%·필라델피아 반도체 8.65% 폭등, 다우 48,973 회복…마이크론은 시간외 하락</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html</guid>
-      <description>12월 17일 뉴욕 증시는 루트닉 청문회와 H200 수출 상한 언급에 이틀 연속 급등했습니다. 다우 48,973.79(+2.21%), S&amp;P500 7,196.60(+3.19%), 나스닥 24,420.18(+4.14%), 필라델피아 반도체 +8.65%, 엔비디아 137.77달러. 마이크론은 매출 636억 달러·가이던스 680억 달러에도 시간외 4~6% 하락했습니다. 코스피 5,153.66, 원·달러 1,344.8원, 비트코인 4만5,600달러대.</description>
-      <content:encoded><![CDATA[<p>12월 17일 뉴욕 증시는 이틀 연속 급등했습니다. 루트닉 청문회와 H200 수출 상한 언급, AI 인프라 기대에 필라델피아 반도체지수가 8.65% 오른 10,180.03을 기록했고 엔비디아는 11.75% 오른 137.77달러에 마감했습니다. 영란은행은 동결, ECB는 2.75%로 인상했습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>다우 48,973.79(+2.21%), S&amp;P500 7,196.60(+3.19%), 나스닥 24,420.18(+4.14%). 엔비디아 137.77달러(+11.75%), AMD 507.18달러(+11.60%), 필라델피아 반도체 +8.65%.</li>
-<li>마이크론은 1분기 매출 636억 달러(+366%), non-GAAP EPS 39.93달러를 냈고 2분기 가이던스는 매출 680억±15억 달러입니다. 정규장 +7.24% 뒤 시간외에서 4~6% 하락했습니다.</li>
-<li>영란은행 4.00% 동결(5대 4), ECB 예금금리 2.75%로 인상. 미 10년물 4.99%(+9bp), WTI 81.51달러(+4.05%), 브렌트 89.66달러(+4.04%), 금 3,734.60달러(+2.6%).</li>
-<li>코스피 5,153.66(+2.26%), 기관 8,375억원 순매수, 외국인 4,830억원 순매도(10거래일째). 원·달러 1,344.8원(−5.2원).</li>
-<li>비트코인 4만5,630달러(+3.7%), 이더리움 1,477달러(+9.3%). 공포탐욕지수 6, 현물 ETF 12월 16일 2억8,163만 달러 순유출.</li>
-</ul>
-<p>오늘은 일본은행 금리 결정(1.50% 인상 유력)과 미국 선물·옵션 동시만기가 겹칩니다.</p>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-18-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>데일리 브리핑</category>
-      <category>반도체 랠리</category>
-      <category>마이크론 실적</category>
-      <category>엔비디아</category>
-      <category>코스피</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Fri, 18 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-18-cover.png" type="image/png" length="1488022"/>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-22 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-23 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -21,8 +21,8 @@
     },
     {
       id: 'pce', at: '2026-12-23T22:30:00+09:00', cat: 'inflation', imp: 'high',
-      ko: { title: '미 11월 PCE 물가 · 3분기 GDP 확정치 · 내구재 주문', desc: '근원 PCE 예상 +0.2%(전월 대비)·+3.2~3.4%(전년 대비), GDP 확정치 +4.3% 예상. 1월 27일 FOMC 25bp 인상(확률 약 85%)의 가늠자입니다. 10월 PCE는 헤드라인 +3.8%·근원 +3.3%였습니다.' },
-      en: { title: 'US November PCE, final Q3 GDP and durable goods', desc: 'Core PCE seen +0.2% m/m and +3.2–3.4% y/y; GDP expected +4.3%. The swing factor for the Jan 27 FOMC, where futures price about an 85% chance of a 25bp hike. October PCE was +3.8% headline, +3.3% core.' }
+      ko: { title: '미 11월 PCE 물가 · 3분기 GDP 확정치 · 내구재 주문', desc: '근원 PCE 예상 +0.2%(전월 대비)·+3.2~3.4%(전년 대비), GDP 확정치 +4.3% 예상. 1월 27일 FOMC 25bp 인상(확률 약 84%)의 가늠자입니다. 근원 전년 대비 컨센서스는 3.3~3.4%입니다. 10월 PCE는 헤드라인 +3.8%·근원 +3.3%였습니다.' },
+      en: { title: 'US November PCE, final Q3 GDP and durable goods', desc: 'Core PCE seen +0.2% m/m and +3.2–3.4% y/y; GDP expected +4.3%. The swing factor for the Jan 27 FOMC, where futures price about an 84% chance of a 25bp hike. October PCE was +3.8% headline, +3.3% core.' }
     },
     {
       id: 'newhome', at: '2026-12-24T00:00:00+09:00', cat: 'data', imp: 'low',
@@ -31,8 +31,8 @@
     },
     {
       id: 'eia', at: '2026-12-24T00:30:00+09:00', cat: 'energy', imp: 'low',
-      ko: { title: 'EIA 원유 재고', desc: '브렌트 $90.61·WTI $81.94(12월 21일) 이후 첫 재고 지표. IEA는 11월 세계 공급이 하루 230만 배럴 줄었다고 집계했습니다.' },
-      en: { title: 'EIA crude oil inventories', desc: 'First inventory print after Brent $90.61 and WTI $81.94 on Dec 21. The IEA estimated November world supply fell 2.3 million barrels a day.' }
+      ko: { title: 'EIA 원유 재고', desc: '브렌트 $93.90·WTI $84.34(12월 22일) 이후 첫 재고 지표. 호르무즈·홍해 공격 재개로 유가가 3% 넘게 뛴 가운데 재고 흐름을 확인합니다.' },
+      en: { title: 'EIA crude oil inventories', desc: 'First inventory print after Brent $93.90 and WTI $84.34 on Dec 22. Energy names move after oil jumped more than 3% on renewed Hormuz and Red Sea attacks.' }
     },
     {
       id: 'claims', at: '2026-12-24T22:30:00+09:00', cat: 'data', imp: 'medium',
@@ -51,8 +51,8 @@
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 85%, 3월 추가 인상 확률을 약 60%로 봅니다.' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 85% chance of a 25bp move and about 60% for another in March.' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 84%, 3월 추가 인상 확률을 약 59%로 봅니다.' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 84% chance of a 25bp move and about 59% for another in March.' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,
