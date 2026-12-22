@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 23:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:50:00 +0900</lastBuildDate>
     <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,29 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>비트코인 급등 이유: 6% 오른 4만7,580달러…앤트로픽 클로드 양자내성 노트 공개에 숏 스퀴즈</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html</guid>
+      <description>비트코인 47,580.80달러(+6%), 12월 22일 미 동부 오후. 앤트로픽이 클로드 암호학 노트 222건을 깃허브에 공개한 지 90분 뒤 4만5,000달러대에서 4만7,000달러대로 급등. 노트 000011 양자내성 서명 업그레이드 리뷰, 1시간 숏 청산 약 6,400만 달러, 45일 손절 매도 종료, 나스닥 −1.08%와 디커플링. 업비트 6,447만8,000원(+5.57%).</description>
+      <content:encoded><![CDATA[<p>12월 22일(미 동부시간) 오후 1시 49분, 앤트로픽이 깃허브에 클로드가 작성한 암호학 연구 노트 222건을 올렸습니다. 비트코인 양자내성 서명 업그레이드 설계를 17장으로 리뷰한 노트 000011이 포함되자 약 90분 뒤인 오후 3~4시에 비트코인은 4만5,000달러대에서 4만7,000달러대로 뛰었습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>비트코인 로이터 기준 4만7,580.80달러(+6%, 16:28 EST), 코인베이스 4만7,325달러(+5.5%, 16:12 ET, 24시간 4만4,587~4만7,347달러), 바이낸스 한때 4만7,897~4만8,010달러. 업비트 KRW-BTC 6,447만8,000원(+5.57%, 12월 23일 06:35:09 KST). 지캐시(ZEC) 755달러(+22.7%).</li>
+<li>앤트로픽 anthropics/crypto-notes 222건(1:49 PM ET 공개). 노트 000011은 앙투안 푸앵소 등 10명의 12월 7일 양자내성 설계(P-521 일상 리프 + SHRINCS 백업, 트라이프와이어)를 17장으로 리뷰 — 결제 채널 동결 위험·커버 조건, 블록 공간 트래팟 4,728건 vs 무상태 SHRINCS 321건. 정식 BIP 아님, 12월 17일 피터 위유 '웨이스톤' 수정안이 트라이프와이어 제거. 12월 5일 4만833달러까지 눌렀던 양자 보안 공포 완화.</li>
+<li>코인글래스 1시간 숏 청산 약 6,403만 달러(24시간 숏 1억2,279만 vs 롱 1억671만 달러). 토요일에 끝난 45일 연속 온체인 실현손실 매도(역대 3위). 뉴욕 증시는 나스닥 −1.08%(24,745.98)·S&amp;P 500 −0.42%(7,318.07)·엔비디아 −4.6%(134.93달러)·코인베이스 −3.1%(KBW 하향)로 밀려 디커플링. 체크포인트: 12월 1~21일 현물 ETF 순유출 19억2,300만 달러, 23일 22:30 KST 11월 PCE·3분기 GDP 확정치, 웨이스톤 합의.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>비트코인</category>
+      <category>양자내성 암호</category>
+      <category>앤트로픽</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 23 Dec 2026 06:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-flash-btc.png" type="image/png" length="1315147"/>
+    </item>
     <item>
       <title>AMD 급락 이유: 7.30% 빠진 468.07달러…수출통제현대화법 통과에 중국 AI칩 라이선스 불확실성 재점화</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-22-flash-amd.html</link>

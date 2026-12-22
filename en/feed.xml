@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 23:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:50:00 +0900</lastBuildDate>
     <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,29 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Why Bitcoin jumped 6% to $47,580: Anthropic's Claude crypto notes ease quantum fears and fuel a short squeeze</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html</guid>
+      <description>Bitcoin $47,580.80 (+6%) on Dec 22 afternoon ET. About 90 minutes after Anthropic published 222 Claude cryptography notes on GitHub, bitcoin jumped from the $45,000s to $47,000+ (Coinbase $47,325, +5.5%). Note 000011 reviews a post-quantum signature design; $64M of shorts liquidated in an hour; a 45-day loss-selling streak ended; BTC decoupled from a 1.08% Nasdaq drop. Upbit 64,478,000 won (+5.57%).</description>
+      <content:encoded><![CDATA[<p>At 1:49 p.m. ET on Dec 22, Anthropic published 222 cryptography research notes written by Claude on GitHub. They include a 17-chapter review of a post-quantum signature upgrade proposed by Bitcoin developers on Dec 7. About 90 minutes later, between 3 and 4 p.m. ET, bitcoin ran from the $45,000s to above $47,000.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $47,580.80 (+6%, Reuters 16:28 EST), $47,325 on Coinbase (+5.5%, 16:12 ET, 24h $44,587–$47,347), briefly $47,897–$48,010 on Binance. Upbit KRW-BTC 64,478,000 won (+5.57%, 06:35:09 KST Dec 23). Zcash (ZEC) $755 (+22.7%).</li>
+<li>Anthropic's anthropics/crypto-notes holds 222 notes (released 1:49 p.m. ET). Note 000011 reviews in 17 chapters a Dec 7 post-quantum design by Antoine Poinsot and nine collaborators (everyday P-521 leaf plus a SHRINCS backup, Tripwire): frozen payment channels and a cover condition, block space of 4,728 Taproot payments versus 321 stateless SHRINCS. Not a BIP; on Dec 17 Pieter Wuille's Waystone revision dropped the Tripwire. It eased the quantum-security fear that pushed bitcoin to $40,833 on Dec 5.</li>
+<li>CoinGlass: about $64.03 million of shorts liquidated in an hour (24h shorts $122.79 million vs longs $106.71 million). A 45-day on-chain realized-loss selling streak ended on Saturday, third-longest on record. New York fell — Nasdaq −1.08% (24,745.98), S&amp;P 500 −0.42% (7,318.07), Nvidia −4.6% ($134.93), Coinbase −3.1% after KBW's downgrade. Next: $1.92 billion of Dec 1–21 spot-ETF outflows, Nov PCE and final Q3 GDP at 22:30 KST Dec 23, Waystone consensus.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>Bitcoin</category>
+      <category>Post-quantum cryptography</category>
+      <category>Anthropic</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 23 Dec 2026 06:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-flash-btc.png" type="image/png" length="1315147"/>
+    </item>
     <item>
       <title>Why AMD fell 7.3% to $468: House passage of chip export bill revives China licensing risk</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-22-flash-amd.html</link>
