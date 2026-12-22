@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:50:00 +0900</lastBuildDate>
     <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,52 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Why AMD fell 7.3% to $468: House passage of chip export bill revives China licensing risk</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-22-flash-amd.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-22-flash-amd.html</guid>
+      <description>AMD $468.07 (−7.30%) right after the Dec 22 opening bell. House passes the Export Controls Modernization Act 331–0, reviving licence uncertainty for China-bound MI308 and MI325 accelerators. Nvidia −5%, Micron −5.62%, ASML −5%, China countermeasure warning, Mizuho target $620, 10-year 5.02%.</description>
+      <content:encoded><![CDATA[<p>Right after the US regular session opened on Dec 22, AMD traded at $468.07, 7.30% below its previous close of $504.93. The House passed the Export Controls Modernization Act of 2026 by 331–0 after Monday's close, sending it to President Trump and reviving uncertainty over China licences for AMD's MI308 and MI325 AI accelerators.</p>
+<h3>Key points</h3>
+<ul>
+<li>AMD $468.07 (−7.30%) vs prior close $504.93. Nvidia about −5%, Intel down over 4%, Qualcomm 3%, Micron −5.62%, ASML US-listed −5% at the opening bell.</li>
+<li>House passes Export Controls Modernization Act 331–0 (AI Overwatch, Chip Security and MATCH Acts); Senate passed unanimously on Dec 20, awaiting Trump's signature. China's Commerce Ministry warned of "firm countermeasures"; the FT reported the NDRC asked CXMT and YMTC for DUV inventories. EU and Dutch pushback; ASML warned on China servicing.</li>
+<li>AMD's Q3 SEC filing: China sales of MI308 depend on demand, Chinese import rules and licences; MI325 licences require US inspection and a 25% tariff. Mizuho raised its target to $620 from $610 (Outperform); Q3 revenue $13.4 billion (+45%), data center $8.5 billion (+97%). US 10-year 5.02%, about 85% odds of a Jan hike.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-22-flash-amd.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>AMD</category>
+      <category>Semiconductors</category>
+      <category>Export controls</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 22 Dec 2026 23:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-flash-amd.png" type="image/png" length="1351168"/>
+    </item>
+    <item>
+      <title>Why Micron fell 5.6% to $755: export-control vote, target cuts and China memory renegotiations</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-22-flash-mu.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-22-flash-mu.html</guid>
+      <description>Micron $755.05 (−5.62%) right after the Dec 22 opening bell. House passes Export Controls Modernization Act 331–0; China countermeasure warning; Alibaba, ByteDance and Tencent seek to cut Samsung and SK hynix memory contracts. Argus cuts target $1,500 to $1,200 (Buy), Needham $1,100, Raymond James $990. Record Q1 revenue $63.61 billion still sold off.</description>
+      <content:encoded><![CDATA[<p>Right after the US regular session opened on Dec 22, Micron traded at $755.05, 5.62% below Monday's $800.00 close. The House passed the Export Controls Modernization Act 331–0 after Monday's close, China warned of countermeasures, Wall Street continued to cut price targets and reports said Chinese Big Tech wanted to trim long-term memory contracts with Samsung and SK hynix.</p>
+<h3>Key points</h3>
+<ul>
+<li>Micron $755.05 (−5.62%) vs prior close $800.00. Dec 18 $806.37 (−6.22%), Dec 21 $800.00 (−0.79%) — a third straight decline, about 40% below the June record of $1,255. KOSPI −1.7% at 5,198.18, SK hynix −4.5%, Samsung Electronics −3.3%.</li>
+<li>House passes Export Controls Modernization Act 331–0; China's MOFCOM warns of "firm countermeasures"; the FT says the NDRC asked CXMT and YMTC for DUV inventories. The Information: Alibaba, ByteDance and Tencent want to cut volumes and prices in multiyear memory deals with Samsung and SK hynix; China server DRAM spot prices down about a third from highs.</li>
+<li>FQ1 revenue $63.61 billion (+366% y/y), adjusted EPS $39.93, FQ2 guide $68 billion (±$1.5bn), yet targets keep falling: Argus $1,500→$1,200 (Buy), Needham $1,100, Raymond James $990, Wells Fargo $860 (Equal Weight). CEO: China is a high-single-digit share of sales, zero strategic China deals, HBM sold out for 2027. US 10-year 5.02%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-22-flash-mu.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>Micron</category>
+      <category>Semiconductors</category>
+      <category>Export controls</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 22 Dec 2026 23:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-flash-mu.png" type="image/png" length="1358332"/>
+    </item>
     <item>
       <title>S&amp;P 500 rises a fourth day to 7,349 as the 10-year tops 5%; bitcoin slips below $45,000 and the House passes AI chip curbs</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html</link>

@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 22 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:50:00 +0900</lastBuildDate>
     <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,52 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>AMD 급락 이유: 7.30% 빠진 468.07달러…수출통제현대화법 통과에 중국 AI칩 라이선스 불확실성 재점화</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-22-flash-amd.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-22-flash-amd.html</guid>
+      <description>AMD 468.07달러(−7.30%), 12월 22일 미 동부 개장 직후. 하원 331-0 수출통제현대화법 통과에 중국향 MI308·MI325 라이선스 불확실성 재점화. 엔비디아 −5%, 마이크론 −5.62%, ASML −5%, 중국 보복 경고, 미즈호 목표가 $620, 10년물 5.02%.</description>
+      <content:encoded><![CDATA[<p>12월 22일(미 동부시간) 정규장 개장 직후 AMD 주가는 전일 종가 504.93달러보다 7.30% 내린 468.07달러에 거래됐습니다. 전날 장 마감 뒤 미 하원이 수출통제현대화법을 331대 0으로 통과시켜 트럼프 대통령 서명만 남기자, 중국향 AI 가속기 MI308·MI325의 수출 라이선스 불확실성이 다시 부각됐습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>AMD 468.07달러(−7.30%), 전일 종가 504.93달러. 엔비디아 −5% 안팎, 인텔 −4%대, 퀄컴 −3%, 마이크론 −5.62%, ASML 미국예탁주 −5% 동반 하락.</li>
+<li>하원 331-0 수출통제현대화법(AI 오버워치·칩 시큐리티·매치법) 통과. 상원 20일 만장일치, 트럼프 서명만 남음. 중국 상무부 '단호한 보복 조치' 경고, FT "NDRC가 CXMT·YMTC에 DUV 재고 보고 요청". EU·네덜란드 반발, ASML 우려.</li>
+<li>AMD 3분기 SEC 공시: MI308 중국 판매는 고객 수요·중국 수입 규제·라이선스에 좌우. MI325는 미국 내 검사·25% 관세 조건부. 미즈호 목표가 $610→$620(아웃퍼폼), 3분기 매출 134억 달러(+45%)·데이터센터 85억 달러(+97%). 미 10년물 5.02%, 1월 FOMC 인상 확률 약 85%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-22-flash-amd.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>AMD</category>
+      <category>반도체</category>
+      <category>수출통제</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 22 Dec 2026 23:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-flash-amd.png" type="image/png" length="1351168"/>
+    </item>
+    <item>
+      <title>마이크론 급락 이유: 5.62% 빠진 755.05달러…수출통제 통과·목표가 하향·중국 메모리 재협상 삼중고</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-22-flash-mu.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-22-flash-mu.html</guid>
+      <description>마이크론 755.05달러(−5.62%), 12월 22일 미 동부 개장 직후. 하원 331-0 수출통제현대화법 통과·중국 보복 경고·중국 빅테크 장기 메모리 계약 재협상 보도. 아거스 목표가 $1,500→$1,200(Buy), 니덤 $1,100, 레이먼드제임스 $990, 웰스파고 $860(이퀄웨이트). 1분기 매출 636.1억 달러(+366% YoY)에도 목표가 하향 행진.</description>
+      <content:encoded><![CDATA[<p>12월 22일(미 동부시간) 정규장 개장 직후 마이크론 주가는 전일 종가 800.00달러보다 5.62% 내린 755.05달러에 거래됐습니다. 전날 장 마감 뒤 미 하원이 수출통제현대화법을 331대 0으로 통과시킨 데다 중국이 보복을 경고하고, 월가의 잇단 목표가 하향과 중국 빅테크의 삼성·SK하이닉스 장기 메모리 계약 재협상 보도가 겹쳤습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>마이크론 755.05달러(−5.62%), 전일 종가 800.00달러. 12월 18일 806.37달러(−6.22%), 12월 21일 800.00달러(−0.79%)에 이은 3거래일 연속 하락, 6월 고점 1,255달러 대비 약 −40%. 코스피 −1.7% 5,198.18, SK하이닉스 −4.5%, 삼성전자 −3.3%.</li>
+<li>하원 331-0 수출통제현대화법 통과, 중국 상무부 "단호한 보복 조치" 경고, FT "NDRC가 CXMT·YMTC에 DUV 재고 보고 요청". 더 인포메이션: 알리바바·바이트댄스·텐센트가 삼성·SK하이닉스 장기 메모리 계약 물량 축소·가격 인하 요구, 중국 서버 DRAM 현물가 고점 대비 약 1/3 하락.</li>
+<li>1분기 매출 636.1억 달러(+366% YoY), 조정 EPS 39.93달러, 2분기 가이던스 680억 달러(±15억 달러)에도 목표가 하향: 아거스 $1,500→$1,200(Buy 유지), 니덤 $1,100, 레이먼드제임스 $990, 웰스파고 $860(이퀄웨이트). CEO "중국 매출 한 자릿수 후반, 중국 고객 장기계약 0건", HBM 2027년 완판. 미 10년물 5.02%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-22-flash-mu.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>마이크론</category>
+      <category>반도체</category>
+      <category>수출통제</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 22 Dec 2026 23:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-flash-mu.png" type="image/png" length="1358332"/>
+    </item>
     <item>
       <title>S&amp;P 500 나흘째 상승 7,349·10년물 5% 돌파…비트코인 4만5,000달러 하회, 하원 AI칩 규제 통과</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-22-market-brief.html</link>
