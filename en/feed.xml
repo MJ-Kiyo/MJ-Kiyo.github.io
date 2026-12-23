@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:50:00 +0900</lastBuildDate>
     <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,28 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>SpaceX to buy $250 billion of Nvidia chips in 2027, a third of projected sales — and Wall Street isn't celebrating yet</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html</guid>
+      <description>The New York Times, Dec 23: SpaceX is on track to buy about $250 billion of Nvidia chips in 2027, roughly a third (35.7%) of Nvidia's projected $700 billion in sales. Nvidia gave discounts, priority supply and faster repairs; Musk paused purchases for weeks over pricing. Apollo and Goldman priced a $44 billion GPU financing, and Nvidia holds about $21 billion of SpaceX stock. Dec 23 premarket: Nvidia +1% area, SpaceX +1.6% area.</description>
+      <content:encoded><![CDATA[<p>On Dec 23, The New York Times cited people familiar with the two companies to report that Elon Musk's SpaceX (SPCX) is on track to buy about $250 billion of Nvidia (NVDA) chips in 2027, roughly a third of Nvidia's projected $700 billion in sales.</p>
+<h3>Key points</h3>
+<ul>
+<li>$250 billion is about 35.7% of the $700 billion in 2027 sales Wall Street projects for Nvidia, making SpaceX its largest customer by far. Neither company has confirmed the figure, and the Times did not say whether the estimate includes hardware covered by Apollo's existing lease.</li>
+<li>Nvidia gave discounts on at least some purchases, priority access to components and deliveries and repairs in a fraction of the usual time. Rebates to SpaceX in recent quarters exceeded those to all other customers combined. Musk paused purchases for several weeks over price.</li>
+<li>On Nov 20 Apollo and Goldman priced about $44 billion of notes for SpaceX's GPUs (Saturn Funding Trust SPV about $40.2 billion). Nvidia also holds about $21 billion of SpaceX stock. Dec 23 premarket: Nvidia +1% area, SpaceX +1.6% area after Nvidia fell 4.60% on Dec 22 when S&amp;P cut it to AA-. US November PCE and final Q3 GDP at 22:30 KST tonight.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>SpaceX</category>
+      <category>Nvidia</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 23 Dec 2026 21:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-news-spacex-nvidia-250b.png" type="image/png" length="1321184"/>
+    </item>
     <item>
       <title>S&amp;P 500 ends four-day run at 7,318 as Nvidia falls 4.6% on S&amp;P downgrade and chip curbs; bitcoin surges past $48,000</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html</link>
@@ -325,33 +347,6 @@
       <dc:language>en</dc:language>
       <pubDate>Sat, 19 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-ai-cover.png" type="image/png" length="1029044"/>
-    </item>
-    <item>
-      <title>Dow 49,574 and S&amp;P 7,301 cap a three-day rally and a winning week as the BOJ hikes to 1.50%</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-19-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-19-market-brief.html</guid>
-      <description>US stocks rose for a third straight day on Dec 18 and turned the week positive. Dow 49,574.63 (+1.23%), S&amp;P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Philadelphia Semiconductor +0.14%. Micron fell 6.22% while Anthropic jumped 12.78% above a $2 trillion market value. The BOJ raised rates to 1.50%; KOSPI 5,150.48, USD/KRW 1,338.1, bitcoin around $45,600.</description>
-      <content:encoded><![CDATA[<p>US stocks rose for a third straight session on Dec 18 and posted their first weekly gain in three weeks. The S&amp;P 500 rose 1.46% to 7,301.33, the Dow 600.84 points to 49,574.63 and the Nasdaq 1.92% to 24,888.18. Micron fell 6.22% despite record results, and the Bank of Japan raised its policy rate to 1.50%, a 31-year high.</p>
-<h3>Key points</h3>
-<ul>
-<li>Dow 49,574.63 (+1.23%), S&amp;P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%) for a third straight gain. Weekly: Dow +1.19%, S&amp;P 500 +3.33%, Nasdaq +5.51%, the first weekly rise for the Dow and S&amp;P 500 in three weeks. The S&amp;P 500's 5.9% and Nasdaq's 7.7% three-day gains were the largest since April 2025.</li>
-<li>Micron $806.37 (−6.22%, more than 11% off intraday), Nvidia $141.22 (+2.50%), Anthropic $155.07 (+12.78%) for a $2.07 trillion market value. Anthropic joins the Nasdaq-100 on Dec 21.</li>
-<li>Bank of Japan hiked to 1.50% on a 7–2 vote; USD/JPY rose to 161.84. Japan November core CPI +2.6%. US 10-year 4.98%, DXY 106.41, WTI $81.25, Brent $90.01, gold $3,677.90. Q3 current account −$361.4bn; Michigan 56.4.</li>
-<li>KOSPI 5,150.48 (−0.06%), KOSDAQ 746.92 (+0.47%), USD/KRW 1,338.1 (−6.7). Foreigners sold an 11th straight day as money rotated into shipbuilders, autos and construction.</li>
-<li>Bitcoin around $45,600–45,700, fear and greed 10, US spot bitcoin ETFs out for a sixth day (−$89.4m on Dec 17, −$1.153bn over six sessions). Ether ETFs took in $49.2m.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-19-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Briefing</category>
-      <category>US markets</category>
-      <category>Micron</category>
-      <category>Bank of Japan 1.50%</category>
-      <category>Anthropic Nasdaq-100</category>
-      <category>KOSPI</category>
-      <category>bitcoin</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Sat, 19 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-cover.png" type="image/png" length="1324515"/>
     </item>
   </channel>
 </rss>

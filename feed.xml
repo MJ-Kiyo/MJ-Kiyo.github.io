@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:50:00 +0900</lastBuildDate>
     <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,28 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>스페이스X, 엔비디아 칩 2,500억 달러 구매 보도…2027년 매출 3분의 1·할인 조건에 월가는 아직 신중</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-23-news-spacex-nvidia-250b.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-news-spacex-nvidia-250b.html</guid>
+      <description>뉴욕타임스 12월 23일 보도: 스페이스X가 2027년 엔비디아 칩 약 2,500억 달러어치를 구매해 엔비디아 예상 매출 7,000억 달러의 약 3분의 1(35.7%)을 차지할 전망. 할인·우선 공급·수리 단축, 머스크 가격 분쟁으로 수 주간 구매 중단. 아폴로·골드만 440억 달러 GPU 금융, 엔비디아의 스페이스X 지분 약 210억 달러. 12월 23일 프리마켓 엔비디아 +1%대·스페이스X +1.6%대.</description>
+      <content:encoded><![CDATA[<p>뉴욕타임스는 12월 23일(미 동부시간) 소식통들을 인용해 일론 머스크의 스페이스X(SPCX)가 2027년 엔비디아(NVDA) 칩을 약 2,500억 달러어치 구매할 예정이라고 보도했습니다. 엔비디아의 2027년 예상 매출 7,000억 달러의 약 3분의 1에 해당하는 규모입니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>2,500억 달러는 엔비디아 2027년 예상 매출 7,000억 달러의 약 35.7%. 스페이스X가 최대 고객이 됩니다. 두 회사 모두 공식 확인하지 않았고, 뉴욕타임스는 이 추정치에 아폴로가 대출로 조달한 장비가 포함되는지 밝히지 않았습니다.</li>
+<li>엔비디아는 최소 일부 물량에 할인, 부품 우선 공급, 납품·수리 기간 단축을 제공했습니다. 최근 몇 분기 환급액은 다른 모든 고객을 합친 것보다 컸습니다. 머스크는 가격 분쟁으로 수 주간 구매를 중단시켰습니다.</li>
+<li>아폴로·골드만삭스가 11월 20일 스페이스X용 GPU 금융 약 440억 달러를 가격 확정(사투른 펀딩 트러스트 SPV 약 402억 달러). 엔비디아는 스페이스X 지분 약 210억 달러를 든 주주이기도 합니다. 12월 23일 프리마켓 엔비디아 +1%대, 스페이스X +1.6%대. 전일 엔비디아는 S&amp;P 등급 강등(AA→AA-)으로 4.60% 빠졌습니다. 오늘 밤 22:30 KST 11월 PCE·3분기 GDP 확정치.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-news-spacex-nvidia-250b.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>스페이스X</category>
+      <category>엔비디아</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 23 Dec 2026 21:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-news-spacex-nvidia-250b.png" type="image/png" length="1321184"/>
+    </item>
     <item>
       <title>S&amp;P 500 7,318·엔비디아 4.6% 급락…반도체 4.57% 무너졌지만 비트코인은 4만8,500달러 급등</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html</link>
@@ -325,33 +347,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Sat, 19 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-ai-cover.png" type="image/png" length="1029044"/>
-    </item>
-    <item>
-      <title>다우 49,574·S&amp;P 7,301 3일째 랠리…주간 상승 전환, 일본은행은 1.50% 인상</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-19-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-19-market-brief.html</guid>
-      <description>12월 18일 뉴욕 증시는 3일 연속 상승하며 주간 플러스로 돌아섰습니다. 다우 49,574.63(+1.23%), S&amp;P500 7,301.33(+1.46%), 나스닥 24,888.18(+1.92%), 필라델피아 반도체 +0.14%. 마이크론은 6.22% 하락, 앤트로픽은 12.78% 급등해 시가총액 2조 달러를 돌파했습니다. 일본은행 1.50% 인상, 코스피 5,150.48, 원·달러 1,338.1원, 비트코인 4만5,600달러대.</description>
-      <content:encoded><![CDATA[<p>12월 18일 뉴욕 증시는 3일 연속 상승하며 3주 만에 주간 상승으로 돌아섰습니다. S&amp;P500은 1.46% 오른 7,301.33, 다우는 600.84포인트 오른 49,574.63, 나스닥은 1.92% 오른 24,888.18에 마감했습니다. 마이크론은 사상 최대 실적에도 6.22% 급락했고, 일본은행은 1.50%로 올려 31년 만의 최고 금리를 만들었습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>다우 49,574.63(+1.23%)·S&amp;P500 7,301.33(+1.46%)·나스닥 24,888.18(+1.92%) 3일 연속 상승. 주간 다우 +1.19%, S&amp;P500 +3.33%, 나스닥 +5.51%로 다우·S&amp;P500은 3주 만에 주간 상승. 3일간 S&amp;P500 5.9%·나스닥 7.7%는 2025년 4월 이후 최대.</li>
-<li>마이크론 806.37달러(−6.22%, 장중 −11% 넘게), 엔비디아 141.22달러(+2.50%), 앤트로픽 155.07달러(+12.78%)로 시가총액 2조700억 달러 돌파. 12월 21일 나스닥100 편입.</li>
-<li>일본은행 1.50% 인상(7대 2), 우에다 총재 추가 인상 신호에도 달러·엔 161.84엔. 일본 11월 근원 CPI 2.6%. 미 10년물 4.98%, 달러인덱스 106.41, WTI 81.25달러·브렌트 90.01달러, 금 3,677.90달러. 3분기 경상수지 −3,614억 달러, 미시간대 56.4.</li>
-<li>코스피 5,150.48(−0.06%), 코스닥 746.92(+0.47%), 원·달러 1,338.1원(−6.7원). 외국인 11거래일 연속 순매도, 조선·자동차·건설 순환매.</li>
-<li>비트코인 4만5,600~4만5,700달러 보합, 공포탐욕 10, 미국 현물 비트코인 ETF 6거래일 연속 순유출(12월 17일 −8,940만 달러, 누적 −11억5,300만 달러). 이더리움 ETF는 4,920만 달러 순유입.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-19-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>데일리 브리핑</category>
-      <category>미국 증시</category>
-      <category>마이크론</category>
-      <category>일본은행 1.50%</category>
-      <category>앤트로픽 나스닥100</category>
-      <category>코스피</category>
-      <category>비트코인</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Sat, 19 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-cover.png" type="image/png" length="1324515"/>
     </item>
   </channel>
 </rss>
