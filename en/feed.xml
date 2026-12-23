@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 21:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:50:00 +0900</lastBuildDate>
     <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Core PCE 3.4%, a three-year high; final Q3 GDP holds at 4.3% as durable goods orders fall 1.6%</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html</guid>
+      <description>BEA, Dec 23: November core PCE +0.2% m/m and +3.4% y/y (highest since November 2023), headline +0.1% m/m and +3.8% y/y (vs 3.7% expected). Final Q3 GDP 4.3%, final sales to private domestic purchasers revised down to 5.5%. November durable goods orders −1.6%, first drop in six months. Jan FOMC hike odds 83–85%, 10-year 5.024%, bitcoin $46,934 (−2.19%).</description>
+      <content:encoded><![CDATA[<p>On Dec 23 at 8:30 a.m. ET, the BEA released November personal income and outlays and the third estimate of Q3 GDP, while the Census Bureau released the November durable goods advance report. November core PCE prices rose 0.2% on the month and 3.4% from a year earlier.</p>
+<h3>Key points</h3>
+<ul>
+<li>Core PCE: +0.2% m/m (in line; Oct +0.3%) and +3.4% y/y (top of the 3.2–3.4% forecast range; highest since November 2023). Headline: +0.1% m/m and +3.8% y/y (vs 3.7% expected). Personal income +0.3% ($94.3B), nominal PCE +0.4% ($89.2B), real PCE +0.3% ($57.6B), saving rate 4.2%.</li>
+<li>Q3 real GDP third estimate: 4.3% annualized, unchanged from the second estimate (advance 3.4%; Q2 2.2%). Final sales to private domestic purchasers revised down 0.3 pt to 5.5%, real GDI up 0.2 pt to 4.6%, corporate profits +$200.9B, Q3 core PCE price index up 0.1 pt to 2.6%.</li>
+<li>November durable goods orders: −1.6% (−$5.7B to $340.6B), first drop after five monthly increases (forecast −0.6% to −0.8%). Ex-transportation −0.2% (forecast +0.5%), ex-defense −2.1%, nondefense capital goods ex-aircraft −1.5% (forecast +0.7%).</li>
+<li>At 22:44 KST after the release: S&amp;P 500 futures 7,394.0 (+0.14%), Nasdaq 100 futures 27,788.25 (−0.09%), 10-year yield 5.024%, dollar index 106.345, gold $3,615.8 (+0.24%), bitcoin $46,934 (−2.19%). Jan 27 FOMC hike odds 83–85%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>Macro</category>
+      <category>November PCE</category>
+      <category>Q3 GDP</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 23 Dec 2026 22:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-macro-pce-gdp.png" type="image/png" length="1234792"/>
+    </item>
     <item>
       <title>SpaceX to buy $250 billion of Nvidia chips in 2027, a third of projected sales — and Wall Street isn't celebrating yet</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html</link>
@@ -320,33 +344,6 @@
       <dc:language>en</dc:language>
       <pubDate>Sun, 20 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-cover.png" type="image/png" length="458853"/>
-    </item>
-    <item>
-      <title>Gemini Helium, GPT-Live 1.2 and Muse Glimmer 1.5: one day of AI efficiency and real-time video</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html</guid>
-      <description>Google released Gemini Helium at the same $1.50/$7.50 a million tokens as Hydrogen, scoring 55 on the Artificial Analysis index with 40% fewer output tokens. OpenAI made GPT-Live-1.2 full-duplex video the default voice model on paid plans and reported 1.2 billion weekly users in its first Public Benefit Impact Report. Meta launched the 30B local model Muse Glimmer 1.5, and Anthropic shipped a FlashProve update up to 30x faster.</description>
-      <content:encoded><![CDATA[<p>On Dec 18 Google, OpenAI and Meta each released a new model on the same day: Gemini Helium at Hydrogen's price with a 55 score on the AA index, GPT-Live-1.2 with full-duplex video, and the 30B local model Muse Glimmer 1.5. Anthropic also made FlashProve up to 30x faster and updated Claude Code.</p>
-<h3>Key points</h3>
-<ul>
-<li>Gemini Helium: $1.50/$7.50, 1M context, AA Intelligence Index v5.1 55 (Hydrogen 50, Claude Sonnet 5.5 52, GPT-6.1 Terra 47), 40%+ fewer output tokens at default thinking. AutomationBench 52.0%, SWE-sweep 18.9%. Version numbers dropped; live in the Gemini API, AI Studio, Antigravity, Gemini app and Workspace.</li>
-<li>GPT-Live-1.2: full-duplex video and screen sharing on iOS and Android, default for Plus through Enterprise, audio-only Quip for Free and Go. 41 voices in 11 languages, 40 API voices including Korean. OpenAI's first Public Benefit Impact Report: 1.2 billion weekly users, 180 countries, 90%+ free.</li>
-<li>Muse Glimmer 1.5: 30B (about 29.6bn) multimodal, 1M+ context, Apache 2.0; INT4 takes about 22GiB for a 1M KV cache on a 32GB machine. DeepSWE 74.1, AutomationBench 65.0. Microsoft Foundry opened a preview of Muse Wonder, Spark 1.3 and Ember 1.1.</li>
-<li>Anthropic FlashProve 2: 3,680 tokens/s per H100, up to 30x the previous 110. Claude Code 2.1.352 raises subagents to 64 and answers mid-task; Claude Sheets and Whiteboards reached Free. Musk said Grok 4.8 ships next week.</li>
-<li>OpenAI internal study: Codex made 16x more design decisions in November than April, and 43% of researchers said they were unsure what their agent had done.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-19-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Gemini Helium</category>
-      <category>GPT-Live-1.2</category>
-      <category>Muse Glimmer 1.5</category>
-      <category>FlashProve 2</category>
-      <category>Claude Code 2.1.352</category>
-      <category>Grok 4.8</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Sat, 19 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-19-ai-cover.png" type="image/png" length="1029044"/>
     </item>
   </channel>
 </rss>
