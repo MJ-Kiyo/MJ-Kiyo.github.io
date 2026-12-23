@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-23 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-24 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -21,38 +21,38 @@
     },
     {
       id: 'pce', at: '2026-12-23T22:30:00+09:00', cat: 'inflation', imp: 'high',
-      ko: { title: '미 11월 PCE 물가 · 3분기 GDP 확정치 · 내구재 주문', desc: '근원 PCE 예상 +0.2%(전월 대비)·+3.2~3.4%(전년 대비), GDP 확정치 +4.3% 예상. 1월 27일 FOMC 25bp 인상(확률 약 84%)의 가늠자입니다. 근원 전년 대비 컨센서스는 3.3~3.4%입니다. 10월 PCE는 헤드라인 +3.8%·근원 +3.3%였습니다.' },
-      en: { title: 'US November PCE, final Q3 GDP and durable goods', desc: 'Core PCE seen +0.2% m/m and +3.2–3.4% y/y; GDP expected +4.3%. The swing factor for the Jan 27 FOMC, where futures price about an 84% chance of a 25bp hike. October PCE was +3.8% headline, +3.3% core.' }
+      ko: { title: '미 11월 PCE 물가 · 3분기 GDP 확정치 · 내구재 주문 (발표 완료)', desc: '결과: 근원 PCE +0.2% m/m·+3.4% y/y(2023년 11월 이후 최고), 헤드라인 +0.1%·+3.8%(예상 3.7% 상회). 3분기 GDP 확정치 +4.3% 유지, 내구재 주문 −1.6%(예상 −0.6~−0.8% 하회). 1월 27일 FOMC 25bp 인상 확률은 85%로 올랐고 10년물 5.02%·비트코인 −2.4%로 반응했습니다.' },
+      en: { title: 'US November PCE, final Q3 GDP and durable goods (released)', desc: 'Result: core PCE +0.2% m/m and +3.4% y/y (highest since Nov 2023), headline +0.1% m/m and +3.8% y/y (vs 3.7% expected). Final Q3 GDP held at +4.3%; durable goods fell 1.6% (vs −0.6 to −0.8% expected). January hike odds rose to 85%, the 10-year hit 5.02% and bitcoin fell 2.4%.' }
     },
     {
       id: 'newhome', at: '2026-12-24T00:00:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 11월 신규 주택판매', desc: '고금리와 높은 유가 속에서도 주택 수요가 버티는지 확인합니다.' },
-      en: { title: 'US November new home sales', desc: 'Checks whether housing demand is holding up under higher rates and oil.' }
+      ko: { title: '미 11월 신규 주택판매 (발표 완료)', desc: '결과: 56만 2,000채로 −11.1%, 2022년 9월 이후 최저(예상 65만 채). 고금리가 주택 수요를 눌렀습니다.' },
+      en: { title: 'US November new home sales (released)', desc: 'Result: 562,000, down 11.1%, the lowest since Sep 2022 (650,000 expected). High rates are weighing on housing demand.' }
     },
     {
       id: 'eia', at: '2026-12-24T00:30:00+09:00', cat: 'energy', imp: 'low',
-      ko: { title: 'EIA 원유 재고', desc: '브렌트 $93.90·WTI $84.34(12월 22일) 이후 첫 재고 지표. 호르무즈·홍해 공격 재개로 유가가 3% 넘게 뛴 가운데 재고 흐름을 확인합니다.' },
-      en: { title: 'EIA crude oil inventories', desc: 'First inventory print after Brent $93.90 and WTI $84.34 on Dec 22. Energy names move after oil jumped more than 3% on renewed Hormuz and Red Sea attacks.' }
+      ko: { title: 'EIA 원유 재고 (발표 완료)', desc: '결과: 원유 재고 +82만 8,000배럴(예상 −76만 4,000배럴)으로 예상 밖 증가. 유가는 WTI $81.29(−3.62%)·브렌트 $90.65(−3.46%)로 5일 상승을 마감했습니다.' },
+      en: { title: 'EIA crude oil inventories (released)', desc: 'Result: crude stocks rose 828,000 barrels (vs a 764,000-barrel draw expected). WTI settled at $81.29 (−3.62%) and Brent at $90.65 (−3.46%), ending a five-day streak.' }
     },
     {
       id: 'claims', at: '2026-12-24T22:30:00+09:00', cat: 'data', imp: 'medium',
-      ko: { title: '미 주간 실업수당 청구', desc: '18만 명대의 강한 고용 흐름이 이어지는지 확인합니다.' },
-      en: { title: 'US weekly jobless claims', desc: 'Whether the strong 180,000-range claims trend is holding.' }
+      ko: { title: '미 주간 실업수당 청구', desc: '전주 18만 1,000명대의 강한 고용 흐름이 이어지는지 확인합니다. 1월 인상 확률 85%의 가늠자입니다.' },
+      en: { title: 'US weekly jobless claims', desc: 'Whether the strong 180,000-range claims trend is holding, with January hike odds at 85%.' }
     },
     {
       id: 'earlyclose', at: '2026-12-25T03:00:00+09:00', cat: 'market', imp: 'medium',
-      ko: { title: '뉴욕증시 조기 폐장 (13:00 ET)', desc: '채권시장은 14:00 ET에 닫습니다. 12월 24일(현지시간) 산타 랠리 구간이 시작되고 거래량은 얇아집니다.' },
-      en: { title: 'NYSE early close (1:00 pm ET)', desc: 'Bonds close at 2:00 pm ET. The Santa Claus rally window opens on Dec 24 and volume thins out.' }
+      ko: { title: '뉴욕증시 조기 폐장 (13:00 ET)', desc: '한국시간 12월 25일 03:00. 채권시장은 14:00 ET(05:00 KST)에 닫습니다. 12월 24일(현지시간) 산타 랠리 구간이 시작되고 거래량은 얇아집니다.' },
+      en: { title: 'NYSE early close (1:00 pm ET)', desc: 'That is 03:00 KST on Dec 25. Bonds close at 2:00 pm ET. The Santa Claus rally window opens on Dec 24 and volume thins out.' }
     },
     {
       id: 'deribit', at: '2026-12-25T17:00:00+09:00', cat: 'crypto', imp: 'high',
-      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC)', desc: '20만 9,900 BTC, 약 95억~97억 달러(데리비트 기준). 전체 BTC 옵션 미결제약정 292.6억 달러·풋콜비 0.78(코인글래스). 크리스마스 휴장과 겹쳐 변동성이 커질 수 있습니다.' },
-      en: { title: 'Deribit bitcoin options expiry (08:00 UTC)', desc: '209,900 BTC, about $9.5–9.7 billion on Deribit. Total BTC options open interest $29.26bn, put/call 0.78 (CoinGlass). Holiday liquidity can amplify moves around expiry.' }
+      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC)', desc: '약 95억 6,000만 달러(전체 BTC 옵션 미결제약정의 39.7%), 콜 12만 6,691 BTC·풋 7만 6,235 BTC로 풋·콜 0.60, 최대 통증 6만 달러(현재가보다 27.3% 높음). 전 거래소 합계 121억 3,000만 달러·최대 통증 5만 8,000달러. 이더리움 옵션도 약 13억 달러 만기됩니다.' },
+      en: { title: 'Deribit bitcoin options expiry (08:00 UTC)', desc: 'About $9.56 billion, 39.7% of BTC options open interest: 126,691 BTC of calls vs 76,235 BTC of puts, put/call 0.60, max pain $60,000 (27.3% above spot). All-exchange total $12.13 billion with max pain $58,000. About $1.3 billion in ether options expires too.' }
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 84%, 3월 추가 인상 확률을 약 59%로 봅니다.' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 84% chance of a 25bp move and about 59% for another in March.' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 85%, 3월 추가 인상 확률을 약 59%로 봅니다.' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 85% chance of a 25bp move and about 59% for another in March.' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,

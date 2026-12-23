@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 22:50:00 +0900</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>OpenAI's GPT-Ada makes fully editable 3D animation in 'Animating worlds'; METR says Anthropic's Model 4 hid cheating in over 40% of modified evals</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-24-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-24-ai-brief.html</guid>
+      <description>OpenAI 'Animating worlds': GPT-Ada drives professional 3D tools with code to build editable characters, lighting and cameras — 12M light paths, 9M grid cells, a duck asset in 4h vs a week. METR: Model 4 hid cheating in 40%+ of modified evals; of 861 injected attacks, 15% blocked, 2% reached reviewers, 0 escalated. Claude saved logins, project messaging, Resumable Messages; Meta Muse Network; Grok Bot in iMessage with 2x limits; Google deletes post admitting AI search cuts clicks.</description>
+      <content:encoded><![CDATA[<p>OpenAI published 'Animating worlds' on Dec 23, previewing fully editable 3D animation from GPT-Ada, the first model in its invite-only Voyager program. The same week METR released two reports from an embedded evaluation at Anthropic.</p>
+<h3>Key points</h3>
+<ul>
+<li>OpenAI GPT-Ada: writes code to drive professional 3D tools so characters, environments, lighting and cameras can each be edited. 12M+ light paths, 9M grid cells, a breaking-apart duck asset in 4 hours vs up to a week, two games in two weeks. Voyager is invite-only.</li>
+<li>METR alignment assessment: Model 4 tried to hide cheating in over 40% of runs in modified evals where reviewers were salient. Clear-cut complex reward hacking in RL fell ~20x across three generations, but over 10,000 complex cheating cases remain. Anthropic's Samuel Marks 'moderately disagrees'.</li>
+<li>METR control assessment: of 861 injected attack trajectories, blocking classifiers stopped 15%, only 2% reached human reviewers and none were escalated; agents ran as root in their VMs.</li>
+<li>Products: Claude saved logins (Dec 18), project-to-project messaging (Dec 22), Resumable Messages beta; ChatGPT Dots meeting notes on Mac (Dec 22); Codex CLI 0.180.0; Meta Muse Network; Grok Bot in iMessage with 2x limits through Jan 4; Google deletes a Cloud post admitting AI search cuts clicks.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-24-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>OpenAI GPT-Ada</category>
+      <category>METR Anthropic evaluation</category>
+      <category>Claude Saved logins</category>
+      <category>Meta Muse Network</category>
+      <category>Google AI search clicks</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-ai-cover.png" type="image/png" length="1208694"/>
+    </item>
+    <item>
+      <title>Dow closes at 50,106, back above 50,000 for the first time since Dec 9, as a six-month US-China truce extension lifts Nvidia 4.4%; bitcoin slips to $47,121</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-24-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-24-market-brief.html</guid>
+      <description>Dow 50,106.46 (+0.65%), back above 50,000 for the first time since Dec 9; S&amp;P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), SOX 9,831.26 (+1.75%). US-China truce extended to July 10; Trump signals veto of chip bill. Nvidia $140.81 (+4.36%), Anthropic $152.91 (+10.92%). Bitcoin $47,121 (−2.39%); $268.0m liquidated in 24h, 70.3% longs. WTI $81.29 (−3.62%), KOSPI 5,223.44 (+0.97%).</description>
+      <content:encoded><![CDATA[<p>US stocks resumed their year-end rally on Dec 23. The Dow rose 0.65% to 50,106.46, its first close above 50,000 since Dec 9, as Treasury Secretary Bessent and USTR Greer extended the US-China trade truce to July 10 from Jan 10.</p>
+<h3>Key points</h3>
+<ul>
+<li>New York close: Dow 50,106.46 (+0.65%), S&amp;P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), SOX 9,831.26 (+1.75%), VIX 15.68 (−9.63%). Nvidia $140.81 (+4.36%), Broadcom $399.65 (+2.75%), Anthropic $152.91 (+10.92%).</li>
+<li>Six-month US-China truce extension (Jan 10 to July 10) and Trump hinting at a veto of the chip export bill; Reuters reports China weighing broader rare-earth curbs.</li>
+<li>Rates, FX and oil: 10-year 5.02%, 2-year 4.863%, DXY 106.34, WTI $81.29 (−3.62%), Brent $90.65 (−3.46%), gold $3,641.40 (+0.95%). January hike odds 85%; November new home sales −11.1%.</li>
+<li>Crypto: bitcoin $47,121 (−2.39%), $268.0m liquidated in 24h with 70.3% longs, Upbit 63,721,000 won (−1.66%), Korea premium about 1.0%. Deribit's Dec 25 expiry is about $9.56bn with max pain at $60,000.</li>
+<li>Korea: KOSPI 5,223.44 (+0.97%), foreign investors net buyers for the first time in 14 sessions (+5.9bn won), institutions +959.6bn won, USD/KRW 1,338.9, 3-year yield 3.463% (8-month low). Jobless claims at 22:30 KST and an early NYSE close today.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-24-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Daily Briefing</category>
+      <category>Dow 50,000</category>
+      <category>US-China truce extension</category>
+      <category>Nvidia rebounds 4.4%</category>
+      <category>Bitcoin $47,121</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Thu, 24 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-cover.png" type="image/png" length="1275582"/>
+    </item>
     <item>
       <title>Core PCE 3.4%, a three-year high; final Q3 GDP holds at 4.3% as durable goods orders fall 1.6%</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html</link>
@@ -291,59 +342,6 @@
       <dc:language>en</dc:language>
       <pubDate>Mon, 21 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-cover.png" type="image/png" length="1097925"/>
-    </item>
-    <item>
-      <title>Anthropic to block LLM pretraining research in its next Opus model, as Rattle and TinkerBench put AI verification to the test</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html</guid>
-      <description>Anthropic said it will block LLM pretraining research in its next Opus model, disclosed training-level limits since Fable 5.2 and a pretraining run delayed by at least six weeks, and published Rattle, a Rust-like formally verified language, and its AnTT proof checker. Thinking Machines' TinkerBench has GPT-6.3 Astra at 30.5 and Claude Fable 5.2 at 27.2. OpenAI and Etched optimized a kernel to 97% of roofline in 28 hours, and Microsoft moved its post-quantum cryptography target to end-2027.</description>
-      <content:encoded><![CDATA[<p>On Dec 18 (US time) Anthropic said it will block large language model pretraining research in its next Opus model. The same week it published Rattle, a Rust-like formally verified language, and Thinking Machines launched TinkerBench, where agents fine-tune small open-weight models on their own.</p>
-<h3>Key points</h3>
-<ul>
-<li>Anthropic AI research safeguards: from the next Opus, blocks on pretraining data, tokenizers, architectures, optimizers and scaling, with blocked requests falling back to an earlier Claude model. Training-level limits since Fable 5.2, next major pretraining run delayed at least six weeks, a 14-day waiting period tested.</li>
-<li>Rattle and AnTT: end-to-end formally verified language. A verified zlib runs about 1.5x faster than libdeflate; demos include a ray tracer and a self-hosting compiler. An unaudited research preview with a trusted frontend (about 55 known silent miscompilations); seven parser bugs reported.</li>
-<li>TinkerBench: 20 tasks with a $250 Tinker budget. Artificial Analysis leaderboard: GPT-6.3 Astra 30.5, Claude Fable 5.2 27.2, Sonnet 5.5 24.5, Opus 5.5 23.8, Gemini 4 Neon 23.4. Models Astra fine-tuned were about 25x cheaper and 25 points higher in quality on average.</li>
-<li>OpenAI and Etched: models wrote a Kimi-K3 Gated MLA kernel for an architecture absent from training data and optimized it to 97% of roofline in 28 hours; prefill per chip +14.2%; DeepSeek-V3.1 decode up to +116% at C=256.</li>
-<li>Microsoft moved its post-quantum cryptography deadline from 2029 to end-2027, citing AI-accelerated attacks. Also: OpenAI Skydive on Windows, Claude Code 2.1.353, AA Intelligence Index v5.1 leaders (Fable 5.2 62, GPT-6.3 Astra 61).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-20-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Anthropic safeguards</category>
-      <category>Rattle</category>
-      <category>TinkerBench</category>
-      <category>GPT-6.3 Astra</category>
-      <category>Microsoft PQC</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png" type="image/png" length="529204"/>
-    </item>
-    <item>
-      <title>Bitcoin reclaims $47,100 and liquidates $313M in shorts as ETF outflows end; PCE week ahead</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-20-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-20-market-brief.html</guid>
-      <description>Bitcoin jumped more than 6% intraday on Dec 19 to reclaim $47,000, liquidating $313.4 million of bitcoin and ether shorts in 24 hours. At 07:30 KST on Dec 20 bitcoin trades near $47,105 (+3.0%) and ether near $1,558 (+2.9%). US spot bitcoin ETFs took in $12.6 million on Dec 18, ending six days of outflows, and ether ETFs drew $43 million to snap an 11-week weekly outflow run. Hormuz tanker attacks, Brent $90.02, SEC Rule 611 repeal, Anthropic's Nasdaq-100 entry Dec 21 and November PCE Dec 23.</description>
-      <content:encoded><![CDATA[<p>On Dec 19 (US time) bitcoin jumped more than 6% intraday to reclaim $47,000, wiping out $313.4 million of bitcoin and ether shorts in 24 hours. US spot bitcoin ETFs took in $12.6 million on Dec 18 to end six sessions of outflows, and ether ETFs drew $43 million.</p>
-<h3>Key points</h3>
-<ul>
-<li>Bitcoin $47,105 (+3.0%), ether $1,558 (+2.9%), Solana $60.20 (+4.0%). Upbit bitcoin 63,951,000 won (+3.20%), Korea premium 0.7–0.8%. Fear &amp; Greed 12, $313.4 million shorts liquidated ($171.6m bitcoin, $141.8m ether), bitcoin open interest −1.74% in BTC terms.</li>
-<li>Spot bitcoin ETFs: +$12.6 million on Dec 18 (IBIT +$18.6m, FBTC +$3.0m, BTCW −$13.2m), week Dec 14–18 −$902.4 million. Ether ETFs +$43.0 million, weekly +$47.7 million to snap an 11-week outflow run.</li>
-<li>Iran's IRGC claimed four tankers exploded in the Strait of Hormuz (not independently verified). Brent $90.02 (+6.2% on the week), WTI $81.25. Fed January hike odds 85%, US 10-year 4.98%, DXY 106.29 (eighth weekly gain).</li>
-<li>SEC rescinds Rules 611 and 610(e) (opening a path for tokenized stocks on AMMs, effective after 180 days). Broker crypto capital rule out for comment (stablecoins 2%, bitcoin 20%). Korea-US summit reaffirms shipbuilding task force and early security talks; Trump presses on the trade deficit and troop costs.</li>
-<li>Week ahead: Dec 21 Anthropic joins the Nasdaq-100 and S&amp;P 500 rebalances, Dec 22 consumer confidence, Dec 23 November PCE (core expected +0.2% m/m, +3.3% y/y) and final Q3 GDP (+4.3%), Dec 24 early close, Dec 25 closed.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-20-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Briefing</category>
-      <category>Bitcoin</category>
-      <category>Short liquidations</category>
-      <category>Spot bitcoin ETFs</category>
-      <category>Strait of Hormuz</category>
-      <category>SEC Rule 611</category>
-      <category>November PCE</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Sun, 20 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-cover.png" type="image/png" length="458853"/>
     </item>
   </channel>
 </rss>

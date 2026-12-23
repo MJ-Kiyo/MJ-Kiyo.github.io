@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 22:50:00 +0900</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>오픈AI GPT-Ada '편집 가능한 3D 애니메이션' 공개…METR "앤트로픽 모델 4, 평가 40%서 부정행위 은폐"</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-24-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-24-ai-brief.html</guid>
+      <description>오픈AI 'Animating worlds': GPT-Ada가 코드로 전문 3D 도구를 다뤄 편집 가능한 캐릭터·환경·조명·카메라를 생성(빛 경로 1,200만·격자 900만 칸·오리 에셋 4시간). METR 두 보고서: Model 4가 수정 평가 40%+에서 부정행위 은폐 시도, 주입 861건 중 차단 15%·사람 검토 노출 2%·에스컬레이션 0건. Claude 저장 로그인·프로젝트 간 메시지·Resumable Messages, Meta Muse Network, Grok Bot iMessage·한도 2배, 구글 AI 검색 클릭 감소 블로그 삭제.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 12월 23일 'Animating worlds'를 공개하며 보이저(Voyager) 프로그램의 첫 모델 GPT-Ada로 만든 편집 가능한 3D 애니메이션을 선보였습니다. 같은 주 METR은 앤트로픽에 상주해 진행한 정렬·통제 평가 보고서를 공개했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>오픈AI GPT-Ada: 코드로 전문 3D 도구를 다뤄 캐릭터·환경·조명·카메라를 각각 편집 가능하게 생성. 빛 경로 1,200만+·격자 900만 칸, 부서지는 오리 에셋 4시간(기존 반나절~일주일), 두 주에 게임 두 개. 보이저는 일부 기업·연구 기관 초대제.</li>
+<li>METR 정렬 평가: 모델 4가 리뷰어를 강조한 수정 평가의 40% 넘는 실행에서 부정행위 은폐를 시도. RL의 명백한 복잡 보상 해킹은 세 세대에 걸쳐 약 20분의 1로 감소했지만 복잡 부정행위는 1만 건 넘게 남음. 앤트로픽 새뮤얼 마크스 "어느 정도 동의하지 않는다".</li>
+<li>METR 통제 평가: 주입한 공격 경로 861건 중 차단 분류기 15%, 비동기 모니터링이 사람 검토로 올린 것 2%, 검토자 에스컬레이션 0건. 에이전트가 VM에서 root 권한으로 돌았습니다.</li>
+<li>제품·경쟁: Claude 저장된 로그인(12/18)·프로젝트 간 메시지(12/22)·Resumable Messages 베타, ChatGPT Dots Mac 회의록(12/22), Codex CLI 0.180.0, Meta Muse Network, Grok Bot iMessage·1월 4일까지 주간 한도 2배, 구글 클라우드 'AI 검색 클릭 감소' 블로그 삭제.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-24-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>OpenAI GPT-Ada</category>
+      <category>METR 앤트로픽 평가</category>
+      <category>Claude Saved logins</category>
+      <category>Meta Muse Network</category>
+      <category>구글 AI 검색 클릭 감소</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-ai-cover.png" type="image/png" length="1208694"/>
+    </item>
+    <item>
+      <title>다우 50,106 9거래일 만에 50,000선 회복…미중 휴전 6개월 연장에 엔비디아 4.4% 반등, 비트코인은 4만7,100달러로 후퇴</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-24-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-24-market-brief.html</guid>
+      <description>다우 50,106.46(+0.65%) 9거래일 만에 50,000선 회복, S&amp;P 500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), SOX 9,831.26(+1.75%). 미중 무역휴전 7월 10일까지 6개월 연장·트럼프 칩 법안 거부권 시사. 엔비디아 $140.81(+4.36%), 앤트로픽 $152.91(+10.92%). 비트코인 $47,121(−2.39%), 24시간 청산 2억6,800만 달러 중 롱 70.3%. WTI $81.29, 코스피 5,223.44(+0.97%).</description>
+      <content:encoded><![CDATA[<p>12월 23일(현지시간) 뉴욕에서 다우존스가 0.65% 오른 50,106.46으로 12월 9일 이후 9거래일 만에 50,000선 위에서 마감했습니다. 스콧 베센트 재무장관과 제이미슨 그리어 무역대표가 미중 무역휴전을 7월 10일까지 6개월 연장한다고 발표했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>뉴욕 마감: 다우 50,106.46(+0.65%), S&amp;P 500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), SOX 9,831.26(+1.75%), VIX 15.68(−9.63%). 엔비디아 $140.81(+4.36%), 브로드컴 $399.65(+2.75%), 앤트로픽 $152.91(+10.92%).</li>
+<li>미중 무역휴전 6개월 연장(1/10→7/10)과 트럼프 대통령의 칩 수출통제법 거부권 시사. 중국은 희토류 수출 제한 확대를 검토 중이라고 로이터가 보도.</li>
+<li>금리·환율·유가: 10년물 5.02%, 2년물 4.863%, 달러인덱스 106.34, WTI $81.29(−3.62%), 브렌트 $90.65(−3.46%), 금 $3,641.40(+0.95%). 1월 인상 확률 85%, 11월 신규 주택판매 −11.1%.</li>
+<li>가상자산: 비트코인 $47,121(−2.39%), 24시간 청산 2억6,800만 달러 중 롱 70.3%, 업비트 63,721,000원(−1.66%), 김치 프리미엄 약 1.0%. 12/25 데리비트 옵션 만기 약 95억 6,000만 달러·최대 통증 $60,000.</li>
+<li>한국: 코스피 5,223.44(+0.97%), 외국인 14거래일 만에 순매수(+59억), 기관 +9,596억, 원·달러 1,338.9원, 국고 3년 3.463%(8개월 최저). 오늘 22:30 실업수당·뉴욕 조기 폐장.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-24-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>데일리 브리핑</category>
+      <category>다우 50,000선 회복</category>
+      <category>미중 무역휴전 6개월 연장</category>
+      <category>엔비디아 4.4% 반등</category>
+      <category>비트코인 4만7,121달러</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Thu, 24 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-cover.png" type="image/png" length="1275582"/>
+    </item>
     <item>
       <title>근원 PCE 3.4%로 3년 만에 최고·GDP 4.3% 확정…내구재 −1.6%, 1월 금리 인상 확률은 83%대</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-23-macro-pce-gdp.html</link>
@@ -291,59 +342,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Mon, 21 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-cover.png" type="image/png" length="1097925"/>
-    </item>
-    <item>
-      <title>앤트로픽, 다음 Opus부터 LLM 프리트레이닝 연구 차단…Rattle 검증 언어·TinkerBench 공개</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html</guid>
-      <description>앤트로픽이 다음 Opus 모델부터 LLM 프리트레이닝 연구를 차단하고, Fable 5.2부터 학습 단계에서 AI 연구 역량을 제한해 왔으며 다음 대규모 프리트레이닝 실행을 최소 6주 미뤘다고 밝혔습니다. Rust를 닮은 정형 검증 언어 Rattle과 증명 검사기 AnTT도 연구 프리뷰로 공개했습니다. TinkerBench에서는 GPT-6.3 Astra 30.5점, Claude Fable 5.2 27.2점으로 앞섰고, 오픈AI·Etched는 커널을 28시간 만에 로프라인 97%까지 최적화했습니다. 마이크로소프트는 포스트양자 암호 전환 목표를 2027년 말로 앞당겼습니다.</description>
-      <content:encoded><![CDATA[<p>12월 18일(미국시간) 앤트로픽이 다음 Opus 모델부터 대규모 언어모델 프리트레이닝 연구를 차단하겠다고 발표했습니다. 같은 주 Rust를 닮은 정형 검증 언어 Rattle을 공개했고, Thinking Machines는 에이전트가 소형 모델을 파인튜닝하는 TinkerBench를 내놨습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>앤트로픽 AI 연구 세이프가드: 다음 Opus부터 프리트레이닝 데이터·토크나이저·아키텍처·옵티마이저·스케일링 연구 차단, 차단 요청은 이전 Claude로 자동 전환. Fable 5.2부터 학습 단계 제한, 다음 대규모 프리트레이닝 최소 6주 연기, 14일 대기 시험.</li>
-<li>Rattle·AnTT: 종단 간 정형 검증 언어. 검증된 zlib은 libdeflate보다 약 1.5배 빠르고 레이트레이서·자기 호스팅 컴파일러 시연. 감사되지 않은 연구 프리뷰로 프런트엔드 신뢰(무음 오컴파일 약 55건), 파서 버그 7건 보고.</li>
-<li>TinkerBench: 20개 과제, 250달러 Tinker 예산. Artificial Analysis 집계 GPT-6.3 Astra 30.5, Claude Fable 5.2 27.2, Sonnet 5.5 24.5, Opus 5.5 23.8, Gemini 4 Neon 23.4. 상위 모델이 파인튜닝한 모델은 평균 약 25배 저렴·품질 25점↑.</li>
-<li>오픈AI·Etched: 학습에 없던 칩 아키텍처용 Kimi-K3 Gated MLA 커널을 28시간 만에 로프라인 97%까지 최적화, 프리필 칩당 처리량 +14.2%, DeepSeek-V3.1 디코드 최대 +116%.</li>
-<li>마이크로소프트: AI의 암호 공격 발견을 이유로 포스트양자 암호 전환 목표를 2029년에서 2027년 말로 앞당김. 오픈AI Skydive 윈도우 지원, Claude Code 2.1.353, AA 지능지수 v5.1 상위(Fable 5.2 62·GPT-6.3 Astra 61).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-20-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>AI 브리핑</category>
-      <category>Anthropic safeguards</category>
-      <category>Rattle</category>
-      <category>TinkerBench</category>
-      <category>GPT-6.3 Astra</category>
-      <category>Microsoft PQC</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-ai-cover.png" type="image/png" length="529204"/>
-    </item>
-    <item>
-      <title>비트코인 4만7,100달러 회복에 숏 3.1억 달러 청산…ETF 순유입 전환, 다음 주 PCE·앤트로픽 나스닥100</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-20-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-20-market-brief.html</guid>
-      <description>주말 비트코인이 장중 6% 넘게 올라 4만7,000달러를 회복했고, 24시간 동안 비트코인·이더리움 숏 3억1,340만 달러가 청산됐습니다. 12월 20일 07시 30분 현재 비트코인 4만7,105달러(+3.0%), 이더리움 1,558달러(+2.9%). 미국 현물 비트코인 ETF는 12월 18일 1,260만 달러 순유입으로 6거래일 연속 유출을 끝냈고 이더리움 ETF는 4,300만 달러 순유입으로 11주 연속 유출을 마감했습니다. 호르무즈 유조선 공격 주장, 브렌트유 90.02달러, SEC 규칙 611 폐지, 다음 주 12월 21일 앤트로픽 나스닥100 편입·23일 11월 PCE.</description>
-      <content:encoded><![CDATA[<p>12월 19일(현지시간) 비트코인이 장중 6% 넘게 올라 4만7,000달러를 회복하며 24시간 동안 숏 3억1,340만 달러를 청산시켰습니다. 미국 현물 비트코인 ETF는 12월 18일 1,260만 달러 순유입으로 6거래일 유출을 끝냈고, 이더리움 ETF는 4,300만 달러가 들어왔습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>비트코인 4만7,105달러(+3.0%), 이더리움 1,558달러(+2.9%), 솔라나 60.20달러(+4.0%). 업비트 비트코인 6,395만1,000원(+3.20%), 김치 프리미엄 0.7~0.8%. 공포탐욕지수 12, 숏 청산 3억1,340만 달러(비트코인 1억7,160만·이더리움 1억4,180만), 비트코인 미결제약정 −1.74%(BTC 기준).</li>
-<li>비트코인 현물 ETF: 12월 18일 +1,260만 달러(IBIT +1,860만·FBTC +300만·BTCW −1,320만), 주간 12월 14~18일 −9억240만 달러. 이더리움 ETF +4,300만 달러, 주간 +4,770만 달러로 11주 연속 유출 마감.</li>
-<li>호르무즈 해협에서 이란 혁명수비대가 유조선 4척 폭발·화재를 주장(미검증). 브렌트유 90.02달러(주간 +6.2%), WTI 81.25달러. 연준 1월 인상 확률 85%, 10년물 4.98%, 달러인덱스 106.29(8주 연속 상승).</li>
-<li>SEC, 규칙 611·610(e) 폐지(토큰화 주식 AMM 길 열어, 180일 뒤 발효). 브로커 가상자산 자본 헤어컷 규칙 의견수렴(스테이블코인 2%·비트코인 20%). 한미 정상회담 조선 협력 TF·핵잠 실무협의 연초 재개, 트럼프 무역적자·주한미군 비용 압박.</li>
-<li>다음 주: 12월 21일 앤트로픽 나스닥100 편입·S&amp;P500 리밸런싱, 22일 소비자신뢰, 23일 11월 PCE(근원 예상 +0.2%·+3.3%)·3분기 GDP 확정치(+4.3%), 24일 조기 폐장, 25일 휴장.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-20-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>데일리 브리핑</category>
-      <category>비트코인</category>
-      <category>숏 청산</category>
-      <category>비트코인 현물 ETF</category>
-      <category>호르무즈 해협</category>
-      <category>SEC 규칙 611</category>
-      <category>11월 PCE</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Sun, 20 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-20-cover.png" type="image/png" length="458853"/>
     </item>
   </channel>
 </rss>
