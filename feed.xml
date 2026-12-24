@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:10:00 +0900</lastBuildDate>
     <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>비트코인 급등 이유: 5.25% 오른 6,692만 원…크리스마스 이브 4만9,874달러 숏 스퀴즈</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-25-flash-btc.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-25-flash-btc.html</guid>
+      <description>크리스마스 이브 얇은 유동성 속 1시간 숏 청산 약 9,000만 달러. 비트코인 장중 4만9,873.86달러(12월 10일 이후 최고, +5.8~5.9%), 바이낸스 4만9,994달러. 미중 무역휴전 6개월 연장(2027년 7월 10일)·뉴욕 증시 반등·유가 하락·앤트로픽 양자내성 연구·현물 ETF 순유입(+1,980만 달러). 업비트 6,692만7,000원(+5.25%). 25일 17시 데리비트 약 100억 달러 옵션 만기.</description>
+      <content:encoded><![CDATA[<p>12월 24일(미 동부시간) 비트코인은 크리스마스 이브 얇은 거래량 속에 5만 달러 코앞까지 올랐습니다. 코인베이스 기준 장중 고점은 4만9,873.86달러로 12월 10일 이후 가장 높았고, 5만 달러를 눈앞에 두자 1시간 만에 약 9,000만 달러의 숏 포지션이 강제 청산됐습니다. 상승분의 절반은 뉴욕 개장(오전 9시 30분 ET) 뒤 두 시간 안에 나왔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>비트코인 코인베이스 장중 고점 4만9,873.86달러(10:00~10:15 ET, 12월 10일 이후 최고), 시가 4만7,003달러 대비 5.8~5.9% 상승. 바이낸스 BTC/USDT 장중 4만9,994달러. 업비트 KRW-BTC 6,692만7,000원(+5.25%, 12월 25일 01:35:09 KST). ETH 1,575.59달러(+5.35%), XRP 0.8131달러(+7.37%), SOL 61.15달러(+4.53%).</li>
+<li>직접 촉매는 얇은 유동성 속 숏 스퀴즈. 1시간 만에 약 9,000만 달러 숏 청산(코인글래스, 파인와이어 인용), 24시간 비트코인 청산 1억4,396만 달러 중 숏 1억2,599만 달러(87.5%). 코인베이스 24시간 거래량 1만3,300 BTC로 30일 평균(1만9,400 BTC) 대비 약 31% 적음.</li>
+<li>배경: 미중 무역휴전 6개월 연장(2027년 7월 10일까지), 뉴욕 증시 반등(다우 +0.6%·S&amp;P 500 +0.6%·나스닥 +0.7%, 스트래티지 +6.9%·코인베이스 +4.1%), 유가 하락(브렌트 −3.46%, 트럼프의 이란 즉각 공격 계획 부인), 앤트로픽 양자내성 연구가 남긴 안도감, 현물 ETF 순유입 전환(12월 23일 +1,980만 달러, 12월 누적 약 −19억8,000만 달러). 다음 체크포인트는 25일 17시 데리비트 약 100억 달러 옵션 만기(최대 통증 6만 달러), 1월 FOMC(인상 확률 83~85%).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-25-flash-btc.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>비트코인</category>
+      <category>숏 스퀴즈</category>
+      <category>미중 무역휴전</category>
+      <category>옵션 만기</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 25 Dec 2026 02:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-flash-btc.png" type="image/png" length="1421070"/>
+    </item>
     <item>
       <title>오픈AI GPT-Ada '편집 가능한 3D 애니메이션' 공개…METR "앤트로픽 모델 4, 평가 40%서 부정행위 은폐"</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-24-ai-brief.html</link>

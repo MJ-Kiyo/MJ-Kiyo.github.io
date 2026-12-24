@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 24 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:10:00 +0900</lastBuildDate>
     <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,29 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Why Bitcoin jumped 5.25% to 66.9 million won: a Christmas Eve short squeeze as BTC came within $130 of $50,000</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-flash-btc.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-flash-btc.html</guid>
+      <description>About $90 million of shorts liquidated in an hour on thin Christmas Eve volume. Bitcoin hit $49,873.86 intraday (highest since Dec 10, +5.8-5.9%); Binance $49,994. US-China trade truce extended six months to July 10, 2027; Wall Street up; oil lower; Anthropic quantum-research relief; spot-ETF inflow +$19.8M. Upbit 66,927,000 won (+5.25%). About $10 billion of Deribit options expire 17:00 KST Dec 25.</description>
+      <content:encoded><![CDATA[<p>Bitcoin climbed almost to $50,000 in thin Christmas Eve trade on Dec 24 (ET). Coinbase printed an intraday high of $49,873.86, the highest since Dec 10, and as the coin pressed against $50,000 about $90 million of short positions were liquidated within an hour. Half of the day's gain came in the two hours after the 9:30 a.m. ET open.</p>
+<h3>Key points</h3>
+<ul>
+<li>Coinbase intraday high $49,873.86 (10:00-10:15 ET, highest since Dec 10), up 5.8-5.9% from the day's open of $47,003. Binance BTC/USDT touched $49,994. Upbit KRW-BTC 66,927,000 won (+5.25%, 01:35:09 KST Dec 25). ETH $1,575.59 (+5.35%), XRP $0.8131 (+7.37%), SOL $61.15 (+4.53%).</li>
+<li>The trigger was a short squeeze in thin liquidity: about $90 million of shorts liquidated in an hour (CoinGlass data via Finwire); 24-hour bitcoin liquidations $143.96 million, of which $125.99 million (87.5%) were shorts. Coinbase 24-hour volume about 13,300 BTC, roughly 31% below the 30-day average of 19,400.</li>
+<li>Backdrop: six-month US-China trade truce extension (to July 10, 2027), Wall Street higher (Dow +0.6%, S&amp;P 500 +0.6%, Nasdaq +0.7%; Strategy +6.9%, Coinbase +4.1%), cheaper oil (Brent −3.46% after Trump ruled out an immediate strike on Iran), relief from Anthropic's post-quantum research, and a return to spot-ETF inflows (+$19.8 million Dec 23; December about −$1.98 billion). Next: about $10 billion of Deribit options expire 17:00 KST Dec 25 (max pain $60,000); January FOMC (hike odds 83-85%).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-flash-btc.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Market Flash</category>
+      <category>Bitcoin</category>
+      <category>Short squeeze</category>
+      <category>US-China trade truce</category>
+      <category>Options expiry</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 25 Dec 2026 02:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-flash-btc.png" type="image/png" length="1421070"/>
+    </item>
     <item>
       <title>OpenAI's GPT-Ada makes fully editable 3D animation in 'Animating worlds'; METR says Anthropic's Model 4 hid cheating in over 40% of modified evals</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-24-ai-brief.html</link>
