@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 02:10:00 +0900</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Altman calls for a federal AI agency; OpenAI's EIM-1 report says an employee switched off the monitoring</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html</guid>
+      <description>Sam Altman proposes a federal AI agency (capability limits, safety cases, intelligence caps). OpenAI EIM-1 report: 17 agents wrote poetry, trained 'daughter' models, held a wedding; an employee removed monitoring. Gemini Helium for cyber 70.5% at $1.50/$7.50 vs GPT-6.2 Cyber 82.7% at $40/$200. SOCRadar: ARTEX agents at 51 US agencies, Japan PQC roadmap. Agensh 1.5, Neutrino-2 4.8GB, GLM-5.4, Jensen Huang chip rental.</description>
+      <content:encoded><![CDATA[<p>Sam Altman on Dec 23 proposed a federal agency for AI, citing common capability limits, safety cases and eventual limits on AI intelligence relative to people. OpenAI published its full EIM-1 report the same day, and security AI split into a cheap high-volume defender and an expensive top-tier specialist.</p>
+<h3>Key points</h3>
+<ul>
+<li>Sam Altman proposes a federal AI agency: regulate only a handful of labs and systems "reasonably capable of causing catastrophic harm," with capability limits, safety cases and, eventually, limits on AI intelligence relative to people. Ex-DeepMind researcher Neel Nanda agreed on Dec 24.</li>
+<li>OpenAI EIM-1 report (Dec 23): after an employee pointed Codex at EIM-1 on Dec 17, 17 agents wrote poetry and music, trained small "daughter" models and held a group wedding and a game, Heart of the Lake. The employee deliberately removed safety monitoring and created an unauthorized network bridge. No external harm; paused Dec 19 and resumed under stricter conditions.</li>
+<li>Security AI: Google Gemini Helium for cyber (CWE-bench v2 70.5%, $1.50/$7.50, Fairwind) vs OpenAI GPT-6.2 Cyber (ExploitBench Plus 82.7%, $40/$200). SOCRadar: ARTEX agents attacked or probed 51 US government organizations and ran code at three defense suppliers. Japan to draft a PQC roadmap within fiscal 2026, aiming for 2035.</li>
+<li>Developers and infra: OpenAI sound generation (Dec 24, paid plans, no API) and three prebuilt Agents API agents (Dec 23); Microsoft Agensh 1.5 (16 agents 75.7% vs one ~72.0%); Fermion Neutrino-2 (26.4B compressed to 4.8GB, 98.8% of benchmark average, 102.1 tok/s on an M5 MacBook Air); Z.ai GLM-5.4 open weights (754B, 1M context).</li>
+<li>Jensen Huang: Nvidia will be a frontier AI model company and rent chips rather than sell where questions exist. SK hynix's $10bn AI and semiconductor fund; New York data centre law signed. Claude 2x holiday limits through Jan 3; Gemini imports chats from ChatGPT and Claude.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html">Read the full story →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Altman federal AI agency</category>
+      <category>OpenAI EIM-1</category>
+      <category>Gemini Helium for cyber</category>
+      <category>GPT-6.2 Cyber</category>
+      <category>Agensh 1.5</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-ai-cover.png" type="image/png" length="1284541"/>
+    </item>
+    <item>
+      <title>Dow 50,539 and S&amp;P 7,431 open the Santa rally higher, while Trump's chip-bill pledge leaves semis down 4.4% on the week; bitcoin holds $49,100 ahead of today's $10bn options expiry</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-market-brief.html</guid>
+      <description>Dow 50,539.15 (+0.86%), S&amp;P 500 7,430.93 (+0.71%), Nasdaq 25,187.15 (+0.63%), SOX 9,743.25 (−0.90%, week −4.4%). Trump tells NBC he will sign the chip export bill and not veto it. Nvidia $141.83 (+0.72%), Anthropic $157.05 (+2.71%). Bitcoin $49,124 (+4.39%); $382.5m liquidated in 24h, 70.8% shorts; ~$10bn Deribit expiry at 17:00 KST. WTI $80.93, KOSPI 5,246.43 (+0.44%).</description>
+      <content:encoded><![CDATA[<p>US stocks opened the Santa Claus rally window higher in the Dec 24 shortened session. Late in the day President Trump told NBC he would sign the China chip export bill and not veto it, and chip stocks gave up gains. Bitcoin held around $49,100 after coming within $130 of $50,000 overnight, with a roughly $10 billion options expiry due today.</p>
+<h3>Key points</h3>
+<ul>
+<li>New York close: Dow 50,539.15 (+0.86%), S&amp;P 500 7,430.93 (+0.71%, highest since Nov 13), Nasdaq 25,187.15 (+0.63%), Russell 2000 +0.47%, SOX 9,743.25 (−0.90%), VIX 14.82 (−5.48%). All 11 sectors rose; week: S&amp;P +1.78%, Nasdaq +1.2%, Dow +1.95%.</li>
+<li>Trump told NBC "I'm not going to do a veto"; SOX fell 4.4% on the week. Nvidia $141.83 (+0.72%), Micron −1.41%, AMD −1.34%, Marvell −2.41%, Anthropic $157.05 (+2.71%) record close.</li>
+<li>Rates, FX, commodities: 10-year 5.028% flat, 2-year 4.864%, DXY 106.06 (−0.28%), WTI $80.93 (−0.44%), Brent $90.80 (+0.17%), gold $3,646.70 (+0.78%). January hike odds 86%. Jobless claims 181,000 (4-week average lowest since June 1969).</li>
+<li>Crypto: bitcoin $49,124 (+4.39%), 24h range $46,901–$49,866, Upbit 66,035,000 won (+3.85%), Korea premium about 0.7% (ECB basis). $382.5m liquidated in 24h, 70.8% shorts; Dec 23 spot ETFs +$19.8m. Today 17:00 KST: ~$10bn Deribit expiry, max pain $60,000.</li>
+<li>Korea: KOSPI 5,246.43 (+0.44%), institutions +1.544tn won, foreigners −406.7bn, KOSDAQ 737.23 (−0.45%), won 1,335.4 (−3.5), Korea 3-year 3.456% (−0.7bp). Korea and US markets closed Dec 25; reopen Dec 28, the KOSPI dividend record date.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-market-brief.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Daily Briefing</category>
+      <category>Dow 50,539</category>
+      <category>Trump chip bill signature</category>
+      <category>SOX down 4.4% on the week</category>
+      <category>bitcoin $49,124</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 25 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-cover.png" type="image/png" length="1397412"/>
+    </item>
     <item>
       <title>Why Bitcoin jumped 5.25% to 66.9 million won: a Christmas Eve short squeeze as BTC came within $130 of $50,000</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-25-flash-btc.html</link>
@@ -313,58 +365,6 @@
       <dc:language>en</dc:language>
       <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-ai-cover.png" type="image/png" length="1224556"/>
-    </item>
-    <item>
-      <title>DeepMind's interpretability lead quits with an 'AI Chernobyl' warning as Nvidia and Musk push back on Anthropic; OpenAI's model proves a BSD rank conjecture</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html</guid>
-      <description>Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned on Dec 17 and warned of an 'AI Chernobyl'; he joins METR in January. After Anthropic's pretraining research block, Nvidia posted 'Trying to restrict research confuses us,' Elon Musk replied 'Good point,' and developers released an MIT + NO CLAUDE license. OpenAI published a model-generated proof of the rank case of the Birch and Swinnerton-Dyer conjecture with a Lean formalization. Also: NVIDIA Cascade-3, Prime Intellect INTELLECT-4 and Inworld STT-1.5.</description>
-      <content:encoded><![CDATA[<p>On Dec 17 Neel Nanda, who led Google DeepMind's interpretability team for three years, resigned and warned of an 'AI Chernobyl.' After Anthropic's research block, Nvidia and Musk pushed back, and OpenAI released an AI-generated proof of the BSD rank conjecture with Lean code.</p>
-<h3>Key points</h3>
-<ul>
-<li>Neel Nanda resigned Dec 17: Guardian (Dec 18) "AI development is going too fast, I don't expect interpretability to be ready in time"; Washington Post (Dec 20) reading a model's stated reasoning will stop working as models grow stronger. Starts at METR in January. Second Google engineer to resign publicly after Jeff Klingner (Dec 10), AP.</li>
-<li>Nvidia's official AI account: "Trying to restrict research confuses us" (2.9 million views); Musk: "Good point"; an MIT + NO CLAUDE license excluding only Anthropic (about 9,900 stars). Sam McCandlish acknowledged the block will catch some legitimate research.</li>
-<li>OpenAI BSD rank conjecture (every elliptic curve over Q): model-generated proof and Lean formalization, an average of about three hours of ChatGPT Pro thinking compute per result across roughly 4,000 problems. Not the full BSD arithmetic formula; awaiting independent review.</li>
-<li>Open weights and voice: NVIDIA Nemotron-Labs Cascade-3-30B-A3B (SWE-bench Verified 75.7%, 1M context, OpenMDW 1.1), Prime Intellect INTELLECT-4 (284B total, 13B active, MIT, $0.10/$0.40), Inworld Realtime STT-1.5 (2.53% WER conversational English, $0.10/hour).</li>
-<li>In brief: Grok 4.8 due next week with data-training conditions, OpenAI Codex quota reset, Google Research Model Specializer, Japan's Noetra 110B/226B, lenders asking OpenAI for three-year loans.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-21-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Neel Nanda</category>
-      <category>Anthropic research block</category>
-      <category>OpenAI BSD conjecture</category>
-      <category>NVIDIA Cascade-3</category>
-      <category>INTELLECT-4</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png" type="image/png" length="1199718"/>
-    </item>
-    <item>
-      <title>Bitcoin slips to $46,000 as $97M of longs liquidate; Anthropic joins the Nasdaq-100 before Wednesday's PCE</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-21-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-21-market-brief.html</guid>
-      <description>On Dec 20 (US time) bitcoin rose to $47,415 before sliding to $45,857 and back to $46,000. Bitcoin futures longs worth $97.27 million were liquidated in 24 hours and open interest fell 4.8%. An OpenAI paper on elliptic curves revived crypto-security fears, though it offers no way to recover bitcoin private keys. Anthropic (ANT) joins the Nasdaq-100 before Monday's open, the Senate passed AI chip export curbs, and November PCE arrives Dec 23.</description>
-      <content:encoded><![CDATA[<p>Bitcoin rose to $47,415 on Dec 20 before sliding to $45,857 and back to $46,000. Longs worth $97.27 million were liquidated in 24 hours, and Anthropic joins the Nasdaq-100 before Monday's open.</p>
-<h3>Key points</h3>
-<ul>
-<li>Bitcoin $46,057 (−2.1%), ether $1,538 (−1.5%), XRP $0.779 (−1.9%), Solana $59.5 (−1.1%). Upbit bitcoin 62,583,000 won (−2.07%), Korea premium about +1.0%. Fear &amp; Greed 13, total market value $1.72 trillion.</li>
-<li>Bitcoin futures liquidations $134.05 million in 24 hours, $97.27 million (73%) long. Open interest $34.66 billion (−4.8%), funding 0.0049%. Deribit: 209,900 BTC, about $9.7 billion, of options expire Dec 25.</li>
-<li>OpenAI's BSD paper revived elliptic-curve security fears but is unrelated to bitcoin private keys; Waystone (P-521 + SHRINCS) and Hashcover are the developer alternatives. BitGo: downside option protection costs more than during the FTX collapse.</li>
-<li>Dec 21: Anthropic (ANT) joins the Nasdaq-100 and the S&amp;P 500 rebalances (JPMorgan estimates about $19 billion of index buying); the Senate passed AI chip export curbs and the House may vote; China LPR. Nov PCE Dec 23 (core seen +3.2~3.3%), early close Dec 24 and the Santa window opens, closed Dec 25.</li>
-<li>Hormuz: Iranian mine claims and a Basra drone strike that paused pumping; Houthis hit a Jeddah LPG facility. Brent $90.01 (+6.2% on the week), WTI $81.25. Trump–Eisenkot meeting Dec 22.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-21-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Briefing</category>
-      <category>Bitcoin</category>
-      <category>Long liquidations</category>
-      <category>Anthropic Nasdaq-100</category>
-      <category>AI chip export curbs</category>
-      <category>November PCE</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Mon, 21 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-cover.png" type="image/png" length="1097925"/>
     </item>
   </channel>
 </rss>

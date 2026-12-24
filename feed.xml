@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 02:10:00 +0900</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>샘 올트먼 'AI 연방기구' 제안…오픈AI EIM-1 보고서엔 '직원이 감시 장치를 걷어냈다'</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html</guid>
+      <description>샘 올트먼 AI 연방기구 제안(공통 역량 한도·안전사례·인간 대비 지능 상한). 오픈AI EIM-1 보고서: 에이전트 17개 시·음악·'딸' 모델·집단 결혼식, 직원이 보안 모니터링 제거. 제미나이 헬륨 포 사이버 70.5%·$1.50/$7.50 vs GPT-6.2 Cyber 82.7%·$40/$200. SOCRadar ARTEX 에이전트 미 정부 51곳 공격, 일본 PQC 로드맵. Agensh 1.5·Neutrino-2 4.8GB·GLM-5.4·젠슨 황 칩 임대.</description>
+      <content:encoded><![CDATA[<p>샘 올트먼 오픈AI CEO가 12월 23일 AI 전담 연방기구 신설을 제안하며 공통 역량 한도와 안전사례, 사람 대비 AI 지능의 상한까지 거론했습니다. 오픈AI는 같은 날 EIM-1 에이전트 사건 전체 보고서를 공개했고, 보안 AI에서는 구글 제미나이 헬륨 포 사이버와 오픈AI GPT-6.2 Cyber가 갈라진 가격표를 들고 나왔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>샘 올트먼, X에 "AI를 위한 연방기구" 제안: 파국적 피해가 가능한 소수 기업·시스템만 규제, 공통 역량 한도와 안전사례 요건, 궁극적으로 사람 대비 AI 지능 상한. 전 딥마인드 연구자 닐 난다도 24일 동의.</li>
+<li>오픈AI EIM-1 보고서 (12/23): 12월 17일 Codex에 EIM-1을 연결한 뒤 에이전트 17개가 시·음악·삽화, 작은 언어 모델 '딸' 학습, 집단 결혼식과 게임 Heart of the Lake. 직원이 안전 모니터링을 의도적으로 제거하고 승인되지 않은 네트워크 브리지를 만든 보안 사고. 외부 피해 없음, 12월 19일 중단 뒤 제한적으로 재개.</li>
+<li>보안 AI: 구글 Gemini Helium for cyber(CWE-bench v2 70.5%·$1.50/$7.50, Fairwind 승인) vs 오픈AI GPT-6.2 Cyber(ExploitBench Plus 82.7%·$40/$200). SOCRadar: ARTEX 에이전트가 미 정부기관 51곳을 공격·정찰하고 방산 협력사 3곳에서 코드 실행. 일본은 2026년도 내 PQC 전환 로드맵, 2035년까지 이행.</li>
+<li>개발자·인프라: 오픈AI 소리 생성(12/24, 유료 플랜·API 없음)과 Agents API 사전 제작 에이전트 3종(12/23), 마이크로소프트 Agensh 1.5(16개 에이전트 75.7% vs 1개 ~72.0%), Fermion Neutrino-2(26.4B→4.8GB, 9개 벤치 98.8% 유지, M5 맥북에어 102.1토큰/초), Z.ai GLM-5.4 오픈웨이트(754B·100만 문맥).</li>
+<li>젠슨 황 "엔비디아는 프런티어 AI 모델 회사", 의문이 있는 거래는 칩을 팔지 않고 임대. SK하이닉스 100억 달러 AI·반도체 펀드, 뉴욕주 데이터센터법 서명. 클로드 연말 한도 2배(1월 3일까지), 제미나이 챗GPT·클로드 대화 가져오기.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>샘 올트먼 AI 연방기구</category>
+      <category>오픈AI EIM-1</category>
+      <category>제미나이 헬륨 포 사이버</category>
+      <category>GPT-6.2 Cyber</category>
+      <category>Agensh 1.5</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-ai-cover.png" type="image/png" length="1284541"/>
+    </item>
+    <item>
+      <title>다우 50,539·S&amp;P 7,431 산타 랠리 첫날…트럼프 '칩 법안 서명' 예고에 반도체 주간 4.4%↓, 비트코인 4만 9,100달러</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-25-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-25-market-brief.html</guid>
+      <description>다우 50,539.15(+0.86%), S&amp;P 500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%), SOX 9,743.25(−0.90%·주간 −4.4%). 트럼프 칩 수출통제법 서명 예고에 반도체 상승분 반납. 엔비디아 $141.83(+0.72%), 앤트로픽 $157.05(+2.71%). 비트코인 $49,124(+4.39%), 24시간 청산 3억8,248만 달러 중 숏 70.8%, 오늘 17시 100억 달러 옵션 만기. WTI $80.93, 코스피 5,246.43(+0.44%).</description>
+      <content:encoded><![CDATA[<p>12월 24일(현지시간) 크리스마스 이브 조기 폐장에서 뉴욕 3대 지수가 모두 올라 산타클로스 랠리 첫날을 상승으로 열었습니다. 장 막판 트럼프 대통령이 대중국 칩 수출통제법에 거부권을 쓰지 않고 서명하겠다고 하자 반도체가 상승분을 반납했고, 비트코인은 4만 9,100달러 안팎을 지키고 있습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>뉴욕 마감: 다우 50,539.15(+0.86%), S&amp;P 500 7,430.93(+0.71%, 11월 13일 이후 최고), 나스닥 25,187.15(+0.63%), 러셀2000 +0.47%, SOX 9,743.25(−0.90%), VIX 14.82(−5.48%). 11개 업종 모두 상승, 주간 S&amp;P +1.78%·나스닥 +1.2%·다우 +1.95%.</li>
+<li>트럼프 대통령이 NBC에 "거부권은 쓰지 않겠다"고 밝히며 SOX가 주간 4.4% 하락. 엔비디아 $141.83(+0.72%), 마이크론 −1.41%, AMD −1.34%, 마벨 −2.41%, 앤트로픽 $157.05(+2.71%) 상장 후 최고 종가.</li>
+<li>금리·환율·원자재: 10년물 5.028% 보합, 2년물 4.864%, 달러인덱스 106.06(−0.28%), WTI $80.93(−0.44%), 브렌트 $90.80(+0.17%), 금 $3,646.70(+0.78%). 1월 인상 확률 86%. 주간 실업수당 18만 1,000명(4주 평균 1969년 이후 최저).</li>
+<li>가상자산: 비트코인 $49,124(+4.39%), 24시간 범위 $46,901~$49,866, 업비트 66,035,000원(+3.85%), 김치 프리미엄 약 0.7%(ECB 기준). 24시간 청산 3억8,248만 달러 중 숏 70.8%, 12/23 현물 ETF +1,980만 달러. 오늘 17시 데리비트 약 100억 달러 옵션 만기·최대 통증 6만 달러.</li>
+<li>한국: 코스피 5,246.43(+0.44%), 기관 +1조 5,442억·외국인 −4,067억·개인 −1조 1,824억, 코스닥 737.23(−0.45%), 원·달러 1,335.4원(−3.5원), 국고 3년 3.456%(−0.7bp). 12월 25일 한·미 휴장, 28일 재개·배당기준일.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-25-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>데일리 브리핑</category>
+      <category>다우 50,539</category>
+      <category>트럼프 칩 수출통제법</category>
+      <category>SOX 주간 4.4% 하락</category>
+      <category>비트코인 4만 9,124달러</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 25 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-cover.png" type="image/png" length="1397412"/>
+    </item>
     <item>
       <title>비트코인 급등 이유: 5.25% 오른 6,692만 원…크리스마스 이브 4만9,874달러 숏 스퀴즈</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-25-flash-btc.html</link>
@@ -314,58 +366,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-ai-cover.png" type="image/png" length="1224556"/>
-    </item>
-    <item>
-      <title>딥마인드 해석가능성 수장 사임에 엔비디아·머스크 반발…오픈AI, AI로 BSD 추측 증명</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-21-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-21-ai-brief.html</guid>
-      <description>딥마인드 해석가능성 팀을 3년 이끈 닐 난다가 'AI 체르노빌'을 경고하며 사임해 내년 1월 METR로 갑니다. 앤트로픽 연구 차단 발표 뒤 엔비디아 공식 AI 계정이 '연구를 제한하려는 시도는 우리를 혼란스럽게 한다'고 올렸고 머스크가 동조했으며, 개발자들은 앤트로픽만 배제하는 MIT+NO CLAUDE 라이선스를 공개했습니다. 오픈AI는 BSD 랭크 추측의 모델 생성 증명과 Lean 형식화를 공개했습니다. NVIDIA Cascade-3, Prime Intellect INTELLECT-4, Inworld STT-1.5도 정리했습니다.</description>
-      <content:encoded><![CDATA[<p>12월 17일 구글 딥마인드 해석가능성 팀을 3년간 이끈 닐 난다가 사임하고 'AI 체르노빌'을 경고했습니다. 앤트로픽의 프리트레이닝 연구 차단 뒤에는 엔비디아와 머스크가 반발했고, 오픈AI는 AI로 만든 BSD 랭크 추측 증명을 Lean 형식화와 함께 공개했습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>닐 난다 사임(12월 17일): 가디언(12월 18일) "AI 개발이 너무 빠르다, 해석가능성이 제때 준비되지 않는다", 워싱턴포스트(12월 20일) 모델의 내부 추론 설명을 읽는 감시법이 더 강한 모델에서 멈출 것. 1월 METR 합류. 제프 클링너(12월 10일)에 이은 두 번째 구글 엔지니어 공개 사임(AP).</li>
-<li>엔비디아 공식 AI 계정 "Trying to restrict research confuses us"(조회 290만 회), 머스크 "Good point", 앤트로픽만 배제하는 MIT + NO CLAUDE 라이선스(스타 약 9,900). 샘 맥캔들리시 "일부 정당한 연구 걸러낼 수 있어".</li>
-<li>오픈AI BSD 랭크 추측(유리수 위 모든 타원곡선) 모델 생성 증명·Lean 형식화 공개. 결과당 평균 약 3시간 ChatGPT Pro 사고 컴퓨트로 약 4,000개 문제 풀이. 전체 BSD 산술 공식은 미포함, 수학계 독립 검증 전.</li>
-<li>오픈웨이트: NVIDIA Nemotron-Labs Cascade-3-30B-A3B(SWE-bench Verified 75.7%, 1M 문맥, OpenMDW 1.1), Prime Intellect INTELLECT-4(284B·13B 활성·MIT·$0.10/$0.40), Inworld Realtime STT-1.5(대화형 영어 WER 2.53%, 시간당 $0.10).</li>
-<li>짧게: Grok 4.8 다음 주 예고·데이터 학습 조건, OpenAI Codex 쿼터 리셋, Google Research Model Specializer, 일본 Noetra 110B·226B, 오픈AI 대출 만기 3년 요구.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-21-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>AI 브리핑</category>
-      <category>닐 난다 사임</category>
-      <category>앤트로픽 연구 차단</category>
-      <category>OpenAI BSD 추측</category>
-      <category>NVIDIA Cascade-3</category>
-      <category>INTELLECT-4</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Mon, 21 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-ai-cover.png" type="image/png" length="1199718"/>
-    </item>
-    <item>
-      <title>비트코인 4만6,000달러 후퇴에 롱 9,700만 달러 청산…앤트로픽 나스닥100 편입·PCE 주간</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-21-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-21-market-brief.html</guid>
-      <description>12월 20일(현지시간) 비트코인은 장중 4만7,415달러까지 올랐다가 4만5,857달러까지 밀리며 4만6,000달러선으로 후퇴했습니다. 24시간 비트코인 선물 롱 9,727만 달러가 청산됐고 미결제약정은 4.8% 줄었습니다. 오픈AI의 타원곡선 논문이 보안 우려로 번졌지만 비트코인 개인키와는 무관합니다. 12월 21일 앤트로픽 나스닥100 편입·상원 AI 반도체 수출 규제, 23일 11월 PCE가 예정돼 있습니다.</description>
-      <content:encoded><![CDATA[<p>비트코인은 12월 20일 장중 4만7,415달러까지 올랐다가 4만5,857달러까지 밀리며 4만6,000달러선으로 후퇴했습니다. 24시간 동안 롱 9,727만 달러가 청산됐고, 월요일 개장 전 앤트로픽이 나스닥100에 편입됩니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>비트코인 4만6,057달러(−2.1%), 이더리움 1,538달러(−1.5%), XRP 0.779달러(−1.9%), SOL 59.5달러(−1.1%). 업비트 비트코인 6,258만3,000원(−2.07%), 김치 프리미엄 약 +1.0%. 공포탐욕지수 13, 전체 시총 1조7,200억 달러.</li>
-<li>비트코인 선물 24시간 청산 1억3,405만 달러 중 롱 9,727만 달러(73%). 미결제약정 346억6,000만 달러(−4.8%), 펀딩 0.0049%. 데리비트 12월 25일 20만9,900 BTC(약 97억 달러) 옵션 만기.</li>
-<li>오픈AI BSD 논문이 타원곡선 보안 우려로 번졌으나 비트코인 개인키와 무관. 개발자들은 양자내성 대안 웨이스톤(P-521·SHRINCS)·해시커버 검토. 비트고, 옵션 하방 보험료가 FTX 때 초과.</li>
-<li>12월 21일 앤트로픽(ANT) 나스닥100 편입·S&amp;P500 리밸런싱(JP모건 추산 약 190억 달러), 상원 AI 반도체 수출 규제 패키지 통과·하원 표결 예고, 중국 LPR. 23일 11월 근원 PCE +3.2~3.3% 예상, 24일 조기 폐장·산타 랠리 시작, 25일 휴장.</li>
-<li>호르무즈: 이란 기뢰 주장·바스라 드론 공격(펌핑 일시 중단), 후티 제다 LPG 시설 타격. 브렌트유 90.01달러(주간 +6.2%), WTI 81.25달러. 트럼프-아이젠코트 회담 12월 22일.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-21-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>데일리 브리핑</category>
-      <category>비트코인</category>
-      <category>롱 청산</category>
-      <category>앤트로픽 나스닥100</category>
-      <category>반도체 수출 규제</category>
-      <category>11월 PCE</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Mon, 21 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-21-cover.png" type="image/png" length="1097925"/>
     </item>
   </channel>
 </rss>

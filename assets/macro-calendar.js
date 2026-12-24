@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-24 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-25 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -21,8 +21,8 @@
     },
     {
       id: 'pce', at: '2026-12-23T22:30:00+09:00', cat: 'inflation', imp: 'high',
-      ko: { title: '미 11월 PCE 물가 · 3분기 GDP 확정치 · 내구재 주문 (발표 완료)', desc: '결과: 근원 PCE +0.2% m/m·+3.4% y/y(2023년 11월 이후 최고), 헤드라인 +0.1%·+3.8%(예상 3.7% 상회). 3분기 GDP 확정치 +4.3% 유지, 내구재 주문 −1.6%(예상 −0.6~−0.8% 하회). 1월 27일 FOMC 25bp 인상 확률은 85%로 올랐고 10년물 5.02%·비트코인 −2.4%로 반응했습니다.' },
-      en: { title: 'US November PCE, final Q3 GDP and durable goods (released)', desc: 'Result: core PCE +0.2% m/m and +3.4% y/y (highest since Nov 2023), headline +0.1% m/m and +3.8% y/y (vs 3.7% expected). Final Q3 GDP held at +4.3%; durable goods fell 1.6% (vs −0.6 to −0.8% expected). January hike odds rose to 85%, the 10-year hit 5.02% and bitcoin fell 2.4%.' }
+      ko: { title: '미 11월 PCE 물가 · 3분기 GDP 확정치 · 내구재 주문 (발표 완료)', desc: '결과: 근원 PCE +0.2% m/m·+3.4% y/y(2023년 11월 이후 최고), 헤드라인 +0.1%·+3.8%(예상 3.7% 상회). 3분기 GDP 확정치 +4.3% 유지, 내구재 주문 −1.6%(예상 −0.6~−0.8% 하회). 1월 27일 FOMC 25bp 인상 확률은 86%로 올랐고 10년물 5.02%·비트코인 −2.4%로 반응했습니다.' },
+      en: { title: 'US November PCE, final Q3 GDP and durable goods (released)', desc: 'Result: core PCE +0.2% m/m and +3.4% y/y (highest since Nov 2023), headline +0.1% m/m and +3.8% y/y (vs 3.7% expected). Final Q3 GDP held at +4.3%; durable goods fell 1.6% (vs −0.6 to −0.8% expected). January hike odds rose to 86%, the 10-year hit 5.02% and bitcoin fell 2.4%.' }
     },
     {
       id: 'newhome', at: '2026-12-24T00:00:00+09:00', cat: 'data', imp: 'low',
@@ -36,23 +36,43 @@
     },
     {
       id: 'claims', at: '2026-12-24T22:30:00+09:00', cat: 'data', imp: 'medium',
-      ko: { title: '미 주간 실업수당 청구', desc: '전주 18만 1,000명대의 강한 고용 흐름이 이어지는지 확인합니다. 1월 인상 확률 85%의 가늠자입니다.' },
-      en: { title: 'US weekly jobless claims', desc: 'Whether the strong 180,000-range claims trend is holding, with January hike odds at 85%.' }
+      ko: { title: '미 주간 실업수당 청구 (발표 완료)', desc: '결과: 12월 19일까지 한 주 신규 청구 18만 1,000명(전주와 같은 수준, 예상 19만 명). 4주 평균 18만 4,500명으로 1969년 6월 이후 최저, 연속 청구 165만 2,000명(−1만 9,000명, 2023년 2월 이후 최저)입니다. 다만 17개 주 이상 실업보험 포털이 사이버 공격을 받아 수치가 왜곡됐을 수 있습니다.' },
+      en: { title: 'US weekly jobless claims (released)', desc: 'Result: initial claims for the week ended Dec 19 held at 181,000 (vs 190,000 expected), with a four-week average of 184,500, the lowest since June 1969, and continuing claims of 1.652 million (−19,000, lowest since Feb 2023). Cyberattacks on unemployment systems in at least 17 states may have distorted the data.' }
     },
     {
       id: 'earlyclose', at: '2026-12-25T03:00:00+09:00', cat: 'market', imp: 'medium',
-      ko: { title: '뉴욕증시 조기 폐장 (13:00 ET)', desc: '한국시간 12월 25일 03:00. 채권시장은 14:00 ET(05:00 KST)에 닫습니다. 12월 24일(현지시간) 산타 랠리 구간이 시작되고 거래량은 얇아집니다.' },
-      en: { title: 'NYSE early close (1:00 pm ET)', desc: 'That is 03:00 KST on Dec 25. Bonds close at 2:00 pm ET. The Santa Claus rally window opens on Dec 24 and volume thins out.' }
+      ko: { title: '뉴욕증시 조기 폐장 (13:00 ET) (완료)', desc: '완료: 12월 24일 다우 50,539.15(+0.86%), S&amp;P 500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%), SOX 9,743.25(−0.90%). 12월 25일은 미국과 한국 증시가 모두 휴장입니다.' },
+      en: { title: 'NYSE early close (1:00 pm ET) (done)', desc: 'Done: on Dec 24 the Dow closed at 50,539.15 (+0.86%), the S&amp;P 500 at 7,430.93 (+0.71%), the Nasdaq at 25,187.15 (+0.63%) and SOX at 9,743.25 (−0.90%). US and Korean markets are closed on Dec 25.' }
     },
     {
       id: 'deribit', at: '2026-12-25T17:00:00+09:00', cat: 'crypto', imp: 'high',
-      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC)', desc: '약 95억 6,000만 달러(전체 BTC 옵션 미결제약정의 39.7%), 콜 12만 6,691 BTC·풋 7만 6,235 BTC로 풋·콜 0.60, 최대 통증 6만 달러(현재가보다 27.3% 높음). 전 거래소 합계 121억 3,000만 달러·최대 통증 5만 8,000달러. 이더리움 옵션도 약 13억 달러 만기됩니다.' },
-      en: { title: 'Deribit bitcoin options expiry (08:00 UTC)', desc: 'About $9.56 billion, 39.7% of BTC options open interest: 126,691 BTC of calls vs 76,235 BTC of puts, put/call 0.60, max pain $60,000 (27.3% above spot). All-exchange total $12.13 billion with max pain $58,000. About $1.3 billion in ether options expires too.' }
+      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC)', desc: '약 100억 달러(전체 BTC 옵션 미결제약정의 39.3~39.6%), 콜 12만 6,956 BTC·풋 7만 5,333 BTC로 풋·콜 0.59, 최대 통증 6만 달러(현재가보다 21.5% 높음). 최대 미결제약정도 6만 달러 행사가(5억 2,000만 달러)에 몰려 있습니다. 옵션 가격이 반영한 68% 범위는 4만 8,327~5만 489달러, 90% 범위는 4만 7,641~5만 1,216달러입니다. 이더리움 옵션 약 13억 달러도 같은 시각 만기됩니다.' },
+      en: { title: 'Deribit bitcoin options expiry (08:00 UTC)', desc: 'About $10 billion, 39.3–39.6% of BTC options open interest: 126,956 BTC of calls vs 75,333 BTC of puts, put/call 0.59, max pain $60,000 (21.5% above spot). The largest open interest sits at the $60,000 strike ($520 million). Option prices imply a 68% range of $48,327–$50,489 and a 90% range of $47,641–$51,216. About $1.3 billion in ether options expires too.' }
+    },
+    {
+      id: 'reopen', at: '2026-12-28T09:00:00+09:00', cat: 'market', imp: 'medium',
+      ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '산타클로스 랠리 둘째 주가 시작됩니다. 12월 28일(월) 미국과 한국 증시가 정상 개장하고 코스피 배당기준일이기도 합니다. 미 연준 H.4.1 발표도 이날 나옵니다.' },
+      en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'The second week of the Santa Claus rally window opens. US and Korean markets trade normally on Monday, Dec 28, which is also the KOSPI dividend record date. The Fed H.4.1 balance sheet is due the same day.' }
+    },
+    {
+      id: 'exdiv', at: '2026-12-29T09:00:00+09:00', cat: 'market', imp: 'low',
+      ko: { title: '코스피 배당락일', desc: '연말 배당 매수와 미래대응기금 기대가 빠지는 1월 초가 첫 번째 변수입니다.' },
+      en: { title: 'KOSPI ex-dividend date', desc: 'Early January, when year-end dividend buying and Future Response Fund expectations fade, is the first variable to watch.' }
+    },
+    {
+      id: 'santa', at: '2027-01-05T09:00:00+09:00', cat: 'market', imp: 'low',
+      ko: { title: '산타클로스 랠리 구간 종료', desc: '12월 마지막 5거래일과 1월 첫 2거래일(1월 5일까지) 구간이 끝납니다.' },
+      en: { title: 'Santa Claus rally window ends', desc: 'The last five trading days of December and the first two of January end with the Jan 5 session.' }
+    },
+    {
+      id: 'genius', at: '2027-01-18T00:00:00+09:00', cat: 'crypto', imp: 'medium',
+      ko: { title: 'GENIUS Act 스테이블코인 규제 시행', desc: '미 재무부 최종 규칙이 시행됩니다. 발행사에 주(州) 규제 선택권을 열어 둔 구조입니다.' },
+      en: { title: 'GENIUS Act stablecoin rules take effect', desc: 'The Treasury final rule takes effect, with a state-regulator option for issuers.' }
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 85%, 3월 추가 인상 확률을 약 59%로 봅니다.' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 85% chance of a 25bp move and about 59% for another in March.' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 86%, 3월까지 누적 인상 확률을 96.5%로 봅니다.' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 86% chance of a 25bp move and 96.5% cumulatively by March (roughly 4.76% by September).' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,
