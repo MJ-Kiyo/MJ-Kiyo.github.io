@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:00:00 +0900</lastBuildDate>
     <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Coinbase confirms Christmas Day exploit: 'small amount' of corporate cash stolen via deposit bug; on-chain analysts flag $80M–$86M</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html</guid>
+      <description>Coinbase confirmed on Dec 25 that a deposit processing bug let attackers take 'a small amount of Coinbase corporate cash.' No access to systems or accounts, customer funds unaffected, bug patched. MLM Onchain: about $80M withdrawn, mostly USDC and some cbBTC, swapped for 38,000 ETH ($61M) and 18.7M DAI. Lookonchain: 40 wallets withdrew over $86M (115.5 cbBTC, $80M+ USDC), swapped for 41,791 ETH ($66.79M) and 18.68M DAI. Coinbase has not confirmed the amount or link. Bitcoin $49,735, ether $1,588; Upbit BTC 67,035,000 won (+1.32%).</description>
+      <content:encoded><![CDATA[<p>Coinbase, the largest US-listed crypto exchange, confirmed on Dec 25 (Christmas Day) that attackers exploited a deposit processing bug to take "a small amount of Coinbase corporate cash." The company said there was no unauthorized access to its systems or accounts, customer assets and exchange operations were unaffected, and the bug has been patched.</p>
+<h3>Key points</h3>
+<ul>
+<li>Coinbase statement: "There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform. The bug has been patched, and we are pursuing the individuals responsible and working to recover the funds. This incident does not impact Coinbase's corporate operations, or any customer funds." CISO Jeff Lunglhofer said the exchange detected the bug on Friday morning. No dollar figure disclosed.</li>
+<li>On-chain: MLM Onchain reported one entity withdrew about $80 million over several hours, mostly USDC with some cbBTC, then swapped it for 38,000 ETH ($61 million) and 18.7 million DAI. Lookonchain traced 40 wallets that withdrew over $86 million — 115.5 cbBTC ($5.76 million) and over $80 million USDC — and swapped most of it for 41,791 ETH ($66.79 million) and 18.68 million DAI. Coinbase has not confirmed whether that activity is linked to the bug.</li>
+<li>Why swap USDC: Circle can blacklist USDC addresses in its contract, while ether has no issuer and DAI sits on an immutable contract with no freeze function. Recovery then depends on exchange deposit blocks and bridge freezes.</li>
+<li>Market: at 22:50 KST on Dec 25, bitcoin on Coinbase was $49,734.94 and ether $1,588.02; Upbit bitcoin 67,035,000 won (+1.32%) and ether 2,142,000 won (+2.00%). US markets closed for Christmas; the next regular session opens at 11:30 p.m. KST on Dec 28, when COIN, spot ETF flows and any further disclosure will give the first read.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>Coinbase</category>
+      <category>Crypto</category>
+      <category>USDC</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 25 Dec 2026 23:00:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-news-coinbase-exploit.png" type="image/png" length="1375615"/>
+    </item>
     <item>
       <title>Altman calls for a federal AI agency; OpenAI's EIM-1 report says an employee switched off the monitoring</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html</link>

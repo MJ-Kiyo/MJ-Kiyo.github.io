@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:00:00 +0900</lastBuildDate>
     <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>코인베이스, 크리스마스날 입금 처리 버그 익스플로잇 공식 인정…온체인선 $80M~$86M 출금, 고객 자산은 '무사'</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-25-news-coinbase-exploit.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-25-news-coinbase-exploit.html</guid>
+      <description>크리스마스날 코인베이스가 입금 처리 버그 익스플로잇으로 회사 보유 자금('소액')을 탈취당했다고 공식 인정. 고객 자산·시스템 무단 접근은 없고 취약점은 패치됨. 온체인에서는 MLM이 약 8,000만 달러 출금→38,000 ETH(6,100만 달러)·1,870만 DAI 스왑을, Lookonchain이 40개 지갑에서 8,600만 달러 이상→41,791 ETH(6,679만 달러)·1,868만 DAI를 추적. 코인베이스는 피해액·연관성을 확인하지 않음. 비트코인 $49,735·이더리움 $1,588, 업비트 BTC 67,035,000원(+1.32%).</description>
+      <content:encoded><![CDATA[<p>미국 최대 상장 가상자산 거래소 코인베이스가 12월 25일(크리스마스) 플랫폼의 입금 처리 버그를 악용한 익스플로잇으로 회사가 보유한 자금("a small amount of Coinbase corporate cash")을 탈취당했다고 공식 인정했습니다. 시스템과 계정에 대한 무단 접근은 없었고 고객 자산과 거래소 운영에는 영향이 없으며, 취약점은 이미 패치됐다고 밝혔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>코인베이스 공식 입장: "Coinbase 시스템이나 계정에 대한 접근은 없었다. 플랫폼의 버그를 통해 Coinbase 회사 현금의 소액이 빠져나갔다. 버그는 패치됐고 범인을 추적하며 자금 회수 작업을 진행 중이다. 회사 운영이나 고객 자금에는 영향이 없다." CISO 제프 럴글호퍼는 금요일 아침 버그를 탐지했다고 전함. 손실 금액은 미공개.</li>
+<li>온체인: MLM 온체인은 한 주체가 몇 시간에 걸쳐 약 8,000만 달러(대부분 USDC, 일부 cbBTC)를 빼낸 뒤 38,000 ETH(6,100만 달러)와 1,870만 DAI로 스왑했다고 보고. Lookonchain은 40개 지갑에서 115.5 cbBTC(576만 달러)·8,000만 USDC 이상, 총 8,600만 달러 이상이 빠져나가 41,791 ETH(6,679만 달러)와 1,868만 DAI로 바뀌었다고 분석. 코인베이스는 이 규모가 이번 버그 피해와 같은지 확인하지 않음.</li>
+<li>USDC를 ETH·DAI로 바꾼 이유: USDC 발행사 서클은 주소 블랙리스트로 동결할 수 있지만 ETH는 발행사가 없고 DAI는 불변 컨트랙트다. 회수는 거래소 입금 차단·브리지 동결 같은 컴플라이언스 단계에 의존.</li>
+<li>시장: 12월 25일 22시 50분(한국시간) 코인베이스 비트코인 $49,734.94·이더리움 $1,588.02, 업비트 비트코인 67,035,000원(+1.32%)·이더리움 2,142,000원(+2.00%). 미국 증시는 크리스마스 휴장, 다음 정규장은 12월 28일 23시 30분(한국시간)으로 코인베이스(COIN) 주가·현물 ETF 자금·추가 공시가 첫 관문.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-25-news-coinbase-exploit.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>코인베이스</category>
+      <category>익스플로잇</category>
+      <category>USDC</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 25 Dec 2026 23:00:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-news-coinbase-exploit.png" type="image/png" length="1375615"/>
+    </item>
     <item>
       <title>샘 올트먼 'AI 연방기구' 제안…오픈AI EIM-1 보고서엔 '직원이 감시 장치를 걷어냈다'</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html</link>
