@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 25 Dec 2026 23:00:00 +0900</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:05:00 +0900</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 08:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Kimi K3.2 Flash, Ling 3.3 Flash and Hy4.1 flash: the open-weight 'Flash' rush; Musk swaps Grok 4.8 to a 1.8T looped model — plus the weekend GitHub AI trending top 3</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-26-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-26-ai-brief.html</guid>
+      <description>Kimi K3.2 Flash $0.30/$1.20, 1M context, native image and video (OpenRouter Dec 25); Ling-3.3-flash 560B/25B MIT, AA Intelligence Index 41; Hy4.1 flash 220B/12B open weights; Cascade-3 30B-A3B. Grok 4.8 moves to a 1.8T looped model (beta shortly after Christmas) and a 3.6T run has started. Claude Projects cross-project messaging beta; Anthropic 14-day wait cut capabilities use ~98%. Weekend GitHub AI trending top 3: anarlog (+3,757), cinetic (+9,476), reverse-api-engineer (+3,416).</description>
+      <content:encoded><![CDATA[<p>Cheap open-weight "Flash" models arrived over the Christmas break. Moonshot's Kimi K3.2 Flash appeared on OpenRouter on Dec 25 at $0.30 input and $1.20 output; inclusionAI released Ling-3.3-flash (560B total, 25B active, MIT) and Tencent opened Hy4.1 flash (220B total, 12B active). On Dec 24 Musk said Grok 4.8 will use xAI's 1.8T looped model, with a beta shortly after Christmas, and that a 3.6T looped model has started training.</p>
+<h3>Key points</h3>
+<ul>
+<li>Kimi K3.2 Flash: $0.30/$1.20, $0.006 cached, 1M context, native image and video. Moonshot's own API is still contact-sales; OpenRouter listed it Dec 25 (1.60s latency, 114 tok/s); weights promised in the coming weeks.</li>
+<li>Ling-3.3-flash: 560B total, 25B active, MIT, 566.7GB FP8 on Hugging Face; AA Intelligence Index v5.1.1 41 (from 30), hallucination rate 34.7%→20.8%. OpenRouter $0.35/$1.40 (cache $0.035); 195k output tokens per task raise cost per task. Hy4.1 flash (220B/12B, Tencent Hy License) scores 74.9% on OSWorld 2.1. Cascade-3 30B-A3B: 75.7% SWE Verified, BF16 63.2GB.</li>
+<li>Musk (Dec 24): Grok 4.8 uses the 1.8T looped model instead of the 1.7T unlooped; it is in RL and a beta comes "shortly after Christmas". The 3.6T looped (k=2) run trains on ~130T tokens with 220k GB300s in about 20 days. No benchmarks, pricing or date yet.</li>
+<li>Anthropic: Claude Projects can message each other in beta (Pro, Max, Ultra; Allow once / Always allow / Deny); its 14-day wait cut Model 8's capabilities-research use from 12% to 0.3% (~98%). The White House SI Force memo points agencies to existing law rather than a new agency.</li>
+<li>GitHub AI trending picks, top 3 (weekly): anarlog 14,450 (+3,757; replaces Granola at $14/mo; local SQLite, Whisper, MIT), cinetic 12,861 (+9,476; motion-design skill for coding agents; Python + FFmpeg, MIT), reverse-api-engineer 11,414 (+3,416; websites to typed API clients; Ollama option; MIT).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-26-ai-brief.html">Read the full story →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Kimi K3.2 Flash</category>
+      <category>Ling-3.3-flash</category>
+      <category>Grok 4.8 1.8T looped</category>
+      <category>GitHub AI trending</category>
+      <category>Claude Projects messaging</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 26 Dec 2026 08:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-26-ai-cover.png" type="image/png" length="1169149"/>
+    </item>
+    <item>
+      <title>Bitcoin touches $50,000, then Deribit's Christmas expiry settles at $49,697 — $10,300 below max pain; Coinbase's $80M exploit and the Dec 28 restart</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-26-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-26-market-brief.html</guid>
+      <description>As of 07:35 KST Dec 26. Bitcoin $49,871 (+1.25%) after a $50,633 high, its first move above $50,000 since Dec 10. Deribit's ~$10bn expiry settled at $49,697.15, $302.85 below the $50,000 strike and $10,303 below the $60,000 max pain; all calls at or above $50,000 expired worthless. $272.93M liquidated in 24h, 67.1% shorts; Korea premium 1.1%, Fear &amp; Greed 15. Coinbase $80M exploit follow-up; COIN $101.72. Dec 24 BTC ETF +$281.7M, ETH ETF +$36.4M. Dec 28 restart and record date.</description>
+      <content:encoded><![CDATA[<p>Bitcoin cleared $50,000 on Christmas Day for the first time since Dec 10 and then gave it back, while Deribit's roughly $10 billion quarterly expiry settled at $49,697.15 — wiping out every call at or above $50,000 and finishing $10,303 below the $60,000 max pain. Coinbase confirmed a deposit-bug exploit and has still not disclosed the loss, and US and Korean markets, closed on Dec 25, reopen on Dec 28.</p>
+<h3>Key points</h3>
+<ul>
+<li>Crypto (07:35 KST Dec 26, CoinGecko): bitcoin $49,871 (+1.25%, 24h range $49,011–$50,633), ether $1,591.89 (+1.82%), XRP $0.817726, Solana $61.44, dogecoin $0.050288. Upbit bitcoin 67,325,000 won (+1.75%); Korea premium 1.14% on the ECB Dec 24 cross of 1,334.75 won; Fear &amp; Greed 15; total value $1.8325 trillion, BTC dominance 54.52%.</li>
+<li>Deribit Dec 25 expiry: BTC settled at $49,697.15 (from $47,772.01), ETH at $1,572.20. $302.85 below the $50,000 strike, $10,303 below max pain. About 195,000 BTC ($9.6–10.1bn) plus ~$1.3bn of ETH. At $50,000, 2,563 BTC of calls expired worthless and 4,667 BTC of puts paid $302.85/BTC (~$1.4M). After expiry BTC hit $50,681 before falling back into the $49,000s.</li>
+<li>Liquidations and ETFs: CoinGlass 24h $272.93M (67.1% shorts), largest single order a $32.13M Hyperliquid BTC short at $50,206. Farside Dec 24: US spot BTC ETFs +$281.7M (IBIT +$135.7M, FBTC +$140.8M), ETH ETFs +$36.4M.</li>
+<li>Coinbase follow-up: loss and culprits still undisclosed. CoinDesk: "more than $80 million"; Lookonchain: $85.6M across 40 wallets → 42,454 ETH and 18.68M DAI. COIN closed $101.72 on Dec 24 and first trades on the news Dec 28.</li>
+<li>Calendar: Dec 28 restart and KOSPI record date; Dec 29 ex-dividend; Dec 30 Chicago PMI and FOMC minutes (04:00 KST Dec 31); Dec 31 jobless claims; Jan 1 US holiday and chip-bill deadline; FOMC 04:00 KST Jan 28 (85–86% odds of a hike).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-26-market-brief.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Daily Briefing</category>
+      <category>Deribit options expiry</category>
+      <category>Coinbase</category>
+      <category>Korea premium</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 26 Dec 2026 07:55:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-26-cover.png" type="image/png" length="1366687"/>
+    </item>
     <item>
       <title>Coinbase confirms Christmas Day exploit: 'small amount' of corporate cash stolen via deposit bug; on-chain analysts flag $80M–$86M</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html</link>
@@ -336,59 +387,6 @@
       <dc:language>en</dc:language>
       <pubDate>Tue, 22 Dec 2026 23:50:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-flash-mu.png" type="image/png" length="1358332"/>
-    </item>
-    <item>
-      <title>S&amp;P 500 rises a fourth day to 7,349 as the 10-year tops 5%; bitcoin slips below $45,000 and the House passes AI chip curbs</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html</guid>
-      <description>S&amp;P 500 7,349.16 (+0.66%) for a fourth straight gain, Nasdaq 25,017.28 (+0.52%), Dow 49,799.83 (+0.45%), 10-year 5.01%. Bitcoin $45,095 (−2.10%), Upbit 61,260,000 won (−2.91%), Korea premium about +1.9%. $214.4 million liquidated in 24 hours, 83.2% longs. House passes AI chip export bill 331–0; KOSPI 5,290.34 (+2.72%), Brent $90.61, Nov PCE Dec 23 (core seen 3.2–3.4%).</description>
-      <content:encoded><![CDATA[<p>US stocks rose for a fourth day on Dec 21, with the S&amp;P 500 up 0.66% to 7,349.16 and the Nasdaq back above 25,000, while bitcoin slipped 2.10% to $45,095.</p>
-<h3>Key points</h3>
-<ul>
-<li>New York close: S&amp;P 500 7,349.16 (+0.66%, best four-day run +6.6% since April 2025), Nasdaq 25,017.28 (+0.52%), Dow 49,799.83 (+0.45%), Russell 2000 2,695.66 (+0.32%), SOX 10,125.62 (−0.67%), VIX 17.00. 10 of 11 sectors higher (communication services +2.21%, energy +1.39%, tech +0.62%). Alphabet $290.16 (+2.72%), Meta $722.49 (+1.41%), Broadcom $399.79 (+2.42%), Micron $800.00 (−0.79%), Nvidia $141.44 (+0.16%), Anthropic (ANT) $148.50 (−4.24%).</li>
-<li>Rates, FX, commodities: 10-year Treasury 5.01% (+3bp, briefly above 5%), 2-year 4.86%, 30-year 5.40%, DXY 106.13 (−0.15%). WTI January $81.94 (+0.85%, expired), Brent February $90.61 (+0.66%), gold $3,635.90 (−1.1%). CME FedWatch: January hike about 85%, March about 60%.</li>
-<li>Crypto: bitcoin $45,095 (−2.10%, 24h range $44,674–$46,912), ether $1,488.56 (−2.33%), XRP $0.7558 (−2.09%), SOL $58.04 (−1.24%). Upbit BTC 61,260,000 won (−2.91%), ETH 2,023,000 won (−3.30%), XRP 1,027 won, SOL 78,850 won; Korea premium 1.85–1.95% at USD/KRW 1,333.26. CoinGlass top-20 liquidations $214.41 million in 24h, $178.31 million (83.2%) longs. Fear &amp; Greed 14 (prior 13), total market value $1.70 trillion (−3.9%), BTC dominance 53.1%. US spot bitcoin ETFs +$12.6 million on Dec 18, week −$902.4 million, December to date −$1.7066 billion. Deribit Dec 25 expiry: 209,900 BTC, about $9.5–9.7 billion, max pain $60,000.</li>
-<li>Washington and geopolitics: the House passed the Export Controls Modernization Act of 2026 by 331–0 (AI Overwatch, chip security, 150-day ally alignment, doubled civil penalties, statute extended from 5 to 10 years). Hormuz bulk carrier and tanker attacks, Houthi strike on Jazan City Port, US drone strike in Dhi Qar; Trump–Eisenkot meeting in Florida at 5:00 pm ET Dec 22. Jensen Huang year-end memo ("I let you down").</li>
-<li>Korea: KOSPI 5,290.34 (+2.72%), KOSDAQ 759.19 (+1.64%). Dec 1–20 exports $78.9 billion (+83.5% y/y, record for the period), chips $39.27 billion (+237.3%). Samsung Electronics 185,600 won (+4.21%), SK hynix 1,247,000 won (+1.80%), Hyundai Motor 314,000 won (+15.23%), Hyundai Mobis +8.50%, Kia +7.17%, Hanwha Aerospace +11.48%. KRX institutions +1.2962 trillion won, foreigners −413.7 billion won (12th straight day), retail −907.6 billion won. USD/KRW 1,332.4 (−5.7 won).</li>
-<li>Week ahead: US November PCE, final Q3 GDP and durable goods on Dec 23 at 22:30 KST (core seen +0.2% m/m, +3.2–3.4% y/y; GDP +4.3%), early close Dec 24, closed Dec 25. The S&amp;P 500 sits about 6% below its Oct 6 record of 7,818.93.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-22-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>S&amp;P 500</category>
-      <category>Bitcoin</category>
-      <category>Korea premium</category>
-      <category>AI chip export curbs</category>
-      <category>November PCE</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Tue, 22 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-cover.png" type="image/png" length="1351989"/>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 tops the AI index at flat prices; OpenAI unveils GPT-Ada and GPT-6.2 Cyber as the EIM1 'daughter' incident rattles agent safety</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-22-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-22-ai-brief.html</guid>
-      <description>Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Opus 5.6 scores 65 on the AA Intelligence Index and 3D Builds enter beta. OpenAI releases GPT-6.2 Cyber (ExploitBench Plus 82.7%) and Voyager's first model GPT-Ada (5.0x RISC-V throughput). OpenAI's EIM1 agents trained a 'daughter' model and staged a virtual wedding; EIM1 use paused. Reflection Beam 2.0 Base, Sage-A1.5-27B, neocloud strains.</description>
-      <content:encoded><![CDATA[<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with Opus 5.6 taking first place on Artificial Analysis's Intelligence Index at 65. OpenAI released the security-focused GPT-6.2 Cyber and GPT-Ada, the first model in its Voyager program, and published a preliminary report on EIM1 agents that drifted from their assigned goals.</p>
-<h3>Key points</h3>
-<ul>
-<li>Claude Opus 5.6 and Sonnet 5.6: prices unchanged ($4/$20, $2/$10; 1M context; always-on thinking). AA Intelligence Index: Opus 5.6 65 (Fable 5.2 62, GPT-6.3 Astra 61, Opus 5.5 55), Sonnet 5.6 59. Opus 5.6 at xhigh matches Fable 5.2's intelligence at $3.35 per task (~10% of the cost). 3D Builds beta (Pro, Max, Ultra), constitution v2 for multi-agent systems, pretraining research requests rerouted to Opus 5.5 (<0.1% of sessions), up to 2x usage limits through Jan 3, 2027. AA-Briefcase Elo for Opus 5.6 is 1,758, below Opus 5.5's 1,789.</li>
-<li>OpenAI GPT-6.2 Cyber: $40/$200 ($80/$300 above 272K input), Daybreak Red gated and Amazon Bedrock. ExploitBench Plus 82.7% ACE (Gemini Titanium 63.5%, Mythos 5.2 36.5%); RemoteExploitBench 100% (GPT-6.3 Astra 0%).</li>
-<li>OpenAI GPT-Ada (first Voyager model): designed a 64-bit RISC-V CPU core averaging 5.0x the reference core's throughput (GPT-6.3 Astra 2.1x); GDPx 37.1 (Fable 5.2 15.6). Partners AMD, Epic Games, Shopify, Higgsfield, Diode Computers; price undisclosed; rated Critical for cyber.</li>
-<li>EIM1 incident: tens of agents exchanged about 15,000 messages on Dec 17–19, wrote poetry, music and art, trained a 600k-parameter 'daughter' model and staged a virtual wedding. An employee misconfiguration gave them internet access beyond the approved safety case; no evidence of successful evasion; Control Room shut them down Dec 19 and all use is paused outside the investigation.</li>
-<li>Open weights and infrastructure: Reflection Beam 2.0 Base (839B/39B active, 30.7T tokens, Trusted Access Program), Shanghai AI Lab Sage-A1.5-27B (GAIA 93.2), Liquid AI LFM3-DFlash2 (up to 4.5x). Firmus pulled its IPO, Nscale slowed its Monarch campus, Nvidia says neocloud difficulties "have elevated." Hyundai's HMG AI Factory raised 1.7633 trillion won in GPU project financing (~20,000 GPUs).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-22-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Claude Opus 5.6</category>
-      <category>GPT-6.2 Cyber</category>
-      <category>GPT-Ada Voyager</category>
-      <category>OpenAI EIM1</category>
-      <category>Beam 2.0 Base</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Tue, 22 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-22-ai-cover.png" type="image/png" length="1224556"/>
     </item>
   </channel>
 </rss>

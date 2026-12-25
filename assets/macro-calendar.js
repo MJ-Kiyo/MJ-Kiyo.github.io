@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-25 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-26 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -46,23 +46,58 @@
     },
     {
       id: 'deribit', at: '2026-12-25T17:00:00+09:00', cat: 'crypto', imp: 'high',
-      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC)', desc: '약 100억 달러(전체 BTC 옵션 미결제약정의 39.3~39.6%), 콜 12만 6,956 BTC·풋 7만 5,333 BTC로 풋·콜 0.59, 최대 통증 6만 달러(현재가보다 21.5% 높음). 최대 미결제약정도 6만 달러 행사가(5억 2,000만 달러)에 몰려 있습니다. 옵션 가격이 반영한 68% 범위는 4만 8,327~5만 489달러, 90% 범위는 4만 7,641~5만 1,216달러입니다. 이더리움 옵션 약 13억 달러도 같은 시각 만기됩니다.' },
-      en: { title: 'Deribit bitcoin options expiry (08:00 UTC)', desc: 'About $10 billion, 39.3–39.6% of BTC options open interest: 126,956 BTC of calls vs 75,333 BTC of puts, put/call 0.59, max pain $60,000 (21.5% above spot). The largest open interest sits at the $60,000 strike ($520 million). Option prices imply a 68% range of $48,327–$50,489 and a 90% range of $47,641–$51,216. About $1.3 billion in ether options expires too.' }
+      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC) (정산 완료)', desc: '결과: 비트코인 정산가 4만 9,697.15달러, 이더리움 1,572.20달러. 약 100억 달러(19만 5,000 BTC 안팎)가 만기됐고, 정산가는 5만 달러 행사가보다 302.85달러 낮아 5만 달러 이상 콜은 모두 무가치가 됐습니다. 최대 통증 6만 달러와는 1만 303달러 차이. 5만 달러 풋 4,667 BTC에는 비트코인당 302.85달러(약 140만 달러)가 지급됐습니다.' },
+      en: { title: 'Deribit bitcoin options expiry (08:00 UTC) (settled)', desc: 'Result: bitcoin settled at $49,697.15 and ether at $1,572.20. About $10 billion (roughly 195,000 BTC) expired: $302.85 below the $50,000 strike, so every call at or above $50,000 expired worthless, and $10,303 below the $60,000 max pain. 4,667 BTC of $50,000 puts paid $302.85 per bitcoin (about $1.4 million).' }
     },
     {
-      id: 'reopen', at: '2026-12-28T09:00:00+09:00', cat: 'market', imp: 'medium',
-      ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '산타클로스 랠리 둘째 주가 시작됩니다. 12월 28일(월) 미국과 한국 증시가 정상 개장하고 코스피 배당기준일이기도 합니다. 미 연준 H.4.1 발표도 이날 나옵니다.' },
-      en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'The second week of the Santa Claus rally window opens. US and Korean markets trade normally on Monday, Dec 28, which is also the KOSPI dividend record date. The Fed H.4.1 balance sheet is due the same day.' }
+      id: 'reopen', at: '2026-12-28T09:00:00+09:00', cat: 'market', imp: 'high',
+      ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '12월 28일(월) 미국과 한국 증시가 재개장하고 코스피 배당기준일입니다. 같은 날 미 11월 도매재고·12월 텍사스 연은 제조업지수, 2년·5년 국채 입찰, 연준 H.4.1(한국시간 12월 29일 06:30)이 나오고, 코인베이스 익스플로잇 뉴스에 대한 코인(COIN) 주가 첫 반응이 나옵니다.' },
+      en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'US and Korean markets reopen on Monday, Dec 28, which is also the KOSPI dividend record date. The same day brings November wholesale inventories, the December Dallas Fed index, 2-year and 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29); COIN gets its first session to react to the exploit news.' }
+    },
+    {
+      id: 'data-dec28', at: '2026-12-28T22:30:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '미 11월 도매재고 · 12월 텍사스 연은 제조업지수', desc: '현지 12월 28일 발표. 2년·5년 국채 입찰과 연준 H.4.1(한국시간 12월 29일 06:30)도 같은 날 나옵니다.' },
+      en: { title: 'US November wholesale inventories & December Dallas Fed', desc: 'Released Dec 28 (US). 2-year and 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29) follow the same day.' }
     },
     {
       id: 'exdiv', at: '2026-12-29T09:00:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '코스피 배당락일', desc: '연말 배당 매수와 미래대응기금 기대가 빠지는 1월 초가 첫 번째 변수입니다.' },
-      en: { title: 'KOSPI ex-dividend date', desc: 'Early January, when year-end dividend buying and Future Response Fund expectations fade, is the first variable to watch.' }
+      ko: { title: '코스피 배당락일', desc: '코스피 배당락일. 이어 미국 10월 케이스-쉴러 주택가격지수(한국시간 12월 30일 00:00), 12월 컨퍼런스보드 소비자신뢰지수, 7년 국채 입찰이 나옵니다.' },
+      en: { title: 'KOSPI ex-dividend date', desc: 'KOSPI ex-dividend date. The same US session brings the October Case-Shiller home price index (00:00 KST Dec 30), the December Conference Board consumer confidence reading and a 7-year Treasury auction.' }
+    },
+    {
+      id: 'data-dec29', at: '2026-12-30T00:00:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '미 10월 케이스-쉴러 주택가격 · 12월 컨퍼런스보드 소비자신뢰 · 7년 국채 입찰', desc: '현지 12월 29일 발표. 소비자신뢰지수는 12월 소비 심리를 가늠하는 연말 마지막 지표입니다.' },
+      en: { title: 'US October Case-Shiller, December consumer confidence & 7-year auction', desc: 'Released Dec 29 (US). Consumer confidence is the last read on December spending sentiment before year-end.' }
+    },
+    {
+      id: 'chicago-pmi', at: '2026-12-30T23:45:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '미 12월 시카고 PMI', desc: '현지 12월 30일 09:45 ET. 11월 57.4에 이어 제조업 체감 지표입니다.' },
+      en: { title: 'US December Chicago PMI', desc: '9:45 am ET Dec 30, following November\'s 57.4.' }
+    },
+    {
+      id: 'fomc-minutes', at: '2026-12-31T04:00:00+09:00', cat: 'fomc', imp: 'high',
+      ko: { title: '12월 8~9일 FOMC 의사록 (현지 12월 30일 14:00 ET)', desc: '한국시간 12월 31일 04:00 공개. 1월 27일 25bp 인상 확률이 85~86%까지 오른 가운데, 2027년 인상 경로와 12월 인상 배경에 대한 위원들 발언이 담깁니다.' },
+      en: { title: 'FOMC minutes for Dec 8–9 (2:00 pm ET Dec 30)', desc: 'Released 04:00 KST Dec 31. With January hike odds at 85–86%, the minutes show how far the committee leans toward more hikes in 2027.' }
+    },
+    {
+      id: 'claims-dec31', at: '2026-12-31T22:30:00+09:00', cat: 'data', imp: 'medium',
+      ko: { title: '미 주간 신규 실업수당 청구 (12월 26일까지 한 주)', desc: '예상 18만 5,000명(전주 18만 1,000명).' },
+      en: { title: 'US weekly jobless claims (week to Dec 26)', desc: '185,000 expected (181,000 prior).' }
+    },
+    {
+      id: 'chipbill', at: '2027-01-01T09:00:00+09:00', cat: 'geopolitics', imp: 'medium',
+      ko: { title: '뉴욕증시 신정 휴장 · 칩 수출통제법 처리 시한(일정표 기준)', desc: '현지 1월 1일. 트럼프 대통령이 서명 의사를 밝힌 대중국 칩 수출통제법의 처리 시한이 제3자 일정표(아드미럴마켓·프리마켓레터)에 이 날짜로 잡혀 있습니다. 서명 또는 거부와 중국의 대응이 반도체 수급의 첫 변수입니다.' },
+      en: { title: 'NYSE closed for New Year · chip-bill deadline (per schedules)', desc: 'Jan 1 (US). Third-party calendars (Admiral Markets, Premarket Letter) mark Jan 1 as the deadline for the China chip export control bill Trump has said he will sign; a signature or veto and China\'s response are the first variable for chip supply.' }
     },
     {
       id: 'santa', at: '2027-01-05T09:00:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '산타클로스 랠리 구간 종료', desc: '12월 마지막 5거래일과 1월 첫 2거래일(1월 5일까지) 구간이 끝납니다.' },
-      en: { title: 'Santa Claus rally window ends', desc: 'The last five trading days of December and the first two of January end with the Jan 5 session.' }
+      ko: { title: '산타클로스 랠리 구간 종료', desc: '12월 마지막 5거래일과 1월 첫 2거래일(1월 5일까지) 구간이 끝납니다. 이날 미 12월 ISM 제조업지수도 나옵니다.' },
+      en: { title: 'Santa Claus rally window ends', desc: 'The last five trading days of December and the first two of January end with the Jan 5 session, which also brings the December ISM manufacturing index.' }
+    },
+    {
+      id: 'ism', at: '2027-01-06T00:00:00+09:00', cat: 'data', imp: 'medium',
+      ko: { title: '미 12월 ISM 제조업지수 (현지 1월 5일 10:00 ET)', desc: '산타클로스 랠리 구간이 끝나는 1월 5일(현지) 발표됩니다.' },
+      en: { title: 'US December ISM manufacturing (10:00 am ET Jan 5)', desc: 'Released Jan 5 (US), the day the Santa Claus rally window ends.' }
     },
     {
       id: 'genius', at: '2027-01-18T00:00:00+09:00', cat: 'crypto', imp: 'medium',

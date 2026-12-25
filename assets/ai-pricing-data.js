@@ -1,9 +1,11 @@
-/* AI 모델 API 단가 데이터 — 2026-12-25 확인, USD / 1M tokens, Standard(리스트) 단가
+/* AI 모델 API 단가 데이터 — 2026-12-26 확인(12-25 데이터 + Kimi K3.2 Flash·Ling 3.3 Flash), USD / 1M tokens, Standard(리스트) 단가
    · Google   https://ai.google.dev/gemini-api/docs/pricing  (Gemini Helium / 4 Neon / 4 Carbon)
    · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
    · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Cyber / 6.2 Sol / 6.1 Terra / 6 Luna)
    · DeepSeek https://api-docs.deepseek.com/quick_start/pricing (V4.1 Flash, 피크 단가, 비수기 50%)
    · Mistral / Prime Intellect / NVIDIA / Meta: 각 공식 발표·OpenRouter (확인일 2026-12-25)
+   · Moonshot Kimi K3.2 Flash: OpenRouter https://openrouter.ai/moonshotai/kimi-k3.2-flash (12/25 등록)
+   · inclusionAI Ling 3.3 Flash: Ant Ling 가격·HF 모델 카드 https://huggingface.co/inclusionAI/Ling-3.3-flash (12/25)
    값이 바뀌면 이 파일만 고치면 모든 AI 비용 페이지·허브에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -114,6 +116,18 @@
       context: '1M', aa: 40, batch: false, longAt: 0,
       note: '422B(활성 24B) 오픈웨이트. OpenRouter 기여 티어는 $0.084/$0.24.'
     },
+    'kimi-k3.2-flash': {
+      vendor: 'Moonshot', name: 'Kimi K3.2 Flash', short: 'Kimi K3.2 Flash',
+      input: 0.30, cached: 0.006, output: 1.20,
+      context: '1M', aa: null, batch: false, longAt: 0,
+      note: '이미지·영상 네이티브. Moonshot 자체 API는 영업 문의(셀프서브 전), OpenRouter 12/25 등록($0.30/$1.20/캐시 $0.006). 가중치는 향후 몇 주. 출력이 길어 과제당 비용 주의.'
+    },
+    'ling-3.3-flash': {
+      vendor: 'inclusionAI', name: 'Ling 3.3 Flash', short: 'Ling 3.3 Flash',
+      input: 0.35, cached: 0.035, output: 1.40,
+      context: '1M', aa: 41, batch: false, longAt: 0,
+      note: '560B(활성 25B) MIT 오픈웨이트. AA 지능지수 v5.1.1 41(모델 카드 인용). OpenRouter·ZenMux $0.35/$1.40/캐시 $0.035. 과제당 출력 19.5만 토큰.'
+    },
     'cascade-3-30b': {
       vendor: 'NVIDIA', name: 'Nemotron-Labs Cascade-3-30B-A3B', short: 'Cascade-3-30B',
       input: null, cached: null, output: null,
@@ -211,6 +225,6 @@
     ratesFor: ratesFor,
     cost: cost,
     blended: blended,
-    checked: '2026-12-25'
+    checked: '2026-12-26'
   };
 })();
