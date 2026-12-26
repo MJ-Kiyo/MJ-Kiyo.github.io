@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-26 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-27 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -50,6 +50,11 @@
       en: { title: 'Deribit bitcoin options expiry (08:00 UTC) (settled)', desc: 'Result: bitcoin settled at $49,697.15 and ether at $1,572.20. About $10 billion (roughly 195,000 BTC) expired: $302.85 below the $50,000 strike, so every call at or above $50,000 expired worthless, and $10,303 below the $60,000 max pain. 4,667 BTC of $50,000 puts paid $302.85 per bitcoin (about $1.4 million).' }
     },
     {
+      id: 'hezbollah', at: '2026-12-27T06:00:00+09:00', cat: 'geopolitics', imp: 'medium',
+      ko: { title: '이스라엘, 베이루트 남쪽에서 헤즈볼라 참모총장 빌랄 아부 이사 타격', desc: '12월 26일(현지시간) 도하트 알호스 공습. 6월 휴전 이후 베이루트 근교 첫 타격이자 새 아이젠코트 내각 이후 최대입니다. 유가는 휴장으로 12월 24일 브렌트 90.80달러·WTI 80.93달러 그대로이며, 월요일 개장에서 이란·호르무즈 반응이 첫 변수입니다.' },
+      en: { title: 'Israel strikes Hezbollah chief of staff Bilal Abu Issa south of Beirut', desc: 'Dohat al-Hoss strike on Dec 26 local time — the first near Beirut since the June ceasefire and the largest under PM Eisenkot. Oil was closed at Brent $90.80 and WTI $80.93 from Dec 24; Monday\'s open is the first test of Iran and Hormuz risk.' }
+    },
+    {
       id: 'reopen', at: '2026-12-28T09:00:00+09:00', cat: 'market', imp: 'high',
       ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '12월 28일(월) 미국과 한국 증시가 재개장하고 코스피 배당기준일입니다. 같은 날 미 11월 도매재고·12월 텍사스 연은 제조업지수, 2년·5년 국채 입찰, 연준 H.4.1(한국시간 12월 29일 06:30)이 나오고, 코인베이스 익스플로잇 뉴스에 대한 코인(COIN) 주가 첫 반응이 나옵니다.' },
       en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'US and Korean markets reopen on Monday, Dec 28, which is also the KOSPI dividend record date. The same day brings November wholesale inventories, the December Dallas Fed index, 2-year and 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29); COIN gets its first session to react to the exploit news.' }
@@ -61,18 +66,28 @@
     },
     {
       id: 'exdiv', at: '2026-12-29T09:00:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '코스피 배당락일', desc: '코스피 배당락일. 이어 미국 10월 케이스-쉴러 주택가격지수(한국시간 12월 30일 00:00), 12월 컨퍼런스보드 소비자신뢰지수, 7년 국채 입찰이 나옵니다.' },
-      en: { title: 'KOSPI ex-dividend date', desc: 'KOSPI ex-dividend date. The same US session brings the October Case-Shiller home price index (00:00 KST Dec 30), the December Conference Board consumer confidence reading and a 7-year Treasury auction.' }
+      ko: { title: '코스피 배당락일', desc: '코스피 배당락일. 이어 미국 10월 케이스-쉴러 주택가격지수(한국시간 12월 30일 00:00)와 7년 국채 입찰이 나옵니다. 12월 컨퍼런스보드 소비자신뢰지수는 이미 12월 22일 92.2로 발표됐습니다.' },
+      en: { title: 'KOSPI ex-dividend date', desc: 'KOSPI ex-dividend date. The same US session brings the October Case-Shiller home price index (00:00 KST Dec 30) and a 7-year Treasury auction. The December Conference Board consumer confidence reading was already released on Dec 22 at 92.2.' }
     },
     {
       id: 'data-dec29', at: '2026-12-30T00:00:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 10월 케이스-쉴러 주택가격 · 12월 컨퍼런스보드 소비자신뢰 · 7년 국채 입찰', desc: '현지 12월 29일 발표. 소비자신뢰지수는 12월 소비 심리를 가늠하는 연말 마지막 지표입니다.' },
-      en: { title: 'US October Case-Shiller, December consumer confidence & 7-year auction', desc: 'Released Dec 29 (US). Consumer confidence is the last read on December spending sentiment before year-end.' }
+      ko: { title: '미 10월 케이스-쉴러 주택가격 · 7년 국채 입찰', desc: '현지 12월 29일 발표. 케이스-쉴러 20개 도시(예상 전년 대비 +2.4%, 직전 +2.6%)와 FHFA 주택가격, 7년물 440억 달러 입찰. 12월 소비자신뢰지수는 12월 22일 92.2로 이미 발표됐습니다.' },
+      en: { title: 'US October Case-Shiller & 7-year auction', desc: 'Released Dec 29 (US): October Case-Shiller 20-city (+2.4% y/y expected vs +2.6% prior), FHFA house prices and a $44 billion 7-year auction. December consumer confidence was already released on Dec 22 at 92.2.' }
     },
     {
       id: 'chicago-pmi', at: '2026-12-30T23:45:00+09:00', cat: 'data', imp: 'low',
       ko: { title: '미 12월 시카고 PMI', desc: '현지 12월 30일 09:45 ET. 11월 57.4에 이어 제조업 체감 지표입니다.' },
       en: { title: 'US December Chicago PMI', desc: '9:45 am ET Dec 30, following November\'s 57.4.' }
+    },
+    {
+      id: 'kr-close', at: '2026-12-30T15:30:00+09:00', cat: 'market', imp: 'low',
+      ko: { title: '2026년 한국 증시 마지막 거래일 (연말 폐장)', desc: '코스피·코스닥 2026년 최종 매매거래일로 15:30 장을 마칩니다. 12월 31일은 연말 휴장일이며 결제일에서도 제외됩니다.' },
+      en: { title: 'Final Korean trading day of 2026', desc: 'KOSPI and KOSDAQ close the 2026 book at 15:30. Dec 31 is a year-end market holiday and is excluded from settlement.' }
+    },
+    {
+      id: 'kr-holiday', at: '2026-12-31T09:00:00+09:00', cat: 'market', imp: 'low',
+      ko: { title: '한국 증시 연말 휴장 · 2027년 첫 장은 1월 4일 10시', desc: '12월 31일은 휴장이며 결제일도 아닙니다. 2027년 첫 거래일인 1월 4일(월)은 개장식 때문에 정규장이 오전 10시에 열립니다(1시간 순연).' },
+      en: { title: 'Korean market year-end holiday · first 2027 session Jan 4 at 10:00', desc: 'Dec 31 is a market holiday and not a settlement day. On Jan 4, the first session of 2027, the regular market opens at 10:00 due to the opening ceremony.' }
     },
     {
       id: 'fomc-minutes', at: '2026-12-31T04:00:00+09:00', cat: 'fomc', imp: 'high',
