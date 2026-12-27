@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-27 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-28 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -46,23 +46,28 @@
     },
     {
       id: 'deribit', at: '2026-12-25T17:00:00+09:00', cat: 'crypto', imp: 'high',
-      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC) (정산 완료)', desc: '결과: 비트코인 정산가 4만 9,697.15달러, 이더리움 1,572.20달러. 약 100억 달러(19만 5,000 BTC 안팎)가 만기됐고, 정산가는 5만 달러 행사가보다 302.85달러 낮아 5만 달러 이상 콜은 모두 무가치가 됐습니다. 최대 통증 6만 달러와는 1만 303달러 차이. 5만 달러 풋 4,667 BTC에는 비트코인당 302.85달러(약 140만 달러)가 지급됐습니다.' },
+      ko: { title: '데리비트 비트코인 옵션 만기 (08:00 UTC) (정산 완료)', desc: '결과: 비트코인 정산가 4만 9,697.15달러, 이더리움 1,572.20달러. 약 100억 달러(19만 5,000 BTC 안팎)가 만기됐고, 정산가는 5만 달러 행사가보다 302.85달러 낮아 5만 달러 이상 콜은 모두 무가치가 됐습니다. 맥스 페인(Max Pain) 6만 달러와는 1만 303달러 차이. 5만 달러 풋 4,667 BTC에는 비트코인당 302.85달러(약 140만 달러)가 지급됐습니다.' },
       en: { title: 'Deribit bitcoin options expiry (08:00 UTC) (settled)', desc: 'Result: bitcoin settled at $49,697.15 and ether at $1,572.20. About $10 billion (roughly 195,000 BTC) expired: $302.85 below the $50,000 strike, so every call at or above $50,000 expired worthless, and $10,303 below the $60,000 max pain. 4,667 BTC of $50,000 puts paid $302.85 per bitcoin (about $1.4 million).' }
     },
     {
       id: 'hezbollah', at: '2026-12-27T06:00:00+09:00', cat: 'geopolitics', imp: 'medium',
-      ko: { title: '이스라엘, 베이루트 남쪽에서 헤즈볼라 참모총장 빌랄 아부 이사 타격', desc: '12월 26일(현지시간) 도하트 알호스 공습. 6월 휴전 이후 베이루트 근교 첫 타격이자 새 아이젠코트 내각 이후 최대입니다. 유가는 휴장으로 12월 24일 브렌트 90.80달러·WTI 80.93달러 그대로이며, 월요일 개장에서 이란·호르무즈 반응이 첫 변수입니다.' },
-      en: { title: 'Israel strikes Hezbollah chief of staff Bilal Abu Issa south of Beirut', desc: 'Dohat al-Hoss strike on Dec 26 local time — the first near Beirut since the June ceasefire and the largest under PM Eisenkot. Oil was closed at Brent $90.80 and WTI $80.93 from Dec 24; Monday\'s open is the first test of Iran and Hormuz risk.' }
+      ko: { title: '이스라엘, 베이루트 남쪽에서 헤즈볼라 참모총장 빌랄 아부 이사 타격 (지난 사건)', desc: '12월 26일(현지시간) 도하트 알호스 공습. 6월 휴전 이후 베이루트 근교 첫 타격이자 새 아이젠코트 내각 이후 최대입니다. 이후 호르무즈해협에서 유조선 피격이 이어졌고(UKMTO 12월 27일 19:02 GMT 카사브 북동쪽 18해리), 이란은 유조선 4척이 기뢰에 닿았다고 주장했지만 기뢰 피격은 확인되지 않았습니다.' },
+      en: { title: 'Israel strikes Hezbollah chief of staff Bilal Abu Issa south of Beirut (past event)', desc: 'Dohat al-Hoss strike on Dec 26 local time — the first near Beirut since the June ceasefire and the largest under PM Eisenkot. Tanker strikes near the Strait of Hormuz followed (UKMTO, 19:02 GMT Dec 27, 18 nm northeast of Khasab); Iran claimed four tankers hit naval mines, but no mine strike has been confirmed.' }
+    },
+    {
+      id: 'hormuz-dec28', at: '2026-12-28T04:02:00+09:00', cat: 'geopolitics', imp: 'medium',
+      ko: { title: '호르무즈 유조선 또 피격 · 트럼프 칩 수출통제법 서명 거부', desc: 'UKMTO는 12월 27일 19:02 GMT(한국시간 12월 28일 04:02) 오만 카사브 북동쪽 18해리에서 유조선 1척이 미상 발사체에 맞았다고 밝혔습니다. 같은 날 트럼프 대통령은 수출통제현대화법에 서명하지 않겠다면서 거부권도 쓰지 않겠다고 해 1월 1일 자동 발효가 확정됐습니다. 미국의 이란 직접 대화 제안에는 이란 응답이 없고, 후티는 제다·리야드 발전소 공격을 주장했습니다.' },
+      en: { title: 'Another tanker hit near Hormuz · Trump refuses to sign chip export bill', desc: 'UKMTO reported a tanker struck by an unknown projectile at 19:02 GMT on Dec 27 (04:02 KST Dec 28), 18 nm northeast of Khasab, Oman. The same day Trump said he would not sign the Export Controls Modernization Act but would not veto it, so it becomes law on Jan 1. Iran has not replied to the US direct-talks letter, and Houthis claimed attacks on Jeddah and Riyadh power stations.' }
     },
     {
       id: 'reopen', at: '2026-12-28T09:00:00+09:00', cat: 'market', imp: 'high',
-      ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '12월 28일(월) 미국과 한국 증시가 재개장하고 코스피 배당기준일입니다. 같은 날 미 11월 도매재고·12월 텍사스 연은 제조업지수, 2년·5년 국채 입찰, 연준 H.4.1(한국시간 12월 29일 06:30)이 나오고, 코인베이스 익스플로잇 뉴스에 대한 코인(COIN) 주가 첫 반응이 나옵니다.' },
-      en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'US and Korean markets reopen on Monday, Dec 28, which is also the KOSPI dividend record date. The same day brings November wholesale inventories, the December Dallas Fed index, 2-year and 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29); COIN gets its first session to react to the exploit news.' }
+      ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '12월 28일(월) 미국과 한국 증시가 재개장하고 코스피 배당기준일입니다. 주말 사이 트럼프 대통령의 칩 수출통제법 서명 거부(1월 1일 자동 발효), 호르무즈 유조선 피격, SK하이닉스 HBM4E 양산·딥시크 화웨이 칩 뉴스가 나왔습니다. 같은 날 미 11월 상품수지·소매·도매재고(8:30 ET), 12월 댈러스 연은 제조업지수, 2년(690억 달러)·5년(700억 달러) 국채 입찰, 연준 H.4.1(한국시간 12월 29일 06:30)이 나오고, 코인(COIN) 주가의 익스플로잇 첫 반응도 나옵니다.' },
+      en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'US and Korean markets reopen on Monday, Dec 28, the KOSPI dividend record date. Over the weekend Trump declined to sign the chip export bill (law Jan 1), a tanker was hit near Hormuz, and SK hynix started HBM4E mass production as DeepSeek turned to Huawei chips. The same day brings the November goods trade balance and retail and wholesale inventories (08:30 ET), the December Dallas Fed index, $69 billion of 2-year and $70 billion of 5-year auctions and the Fed H.4.1 (06:30 KST Dec 29), plus COIN\'s first session to react to the exploit.' }
     },
     {
       id: 'data-dec28', at: '2026-12-28T22:30:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 11월 도매재고 · 12월 텍사스 연은 제조업지수', desc: '현지 12월 28일 발표. 2년·5년 국채 입찰과 연준 H.4.1(한국시간 12월 29일 06:30)도 같은 날 나옵니다.' },
-      en: { title: 'US November wholesale inventories & December Dallas Fed', desc: 'Released Dec 28 (US). 2-year and 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29) follow the same day.' }
+      ko: { title: '미 11월 상품수지 속보치·소매·도매재고 · 12월 댈러스 연은 제조업지수', desc: '현지 12월 28일 08:30 ET. 2년물 690억 달러·5년물 700억 달러 국채 입찰과 연준 H.4.1(한국시간 12월 29일 06:30)도 같은 날 나옵니다.' },
+      en: { title: 'US November advance goods trade balance, retail and wholesale inventories & December Dallas Fed', desc: '08:30 ET Dec 28. $69 billion of 2-year and $70 billion of 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29) follow the same day.' }
     },
     {
       id: 'exdiv', at: '2026-12-29T09:00:00+09:00', cat: 'market', imp: 'low',
@@ -91,8 +96,13 @@
     },
     {
       id: 'fomc-minutes', at: '2026-12-31T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: '12월 8~9일 FOMC 의사록 (현지 12월 30일 14:00 ET)', desc: '한국시간 12월 31일 04:00 공개. 1월 27일 25bp 인상 확률이 85~86%까지 오른 가운데, 2027년 인상 경로와 12월 인상 배경에 대한 위원들 발언이 담깁니다.' },
-      en: { title: 'FOMC minutes for Dec 8–9 (2:00 pm ET Dec 30)', desc: 'Released 04:00 KST Dec 31. With January hike odds at 85–86%, the minutes show how far the committee leans toward more hikes in 2027.' }
+      ko: { title: '12월 8~9일 FOMC 의사록 (현지 12월 30일 14:00 ET)', desc: '한국시간 12월 31일 04:00 공개. 1월 27일 25bp 인상 확률이 86%인 가운데, 2027년 인상 경로와 12월 인상 배경에 대한 위원들 발언이 담깁니다.' },
+      en: { title: 'FOMC minutes for Dec 8–9 (2:00 pm ET Dec 30)', desc: 'Released 04:00 KST Dec 31. With January hike odds at 86%, the minutes show how far the committee leans toward more hikes in 2027.' }
+    },
+    {
+      id: 'china-pmi', at: '2026-12-31T10:30:00+09:00', cat: 'data', imp: 'medium',
+      ko: { title: '중국 12월 제조업·비제조업 PMI', desc: '베이징 시간 12월 31일 09:30(한국시간 10:30) 발표. 미국 칩 수출통제법의 1월 1일 발효를 앞둔 중국 경기 지표입니다.' },
+      en: { title: 'China December manufacturing and non-manufacturing PMI', desc: 'Released 09:30 Beijing time (10:30 KST) on Dec 31, ahead of the US chip bill taking effect Jan 1.' }
     },
     {
       id: 'claims-dec31', at: '2026-12-31T22:30:00+09:00', cat: 'data', imp: 'medium',
@@ -101,8 +111,8 @@
     },
     {
       id: 'chipbill', at: '2027-01-01T09:00:00+09:00', cat: 'geopolitics', imp: 'medium',
-      ko: { title: '뉴욕증시 신정 휴장 · 칩 수출통제법 처리 시한(일정표 기준)', desc: '현지 1월 1일. 트럼프 대통령이 서명 의사를 밝힌 대중국 칩 수출통제법의 처리 시한이 제3자 일정표(아드미럴마켓·프리마켓레터)에 이 날짜로 잡혀 있습니다. 서명 또는 거부와 중국의 대응이 반도체 수급의 첫 변수입니다.' },
-      en: { title: 'NYSE closed for New Year · chip-bill deadline (per schedules)', desc: 'Jan 1 (US). Third-party calendars (Admiral Markets, Premarket Letter) mark Jan 1 as the deadline for the China chip export control bill Trump has said he will sign; a signature or veto and China\'s response are the first variable for chip supply.' }
+      ko: { title: '뉴욕증시 신정 휴장 · 칩 수출통제법, 서명 없이 자동 발효', desc: '현지 1월 1일. 트럼프 대통령이 12월 27일 서명하지 않겠다고 밝혔지만 거부권도 쓰지 않아, 12월 21일 송부된 수출통제현대화법이 일요일을 제외한 10일 뒤인 1월 1일 서명 없이 발효됩니다(상원 만장일치·하원 331-0). 중국은 반제를 경고했고, 삼성전자·SK하이닉스 중국 공장 연간 라이선스는 12월 31일 만료됩니다.' },
+      en: { title: 'NYSE closed for New Year · chip export bill becomes law without a signature', desc: 'Jan 1 (US). Trump said on Dec 27 he would not sign the Export Controls Modernization Act but would not veto it, so the bill sent to him on Dec 21 becomes law automatically on Jan 1, ten days excluding Sundays after presentment (Senate unanimous, House 331–0). China has warned of countermeasures; Samsung and SK hynix China licences expire Dec 31.' }
     },
     {
       id: 'santa', at: '2027-01-05T09:00:00+09:00', cat: 'market', imp: 'low',

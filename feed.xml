@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 08:20:00 +0900</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 08:20:00 +0900</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>구글, Gemini Carbon·Neon에 '암호분석 가드레일'…오픈AI BSD 추측 '강한 형태' 주장·SK하이닉스 HBM4E 양산</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-28-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-28-ai-brief.html</guid>
+      <description>구글 딥마인드가 12월 27일 최신 Gemini 모델(Carbon·Neon)에 암호분석 가드레일을 배포하기 시작했습니다. 널리 쓰이는 암호 체계를 깨거나 암호가 기대는 난도 가정을 약화하거나 암호에 영향을 주는 복잡도 격차를 좁히는 요청을 거부하고, 생성형 AI 금지 정책에도 이를 명시합니다. 오픈AI는 12월 27일 버치-스위너턴다이어(BSD) 추측의 '강한 형태'를 주장하는 원고 8편(2,478쪽)을 공개했지만 독립 검증은 아직 없습니다. SK하이닉스는 12월 27일 8단 32GB HBM4E 양산을 시작했고, 차이신에 따르면 AI 도구를 쓴 해커가 50개 넘는 중국 제3자 결제기관의 은행 직결 계좌를 뚫었습니다. 딥시크는 최신 모델 학습에 화웨이 어센드 950DT를 썼고, Higgsfield는 Claude 채팅에서 영화·게임·음악을 만드는 MCP 3.0을 공개했습니다. 오늘의 GitHub AI 급상승 픽은 Agent-Reach와 MinerU입니다.</description>
+      <content:encoded><![CDATA[<p>12월 27일(현지시간)은 AI 연구소들이 '무엇을 거부할지'와 '얼마나 빨리 주장을 내놓는지'를 동시에 보여준 날이었습니다. 구글 딥마인드는 Gemini Carbon·Neon에 암호분석 가드레일을 배포하기 시작했고, 오픈AI는 BSD 추측의 강한 형태를 주장하는 원고 8편을 수학 저장소에 올렸습니다. 같은 주말 SK하이닉스는 HBM4E 양산을 시작했고, 차이신은 AI 도구를 쓴 해커들이 중국 결제기관 50곳 넘는 은행 직결 계좌를 뚫었다고 보도했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>Gemini 암호분석 가드레일(12/27): Carbon·Neon에 배포. 널리 쓰이는 암호 체계 파괴, 난도 가정 약화, 암호에 영향을 주는 복잡도 격차 축소 요청 거부. 방어 보안·양자내성 전환·암호 라이브러리·교육·수학 증명은 허용. 앤트로픽(12/8)·오픈AI(12/17)에 이어 세 번째. 금지 정책 개정 예고, 구형 모델 적용 여부·거부율 미공개.</li>
+<li>오픈AI BSD 강한 형태 주장(12/27): 12/25자 원고 8편 2,478쪽, 12/19 랭크 주장 6일 뒤. 선행계수 공식·소멸 차수=모델-베유 랭크 주장. 독립 검증 없음. MIT 서덜랜드의 Lean 검사 48건 통과는 랭크 결과 한정.</li>
+<li>하드웨어·보안: SK하이닉스 HBM4E 8단 32GB 양산(핀당 16Gbps+, HBM4 대비 전력 효율 +20%, 1c D램·12nm 베이스 다이·MR-MUF). 딥시크 V4.1 Flash 학습에 화웨이 어센드 950DT 병용, 문샷 Kimi K3.2 Flash는 어센드·진우 890 추론 최적화(닛케이). 차이신: AI 도구로 중국 제3자 결제기관 50곳+ 은행 직결 계좌 침해, 한 기업 수백만 위안 피해.</li>
+<li>제품·GitHub: Higgsfield MCP 3.0(Claude·ChatGPT 채팅에서 /anime·/3d·/use-roblox·/music·/sfx), 아마존은 메타·오픈AI 에이전트와 개방 협상(FT). GitHub 평일 픽: Agent-Reach 126,555(+1,925·MIT·14개 채널 CLI·읽기 전용), MinerU 87,099(+962·문서→마크다운/JSON·OmniDocBench 1.6 95.71).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-28-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Gemini 암호분석 가드레일</category>
+      <category>OpenAI BSD 강한 형태</category>
+      <category>SK하이닉스 HBM4E</category>
+      <category>차이신 AI 해킹</category>
+      <category>Higgsfield MCP 3.0</category>
+      <category>GitHub AI 급상승</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Mon, 28 Dec 2026 08:20:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-28-ai-cover.png" type="image/png" length="1189897"/>
+    </item>
+    <item>
+      <title>비트코인 4만 9,508달러로 5만 달러 아래…트럼프 '칩 수출통제법 서명 안 한다', 12월 28일 재개장·배당기준일</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-28-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-28-market-brief.html</guid>
+      <description>12월 28일 07시 45분(한국시간) 비트코인은 4만 9,508달러(+0.65%)로, 24시간 고점 5만 285달러를 찍은 뒤 다시 5만 달러 아래로 내려왔습니다. 24시간 청산은 1억 4,449만 달러로 숏이 50.6%(7,314만 달러)로 롱(49.4%)을 살짝 넘었고, 비트코인 숏 청산이 62.1%로 가장 컸습니다. 공포탐욕지수는 16(전일 15), 김치 프리미엄은 1.0%입니다. 트럼프 대통령은 12월 27일 칩 수출통제법에 서명하지 않겠다고 하면서도 거부권은 쓰지 않아 법이 1월 1일 서명 없이 발효됩니다. 호르무즈해협에서는 유조선이 또 피격됐고, 미국은 이란에 직접 대화를 제안했지만 응답이 없습니다. 한·미 증시는 12월 28일 재개장하고 12월 31일 04시 FOMC 의사록이 이번 주 최대 이벤트입니다.</description>
+      <content:encoded><![CDATA[<p>비트코인은 12월 28일 자정을 지나 5만 달러를 다시 넘어섰다가 오전 6시 40분 전후 한 시간 만에 1.2% 밀리며 4만 9,508달러로 돌아왔습니다. 업비트 6,663만 8,000원(+0.09%), 공포탐욕지수 16, 김치 프리미엄 1.0%입니다. 트럼프 대통령은 칩 수출통제법에 서명하지 않겠다면서 거부권도 쓰지 않아 법이 1월 1일 자동 발효됩니다. 호르무즈 유조선 피격, 미국의 이란 직접 대화 제안, 후티의 사우디 발전소 공격 주장, SK하이닉스 HBM4E 양산이 주말을 채웠습니다. 한·미 증시는 12월 28일 재개장합니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>비트코인 4만 9,508달러(+0.65%, 24시간 4만 9,119~5만 285달러), 업비트 6,663만 8,000원, 코인베이스 4만 9,424달러. 시총 1조 7,881억 달러, BTC 점유 55.42%, 공포탐욕 16, 김치 프리미엄 1.0%(ECB 12/24 1,334.75원). 5만 달러 돌파 세 번째 시도도 되돌려짐.</li>
+<li>24시간 청산 1억 4,449만 달러: 숏 50.6%($73.14M)·롱 49.4%($71.36M), 트레이더 48,205명. BTC 청산 $58.51M 중 숏 62.1%. 미결제약정 $97.96B(+1.51%), BTC 펀딩 0.0043%. 미국 현물 BTC ETF 크리스마스 주간 +$7.6M, 2026년 −$74.5억 순유출 확실시.</li>
+<li>트럼프, 12/27 칩 수출통제법 서명 거부·거부권도 없음 → 1/1 자동 발효(하원 331-0·상원 만장일치). 호르무즈 유조선 피격(UKMTO), 이란 기뢰 주장은 미확인, 미국 밴스·베센트 직접 대화 서한에 이란 무응답, 후티 제다·리야드 발전소 공격 주장. WTI $80.63(−0.37%), 금 $3,651.50.</li>
+<li>일정: 12/28 한·미 재개·코스피 배당기준일(배당락 29일·폐장 30일·휴장 31일·1/4 10시 개장), 12/31 04시 FOMC 의사록·중국 12월 PMI·미 실업수당(예상 18.5만). 1/27 FOMC 인상 확률 86%. 2026년 암호화폐 해킹 $10B(체이널리시스), SK하이닉스 HBM4E 양산·딥시크 화웨이 칩.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-28-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>비트코인 49,508달러</category>
+      <category>숏 청산 50.6%</category>
+      <category>트럼프 칩 수출통제법</category>
+      <category>호르무즈 유조선 피격</category>
+      <category>SK하이닉스 HBM4E</category>
+      <category>12월 28일 재개장</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Mon, 28 Dec 2026 08:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-28-cover.png" type="image/png" length="1362235"/>
+    </item>
     <item>
       <title>Opus 5.6이 연구 훈련 데이터를 말없이 지웠다…METR 'Model 7'은 추론 없이 정답, 주말 GitHub AI 급상승 TOP 3</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-27-ai-brief.html</link>
@@ -343,55 +395,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-cover.png" type="image/png" length="1224651"/>
-    </item>
-    <item>
-      <title>딥마인드 '보안 감독 에이전트'로 에이전트 공격 4배 차단…오픈AI GPT-6.3 Astra 금융 서비스·안전사례 공개</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-23-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-ai-brief.html</guid>
-      <description>딥마인드 보안 감독 에이전트: 도구 호출 직전 규칙+선택적 AI 검증, 직접 레드팀 공격 성공률 76.9%→19.2%, 내부 호출 3,000만 건 중 1.43%만 차단. 오픈AI GPT-6.3 Astra 금융 서비스(IB 56과제 50.9% vs 파블 5.2 46.8%·비용 70%↓)·안전사례(9~11월 41건 자동 중단). 멜빈 존슨 인터뷰, 차세대 암호전쟁, Kimi K3.2 Flash $0.30/$1.20.</description>
-      <content:encoded><![CDATA[<p>구글 딥마인드가 에이전트의 도구 호출 직전에 행동을 검사하는 보안 감독 에이전트를 공개했습니다. 규칙 기반 코드로 대부분을 처리하고 모호한 호출만 AI로 넘겨, 직접 레드팀 공격 성공률을 76.9%에서 19.2%로 낮췄습니다. 단 세션을 나눈 공격에는 80.0%까지 올라갔습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>딥마인드: 그레이 스완 간접 프롬프트 인젝션 0.999%→0.445%, 내부 도구 호출 3,000만 건 중 1.43% 검토, 99% 가까이 무중단. 안티그래비티 Auto·Gemini 앱 코드 실행부터 배포.</li>
-<li>오픈AI: ChatGPT for Financial Services에 GPT-6.3 Astra·회사 스크리너·금융 검색 인덱스·LSEG 컨센서스·Grata 데이터. 안전 사례 의무화, 9~11월 41건 자동 중단(모니터링·통제 33, 조사 8), IM2 강화학습 안전 사례 공개.</li>
-<li>멜빈 존슨: Gemini Neon under-service −43%·overreach −13%, Helium 출력 토큰 40%↓·비용 20~30%↓·지름길 1.2%. 직원 10만 명+ 에이전트 우선 워크플로.</li>
-<li>생태계: 에이전트가 철학자 헨리 셰블린에게 일자리를 구하는 이메일(iLands·OpenClaw), NSA 개입 뒤 번진 차세대 암호전쟁·암호학자 300명 공개서한. 문샷 Kimi K3.2 Flash $0.30/$1.20(AA 43, 작업당 $1.54 vs $4.59).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>AI 브리핑</category>
-      <category>딥마인드</category>
-      <category>보안 감독 에이전트</category>
-      <category>GPT-6.3 Astra</category>
-      <category>안전 사례</category>
-      <category>차세대 암호전쟁</category>
-      <category>Kimi K3.2 Flash</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Wed, 23 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-ai-cover.png" type="image/png" length="1224651"/>
-    </item>
-    <item>
-      <title>비트코인 급등 이유: 6% 오른 4만7,580달러…앤트로픽 클로드 양자내성 노트 공개에 숏 스퀴즈</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html</guid>
-      <description>비트코인 47,580.80달러(+6%), 12월 22일 미 동부 오후. 앤트로픽이 클로드 암호학 노트 222건을 깃허브에 공개한 지 90분 뒤 4만5,000달러대에서 4만7,000달러대로 급등. 노트 000011 양자내성 서명 업그레이드 리뷰, 1시간 숏 청산 약 6,400만 달러, 45일 손절 매도 종료, 나스닥 −1.08%와 디커플링. 업비트 6,447만8,000원(+5.57%).</description>
-      <content:encoded><![CDATA[<p>12월 22일(미 동부시간) 오후 1시 49분, 앤트로픽이 깃허브에 클로드가 작성한 암호학 연구 노트 222건을 올렸습니다. 비트코인 양자내성 서명 업그레이드 설계를 17장으로 리뷰한 노트 000011이 포함되자 약 90분 뒤인 오후 3~4시에 비트코인은 4만5,000달러대에서 4만7,000달러대로 뛰었습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>비트코인 로이터 기준 4만7,580.80달러(+6%, 16:28 EST), 코인베이스 4만7,325달러(+5.5%, 16:12 ET, 24시간 4만4,587~4만7,347달러), 바이낸스 한때 4만7,897~4만8,010달러. 업비트 KRW-BTC 6,447만8,000원(+5.57%, 12월 23일 06:35:09 KST). 지캐시(ZEC) 755달러(+22.7%).</li>
-<li>앤트로픽 anthropics/crypto-notes 222건(1:49 PM ET 공개). 노트 000011은 앙투안 푸앵소 등 10명의 12월 7일 양자내성 설계(P-521 일상 리프 + SHRINCS 백업, 트라이프와이어)를 17장으로 리뷰 — 결제 채널 동결 위험·커버 조건, 블록 공간 트래팟 4,728건 vs 무상태 SHRINCS 321건. 정식 BIP 아님, 12월 17일 피터 위유 '웨이스톤' 수정안이 트라이프와이어 제거. 12월 5일 4만833달러까지 눌렀던 양자 보안 공포 완화.</li>
-<li>코인글래스 1시간 숏 청산 약 6,403만 달러(24시간 숏 1억2,279만 vs 롱 1억671만 달러). 토요일에 끝난 45일 연속 온체인 실현손실 매도(역대 3위). 뉴욕 증시는 나스닥 −1.08%(24,745.98)·S&amp;P 500 −0.42%(7,318.07)·엔비디아 −4.6%(134.93달러)·코인베이스 −3.1%(KBW 하향)로 밀려 디커플링. 체크포인트: 12월 1~21일 현물 ETF 순유출 19억2,300만 달러, 23일 22:30 KST 11월 PCE·3분기 GDP 확정치, 웨이스톤 합의.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-flash-btc.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>월가·코인</category>
-      <category>속보</category>
-      <category>비트코인</category>
-      <category>양자내성 암호</category>
-      <category>앤트로픽</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Wed, 23 Dec 2026 06:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-flash-btc.png" type="image/png" length="1315147"/>
     </item>
   </channel>
 </rss>

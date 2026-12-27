@@ -27,7 +27,7 @@
 <meta property="og:title" content="Kimchi Premium Calculator &amp; Live KRW–USD Crypto Gap Hub | WallSt &amp; Coin Daily">
 <meta property="og:description" content="Compare Upbit KRW prices with global USD prices (Coinbase) and the dollar–won rate in real time. See the kimchi premium, implied exchange rate, price gap and USD/KRW conversions for Bitcoin, Ethereum, XRP, Solana and USDT — with a manual calculator and a dated snapshot fallback.">
 <meta property="og:url" content="https://mj-kiyo.github.io/en/live/kimchi-premium/">
-<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-27-cover.png">
+<meta property="og:image" content="https://mj-kiyo.github.io/assets/images/2026-12-28-cover.png">
 <meta property="og:image:width" content="1344">
 <meta property="og:image:height" content="756">
 <meta property="og:image:alt" content="The magazine headline 'BACK BELOW $50K' above a brushed-metal bitcoin coin embossed with a ₿, engraved circuit traces and a toothed rim standing on a dark graphite trading desk, with a cracked glass '50,000' board crossed by a thin red descending line and gold candlestick charts behind">
@@ -36,7 +36,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kimchi Premium Calculator &amp; Live KRW–USD Crypto Gap Hub | WallSt &amp; Coin Daily">
 <meta name="twitter:description" content="Compare Upbit KRW prices with global USD prices (Coinbase) and the dollar–won rate in real time. See the kimchi premium, implied exchange rate, price gap and USD/KRW conversions for Bitcoin, Ethereum, XRP, Solana and USDT — with a manual calculator and a dated snapshot fallback.">
-<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-27-cover.png">
+<meta name="twitter:image" content="https://mj-kiyo.github.io/assets/images/2026-12-28-cover.png">
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101216" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314487f'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='30' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E">
@@ -65,7 +65,7 @@
       "isAccessibleForFree": true,
       "inLanguage": "en",
       "datePublished": "2026-12-21",
-      "dateModified": "2026-12-27",
+      "dateModified": "2026-12-28",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -120,7 +120,7 @@
           "name": "How is the kimchi premium calculated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Divide Upbit's won price by the global dollar price multiplied by the USD/KRW rate, subtract 1 and multiply by 100. If bitcoin is $49,159 globally, the rate is 1,335 won and Upbit shows 66,428,000 won, the kimchi premium is about +1.2%."
+            "text": "Divide Upbit's won price by the global dollar price multiplied by the USD/KRW rate, subtract 1 and multiply by 100. If bitcoin is $49,424 globally, the rate is 1,335 won and Upbit shows 66,638,000 won, the kimchi premium is about +1.0%."
           }
         },
         {
@@ -233,7 +233,7 @@
       </div>
 
       <div class="t-note">
-        <p>On first load the table is filled from the 07:45 KST 27 December 2026 snapshot, then replaced by live values when the API calls return.</p>
+        <p>On first load the table is filled from the 07:45 KST 28 December 2026 snapshot, then replaced by live values when the API calls return.</p>
       </div>
     </div>
 
@@ -249,11 +249,11 @@
         </div>
         <div class="t-field">
           <div class="t-field-top"><label for="calc-usd">Global price (USD)</label></div>
-          <div class="t-input"><input type="number" id="calc-usd" value="49159" min="0.000001" step="any" inputmode="decimal"><span class="t-unit">USD</span></div>
+          <div class="t-input"><input type="number" id="calc-usd" value="49424" min="0.000001" step="any" inputmode="decimal"><span class="t-unit">USD</span></div>
         </div>
         <div class="t-field">
           <div class="t-field-top"><label for="calc-krw">Upbit price (KRW)</label></div>
-          <div class="t-input"><input type="number" id="calc-krw" value="66428000" min="1" step="1" inputmode="numeric"><span class="t-unit">KRW</span></div>
+          <div class="t-input"><input type="number" id="calc-krw" value="66638000" min="1" step="1" inputmode="numeric"><span class="t-unit">KRW</span></div>
         </div>
       </div>
       <div id="manual-out" aria-live="polite" style="margin-top:16px"></div>
@@ -288,10 +288,10 @@
       <li><strong>Global price in won</strong> = global USD price × USD/KRW rate</li>
       <li><strong>Kimchi premium (%)</strong> = (Upbit KRW price ÷ global price in won − 1) × 100</li>
       <li><strong>Implied rate</strong> = Upbit KRW price ÷ global USD price. When it sits above the market FX rate, Korean prices are richer.</li>
-      <li>Example: bitcoin at $49,159 globally, FX 1,335, Upbit 66,428,000 won → 65,627,265 won converted → kimchi premium about +1.2% (07:45 KST, 27 December 2026 briefing).</li>
+      <li>Example: bitcoin at $49,424 globally, FX 1,335, Upbit 66,638,000 won → 65,981,334 won converted → kimchi premium about +1.0% (07:45 KST, 28 December 2026 briefing).</li>
     </ol>
     <div class="t-note">
-      <p>Depending on the exchange, the timestamp and the FX source (bank quote, USDT market price, trade-weighted rate), the premium can read anywhere from about 0% to around 1%. The 27 December 2026 briefing quoted about +1.27% for bitcoin using the ECB Dec 24 cross of 1,334.75 and CoinGecko prices, while this snapshot shows about +1.2% using 1,335 and Coinbase prices.</p>
+      <p>Depending on the exchange, the timestamp and the FX source (bank quote, USDT market price, trade-weighted rate), the premium can read anywhere from about 0% to around 1%. The 28 December 2026 briefing quoted about +0.84% for bitcoin using the ECB Dec 24 cross of 1,334.75 and CoinGecko prices (+1.01% on Coinbase), while this snapshot shows about +1.0% using 1,335 and Coinbase prices.</p>
     </div>
         
   </section>
@@ -311,19 +311,19 @@
   </section>
 
   <section class="t-section" aria-labelledby="snap-title">
-    <h2 id="snap-title">Snapshot — 27 December 2026, 07:45 KST</h2>
+    <h2 id="snap-title">Snapshot — 28 December 2026, 07:45 KST</h2>
     <div class="hub-table-wrap t-table">
       <table>
         <thead><tr><th scope="col">Asset</th><th scope="col">Upbit KRW</th><th scope="col">Global USD</th><th scope="col">24h change</th><th scope="col">Note</th></tr></thead>
-        <tbody><tr><th scope="row">BTC (Bitcoin)</th><td>66,428,000 won</td><td>$49,159</td><td>−1.23%</td><td>Kimchi premium about +1.2% at 1,335 won/USD</td></tr><tr><th scope="row">ETH (Ethereum)</th><td>2,125,000 won</td><td>$1,572</td><td>−0.84%</td><td>Upbit won market</td></tr><tr><th scope="row">XRP</th><td>1,084 won</td><td>$0.802</td><td>−1.81%</td><td>Upbit won market</td></tr><tr><th scope="row">SOL (Solana)</th><td>80,850 won</td><td>$59.83</td><td>−2.30%</td><td>Upbit won market</td></tr><tr><th scope="row">USDT (Tether)</th><td>1,350 won</td><td>$0.999</td><td>+0.07%</td><td>USDT Upbit quote at 07:45 KST Dec 27 · about +1.2% vs 1,335 won/USD</td></tr></tbody>
+        <tbody><tr><th scope="row">BTC (Bitcoin)</th><td>66,638,000 won</td><td>$49,424</td><td>+0.09%</td><td>Kimchi premium about +1.0% at 1,335 won/USD</td></tr><tr><th scope="row">ETH (Ethereum)</th><td>2,129,000 won</td><td>$1,580</td><td>−0.14%</td><td>Upbit won market</td></tr><tr><th scope="row">XRP</th><td>1,071 won</td><td>$0.795</td><td>−1.38%</td><td>Upbit won market</td></tr><tr><th scope="row">SOL (Solana)</th><td>80,750 won</td><td>$59.92</td><td>−0.19%</td><td>Upbit won market</td></tr><tr><th scope="row">USDT (Tether)</th><td>1,346 won</td><td>$0.999</td><td>−0.30%</td><td>USDT Upbit quote at 07:45 KST Dec 28 · about +0.9% vs 1,335 won/USD</td></tr></tbody>
       </table>
     </div>
-    <div class="t-note"><p>Figures come from the 07:45 KST quotes in the 27 December briefing (bitcoin 24h range $48,698–$50,078 on CoinGecko, Fear &amp; Greed 15, 69.4% of $105.11M in 24h liquidations were longs, Korea premium 1.24% on the ECB basis). When requests succeed, live prices replace this table.</p></div>
+    <div class="t-note"><p>Figures come from the 07:45 KST quotes in the 28 December briefing (bitcoin 24h range $49,119–$50,285 on CoinGecko, Fear &amp; Greed 16, 50.6% of $144.49M in 24h liquidations were shorts, Korea premium 1.01% on Coinbase and the ECB's 1,334.75 cross). When requests succeed, live prices replace this table.</p></div>
   </section>
 
   <section class="t-section" aria-labelledby="brief-title">
     <h2 id="brief-title">Related market briefings</h2>
-    <div class="hub-related"><a href="../../en/posts/2026-12-27-market-brief.html">Dec 27 markets: bitcoin $49,146 back below $50,000; 69.4% of $105M in liquidations were longs<span>Upbit prices, Korea premium 1.24% (ECB basis), Hezbollah strike and Coinbase $86M</span></a><a href="../../en/posts/2026-12-26-market-brief.html">Dec 26 markets: bitcoin touches $50,000 then Deribit settles at $49,697; $10,300 below max pain<span>Upbit prices, Korea premium 1.14% (ECB basis), 67.1% short liquidations</span></a><a href="../../posts/2026-12-27-market-brief.html">2026-12-27 시장 (한국어)<span>국문 시장 브리핑에서 업비트 시세와 김치 프리미엄 확인</span></a></div>
+    <div class="hub-related"><a href="../../en/posts/2026-12-28-market-brief.html">Dec 28 markets: bitcoin $49,508 below $50,000; 50.6% of $144.49M in liquidations were shorts<span>Upbit prices, Korea premium 1.01% (ECB basis), Trump declines to sign chip bill, Hormuz tanker hit and SK hynix HBM4E</span></a><a href="../../en/posts/2026-12-27-market-brief.html">Dec 27 markets: bitcoin $49,146 back below $50,000; 69.4% of $105M in liquidations were longs<span>Upbit prices, Korea premium 1.24% (ECB basis), Hezbollah strike and Coinbase $86M</span></a><a href="../../posts/2026-12-28-market-brief.html">2026-12-28 시장 (한국어)<span>국문 시장 브리핑에서 업비트 시세와 김치 프리미엄 확인</span></a></div>
   </section>
 
   <section class="t-section" aria-labelledby="src-title">
@@ -340,7 +340,7 @@
     <div class="t-faq">
       <details>
         <summary>How is the kimchi premium calculated?</summary>
-        <p>Divide Upbit's won price by the global dollar price multiplied by the USD/KRW rate, subtract 1 and multiply by 100. If bitcoin is $49,159 globally, the rate is 1,335 won and Upbit shows 66,428,000 won, the kimchi premium is about +1.2%.</p>
+        <p>Divide Upbit's won price by the global dollar price multiplied by the USD/KRW rate, subtract 1 and multiply by 100. If bitcoin is $49,424 globally, the rate is 1,335 won and Upbit shows 66,638,000 won, the kimchi premium is about +1.0%.</p>
       </details>
       <details>
         <summary>Why do different calculators show different kimchi premiums?</summary>

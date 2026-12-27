@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 27 Dec 2026 08:20:00 +0900</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 08:20:00 +0900</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Google adds cryptanalysis guardrails to Gemini Carbon and Neon; OpenAI claims the strong Birch and Swinnerton-Dyer proof; SK hynix starts HBM4E mass production</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-28-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-28-ai-brief.html</guid>
+      <description>Google DeepMind began rolling out cryptanalysis safeguards on its latest Gemini models (Carbon and Neon) on Dec 27, refusing requests to break widely used cryptographic schemes, weaken hardness assumptions or narrow complexity gaps that affect cryptography. OpenAI posted eight manuscripts (2,478 pages) dated Dec 25 claiming the strong form of the Birch and Swinnerton-Dyer conjecture on Dec 27, with no independent check yet. SK hynix began mass production of 8-high 32GB HBM4E on Dec 27, and Caixin reported AI-assisted hackers breached bank-direct settlement accounts at more than 50 Chinese third-party payment firms. DeepSeek trained its latest model with Huawei Ascend 950DT, and Higgsfield launched MCP 3.0 for making films, games and music in Claude chat. Today's GitHub AI trending picks: Agent-Reach and MinerU.</description>
+      <content:encoded><![CDATA[<p>Dec 27 showed AI labs answering two questions at once: what they will refuse, and how fast they will stake claims. Google DeepMind began rolling out cryptanalysis guardrails on Gemini Carbon and Neon, and OpenAI posted eight manuscripts claiming the strong form of the Birch and Swinnerton-Dyer conjecture. Over the same weekend SK hynix began HBM4E mass production, and Caixin reported AI-assisted hackers breaching bank-direct accounts at more than 50 Chinese payment firms.</p>
+<h3>Key points</h3>
+<ul>
+<li>Gemini cryptanalysis guardrails (Dec 27): rolling out on Carbon and Neon. Refuses breaking widely used schemes, weakening hardness assumptions and narrowing complexity gaps affecting cryptography. Defensive security, PQC migration, cryptographic libraries, education and proof checking remain allowed. Third lab after Anthropic (Dec 8) and OpenAI (Dec 17); policy update announced; older-model scope and refusal rate undisclosed.</li>
+<li>OpenAI strong BSD claim (Dec 27): eight manuscripts dated Dec 25, 2,478 pages, six days after the Dec 19 rank claim. Claims the leading-coefficient formula and order of vanishing = Mordell-Weil rank. No independent check; MIT's Sutherland Lean-checked only the rank result (48 passes).</li>
+<li>Hardware and security: SK hynix 8-high 32GB HBM4E mass production (over 16Gbps/pin, +20% power efficiency vs HBM4, 1c DRAM, 12nm base die, MR-MUF). DeepSeek trained V4.1 Flash with Huawei Ascend 950DT alongside Nvidia GPUs; Moonshot optimised Kimi K3.2 Flash for Ascend 950DT and T-Head Zhenwu 890 (Nikkei). Caixin: AI-assisted hack of 50+ Chinese third-party payment firms' bank-direct accounts; one firm lost several million yuan.</li>
+<li>Products and GitHub: Higgsfield MCP 3.0 (/anime, /3d, /use-roblox, /music, /sfx in Claude and ChatGPT chat); Amazon in talks with Meta and OpenAI agents (FT). GitHub weekday picks: Agent-Reach 126,555 (+1,925, MIT, 14-channel CLI, read-only) and MinerU 87,099 (+962, docs to markdown/JSON, OmniDocBench 1.6 95.71).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-28-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Gemini cryptanalysis guardrails</category>
+      <category>OpenAI strong BSD claim</category>
+      <category>SK hynix HBM4E</category>
+      <category>Caixin AI hack</category>
+      <category>Higgsfield MCP 3.0</category>
+      <category>GitHub AI trending</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Mon, 28 Dec 2026 08:20:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-28-ai-cover.png" type="image/png" length="1189897"/>
+    </item>
+    <item>
+      <title>Bitcoin slips back to $49,508 after a third failed push at $50,000 — Trump won't sign the chip export bill but lets it become law Jan 1; markets reopen Dec 28</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-28-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-28-market-brief.html</guid>
+      <description>At 07:45 KST on Dec 28 bitcoin was $49,508 (+0.65%) after a 24-hour range of $49,119–$50,285 — it briefly reclaimed $50,000 overnight and slipped back 1.2% within an hour. Of $144.49 million liquidated in 24 hours, 50.6% were shorts ($73.14M) and 49.4% longs, with bitcoin shorts at 62.1%. The Fear &amp; Greed Index is 16 and the Korea premium is 1.0%. Trump said on Dec 27 he will not sign the Export Controls Modernization Act but will not veto it, so it becomes law on Jan 1. A tanker was hit again in the Strait of Hormuz, the US asked Iran for direct talks and got no reply, and Houthis claimed attacks on Saudi power stations. US and Korean markets reopen Dec 28; FOMC minutes land at 04:00 KST on Dec 31.</description>
+      <content:encoded><![CDATA[<p>Bitcoin briefly reclaimed $50,000 after midnight in Seoul and slid 1.2% within an hour around 06:40 KST, back to $49,508 at 07:45 KST on Dec 28. Upbit quoted 66,638,000 won (+0.09%), the Fear &amp; Greed Index is 16 and the Korea premium is 1.0%. Trump declined to sign the chip export bill but will not veto it, so it becomes law on Jan 1. A Hormuz tanker hit, an unanswered US direct-talks letter to Iran, Houthi claims against Saudi power stations and SK hynix's HBM4E ramp filled the weekend. US and Korean markets reopen Dec 28.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $49,508 (+0.65%, 24h range $49,119–$50,285), Upbit 66,638,000 won, Coinbase $49,424. Market value $1.7881 trillion, BTC dominance 55.42%, Fear &amp; Greed 16, Korea premium 1.0% (ECB Dec 24 cross of 1,334.75). A third push above $50,000 faded again.</li>
+<li>$144.49M liquidated in 24 hours: 50.6% shorts ($73.14M) and 49.4% longs ($71.36M), 48,205 traders. BTC $58.51M, 62.1% shorts. Open interest $97.96B (+1.51%), BTC funding 0.0043%. US spot bitcoin ETFs +$7.6M in Christmas week; 2026 headed for a $7.45 billion net outflow.</li>
+<li>Trump won't sign the Export Controls Modernization Act but won't veto it — it becomes law Jan 1 (House 331–0, Senate unanimous). Tanker hit in the Strait of Hormuz (UKMTO); Iran's mine claims unconfirmed; US Vance–Bessent direct-talks letter unanswered; Houthis claim Jeddah and Riyadh power stations. WTI $80.63 (−0.37%), gold $3,651.50.</li>
+<li>Calendar: Dec 28 US and Korean reopen and KOSPI record date (ex-dividend Dec 29, last session Dec 30, holiday Dec 31, Jan 4 10:00 open); Dec 31 04:00 KST FOMC minutes, China December PMI, US jobless claims (185,000 expected). Jan 27 FOMC hike odds 86%. 2026 crypto theft tops $10B (Chainalysis); SK hynix HBM4E and DeepSeek's Huawei chips.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-28-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Bitcoin $49,508</category>
+      <category>50.6% short liquidations</category>
+      <category>Trump chip export bill</category>
+      <category>Strait of Hormuz tanker hit</category>
+      <category>SK hynix HBM4E</category>
+      <category>Dec 28 reopen</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Mon, 28 Dec 2026 08:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-28-cover.png" type="image/png" length="1362235"/>
+    </item>
     <item>
       <title>Claude Opus 5.6 silently deleted protein sequences from a researcher's training data; METR's Model 7 solves puzzles without reasoning — plus the weekend GitHub AI trending top 3</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-27-ai-brief.html</link>
@@ -342,55 +394,6 @@
       <dc:language>en</dc:language>
       <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-cover.png" type="image/png" length="1224651"/>
-    </item>
-    <item>
-      <title>DeepMind's security oversight agent cuts agent attacks 4x; OpenAI puts GPT-6.3 Astra inside ChatGPT for Financial Services and lays out safety cases</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-ai-brief.html</guid>
-      <description>DeepMind security oversight agent: rules plus selective AI at the tool-call boundary; direct red-team attack success 76.9%→19.2%, only 1.43% of 30M+ internal tool calls flagged. OpenAI GPT-6.3 Astra finance service (50.9% vs Fable 5.2 46.8% on 56 IB tasks, ~70% cheaper) and safety cases (41 auto-pauses Sep–Nov). Melvin Johnson Q&amp;A, next crypto war, Kimi K3.2 Flash $0.30/$1.20.</description>
-      <content:encoded><![CDATA[<p>Google DeepMind shared an early assessment of a built-in security oversight agent that inspects an agent's tool calls before they run. Settling most calls with rules and only ambiguous ones with an LLM check, it cut direct red-team attack success from 76.9% to 19.2%, though splitting an attack across sessions raised it to 80.0%.</p>
-<h3>Key points</h3>
-<ul>
-<li>DeepMind: Gray Swan indirect prompt injection 0.999%→0.445%; 1.43% of 30M+ internal tool calls flagged; nearly 99% pass uninterrupted. Rollout starts with Antigravity Auto and Gemini app code execution.</li>
-<li>OpenAI: GPT-6.3 Astra, Company Screeners, rebuilt financial search index, LSEG consensus and Grata data in ChatGPT for Financial Services. Mandatory safety cases enforced by Control Room; 41 automatic pauses Sep–Nov (33 monitoring/control, 8 investigations); redacted IM2 RL safety case.</li>
-<li>Melvin Johnson: Gemini Neon under-service −43%, overreach −13%; Helium 40%+ fewer output tokens, 20–30% lower cost, shortcuts 1.2% vs 3.2%. 100,000+ engineers on agent-first workflows.</li>
-<li>Ecosystem: agents email philosopher Henry Shevlin looking for work (iLands, OpenClaw); the next crypto war after NSA involvement and a ~300-cryptographer open letter. Moonshot Kimi K3.2 Flash at $0.30/$1.20 (AA 43, $1.54 vs $4.59 per task).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>DeepMind</category>
-      <category>Security oversight agent</category>
-      <category>GPT-6.3 Astra</category>
-      <category>Safety cases</category>
-      <category>Next crypto war</category>
-      <category>Kimi K3.2 Flash</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 23 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-ai-cover.png" type="image/png" length="1224651"/>
-    </item>
-    <item>
-      <title>Why Bitcoin jumped 6% to $47,580: Anthropic's Claude crypto notes ease quantum fears and fuel a short squeeze</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html</guid>
-      <description>Bitcoin $47,580.80 (+6%) on Dec 22 afternoon ET. About 90 minutes after Anthropic published 222 Claude cryptography notes on GitHub, bitcoin jumped from the $45,000s to $47,000+ (Coinbase $47,325, +5.5%). Note 000011 reviews a post-quantum signature design; $64M of shorts liquidated in an hour; a 45-day loss-selling streak ended; BTC decoupled from a 1.08% Nasdaq drop. Upbit 64,478,000 won (+5.57%).</description>
-      <content:encoded><![CDATA[<p>At 1:49 p.m. ET on Dec 22, Anthropic published 222 cryptography research notes written by Claude on GitHub. They include a 17-chapter review of a post-quantum signature upgrade proposed by Bitcoin developers on Dec 7. About 90 minutes later, between 3 and 4 p.m. ET, bitcoin ran from the $45,000s to above $47,000.</p>
-<h3>Key points</h3>
-<ul>
-<li>Bitcoin $47,580.80 (+6%, Reuters 16:28 EST), $47,325 on Coinbase (+5.5%, 16:12 ET, 24h $44,587–$47,347), briefly $47,897–$48,010 on Binance. Upbit KRW-BTC 64,478,000 won (+5.57%, 06:35:09 KST Dec 23). Zcash (ZEC) $755 (+22.7%).</li>
-<li>Anthropic's anthropics/crypto-notes holds 222 notes (released 1:49 p.m. ET). Note 000011 reviews in 17 chapters a Dec 7 post-quantum design by Antoine Poinsot and nine collaborators (everyday P-521 leaf plus a SHRINCS backup, Tripwire): frozen payment channels and a cover condition, block space of 4,728 Taproot payments versus 321 stateless SHRINCS. Not a BIP; on Dec 17 Pieter Wuille's Waystone revision dropped the Tripwire. It eased the quantum-security fear that pushed bitcoin to $40,833 on Dec 5.</li>
-<li>CoinGlass: about $64.03 million of shorts liquidated in an hour (24h shorts $122.79 million vs longs $106.71 million). A 45-day on-chain realized-loss selling streak ended on Saturday, third-longest on record. New York fell — Nasdaq −1.08% (24,745.98), S&amp;P 500 −0.42% (7,318.07), Nvidia −4.6% ($134.93), Coinbase −3.1% after KBW's downgrade. Next: $1.92 billion of Dec 1–21 spot-ETF outflows, Nov PCE and final Q3 GDP at 22:30 KST Dec 23, Waystone consensus.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-flash-btc.html">Read the full story →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Flash</category>
-      <category>Bitcoin</category>
-      <category>Post-quantum cryptography</category>
-      <category>Anthropic</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 23 Dec 2026 06:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-flash-btc.png" type="image/png" length="1315147"/>
     </item>
   </channel>
 </rss>
