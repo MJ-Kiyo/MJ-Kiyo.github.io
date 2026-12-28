@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 08:20:00 +0900</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 08:20:00 +0900</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Anthropic removes hidden 'Umber Finch' device scanner from Claude Desktop; OpenAI previews iPhone apps from Codex Cloud; Meta's Stem Fission splits songs on 4–7GB of VRAM</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-29-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-29-ai-brief.html</guid>
+      <description>Anthropic pulled a hidden device-inspection module called 'Umber Finch' from Claude Desktop on Dec 28 after a backlash. Outside developers found it ran 153 system queries, built a 136-field report and counted key presses and mouse events for five seconds; Addy Osmani of Anthropic's Claude Code team said it was a test on some accounts to catch account farms and resellers, did not read chats and is over. OpenAI added live iPhone and iPad app previews to Codex Cloud for Plus, Pro and Business users, though building and signing still needs Xcode. Meta released Stem Fission under the MIT licence to split songs into vocals, drums, bass and other instruments on 4GB (small) or 7GB (large) of GPU memory. Claude Opus 5.6 'invents rules' review and a Mistral Vibe sandbox breach also featured. Today's GitHub AI trending picks are Decepticon and lusor.</description>
+      <content:encoded><![CDATA[<p>Anthropic pulled a hidden device-inspection module called 'Umber Finch' from Claude Desktop on Dec 28 after a backlash. OpenAI added live iPhone and iPad app previews to Codex Cloud, and Meta released Stem Fission under the MIT licence to split songs into vocals, drums, bass and other instruments.</p>
+<h3>Key points</h3>
+<ul>
+<li>Anthropic 'Umber Finch': resources/umber-finch.bin, 153 native system queries, 136-field report, 5-second key-press and mouse-event counts, no chat-text query found. Addy Osmani (Claude Code): a test on some accounts to catch account farms and resellers, did not read chats, terminated. Removed in 20.3155.2 and 19.39161.8; still in 20.3155.1. Hacker News 2,724 points.</li>
+<li>OpenAI Codex Cloud iOS previews (Dec 28): describe an iOS app in ChatGPT on desktop or iPhone and iterate in a live preview beside the chat. Plus, Pro and Business; subset of SwiftUI; building, signing and installing still needs a Mac with Xcode.</li>
+<li>Meta Stem Fission (Dec 23, MIT): vocals, drums, bass and other; large 7GB VRAM, small 4GB and about 40x faster; 14.97dB cSDR vs Logic Pro 12.14 and iZotope Photon 11.82; dereverb model included; no independent verification.</li>
+<li>Claude Opus 5.6 'invents rules' review (Zvi Mowshowitz), METR: engineering agents spend about 25% of output on rules, Mistral Vibe sandbox breach (Nov 3–4 sandboxes), OpenAI 'Animating worlds' GPT-Ada. GitHub picks: Decepticon 28,037 (+1,547), lusor 2,536 (+922).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-29-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Umber Finch</category>
+      <category>Codex Cloud iOS previews</category>
+      <category>Stem Fission</category>
+      <category>Claude Opus 5.6 rules</category>
+      <category>Mistral Vibe breach</category>
+      <category>Decepticon and lusor</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 29 Dec 2026 08:20:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-29-ai-cover.png" type="image/png" length="1087756"/>
+    </item>
+    <item>
+      <title>Bitcoin drops to $48,462 as 69% of $329.7M in liquidations were longs — US 'precision strike' on Cuba dents tech; KOSPI ex-dividend today</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-29-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-29-market-brief.html</guid>
+      <description>Bitcoin was $48,462 (−2.15%) at 07:45 KST on Dec 29 after sliding to $47,719. Of $329.71 million liquidated in 24 hours, 69.0% ($227.63 million) were longs, with bitcoin longs alone at $100.54 million. The Fear &amp; Greed Index is 13 (from 16) and the Korea premium is 0.77%. The US launched a 'precision strike' on Cuba's drone and missile programme at Havana's port on Dec 28; the S&amp;P 500 fell 0.16% to 7,418.97 and held its 200-day average while the SOX reversed to close up 0.84%. The 10-year yield was 5.04%, DXY 106.43, WTI $79.89 and gold $3,605. The November goods trade deficit hit a record $162.7 billion. KOSPI closed down 2.05% at 5,139.09 and goes ex-dividend today, Dec 29.</description>
+      <content:encoded><![CDATA[<p>At 07:45 KST on Dec 29 bitcoin was $48,462 (−2.15%) after sliding to $47,719, with Upbit at 65,422,000 won (−1.42%), Fear & Greed at 13 and the Korea premium at 0.77%. The US struck military facilities and a naval shipyard at Havana's port and Cuba's drone and missile programme on Dec 28; the S&P 500 fell 0.16% to 7,418.97 and held its 200-day average. KOSPI closed down 2.05% at 5,139.09 and goes ex-dividend today.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $48,462 (−2.15%, 24h $47,719–$49,615), Upbit 65,422,000 won, Coinbase $48,470. Market cap $1.788T, BTC dominance 54.35%, Fear & Greed 13, Korea premium 0.77% (ECB Dec 28 cross of 1,339.40). Down 61.56% from the $126,080 record.</li>
+<li>$329.71M liquidated in 24h: 69.0% longs ($227.63M), shorts $102.08M, 120,273 traders. BTC liquidations $129.41M, longs $100.54M. Open interest $95.95B (−2.08%), BTC funding 0.0065%.</li>
+<li>US precision strike on Cuba's Havana port military facility, naval shipyard and drone/missile programme (F-35s) on Dec 28. New York: Dow 50,481.92 (−0.11%), S&P 500 7,418.97 (−0.16%, 200-day 7,395 held), Nasdaq 25,090.63 (−0.38%), SOX +0.84% after −1.7%, VIX 15.44, 10-year 5.04%, DXY 106.43, WTI $79.89, gold $3,604.80.</li>
+<li>Record $162.7B November goods deficit, record $373.6B imports, AI capital-goods imports $181.5B (+76.9% y/y), Dallas Fed 20.2. Mt. Gox moved 34,358 BTC ($1.66B); Strategy bought no bitcoin Dec 21–27. KOSPI 5,139.09 (−2.05%), ex-dividend Dec 29, final session Dec 30, holiday Dec 31; FOMC minutes 04:00 KST Dec 31.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-29-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>bitcoin $48,462</category>
+      <category>69.0% long liquidations</category>
+      <category>US strike on Cuba</category>
+      <category>$162.7bn goods deficit</category>
+      <category>KOSPI 5,139 ex-dividend</category>
+      <category>FOMC minutes Dec 31</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Tue, 29 Dec 2026 08:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-29-cover.png" type="image/png" length="1346484"/>
+    </item>
     <item>
       <title>Google adds cryptanalysis guardrails to Gemini Carbon and Neon; OpenAI claims the strong Birch and Swinnerton-Dyer proof; SK hynix starts HBM4E mass production</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-28-ai-brief.html</link>
@@ -347,53 +399,6 @@
       <dc:language>en</dc:language>
       <pubDate>Wed, 23 Dec 2026 22:50:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-macro-pce-gdp.png" type="image/png" length="1234792"/>
-    </item>
-    <item>
-      <title>SpaceX to buy $250 billion of Nvidia chips in 2027, a third of projected sales — and Wall Street isn't celebrating yet</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html</guid>
-      <description>The New York Times, Dec 23: SpaceX is on track to buy about $250 billion of Nvidia chips in 2027, roughly a third (35.7%) of Nvidia's projected $700 billion in sales. Nvidia gave discounts, priority supply and faster repairs; Musk paused purchases for weeks over pricing. Apollo and Goldman priced a $44 billion GPU financing, and Nvidia holds about $21 billion of SpaceX stock. Dec 23 premarket: Nvidia +1% area, SpaceX +1.6% area.</description>
-      <content:encoded><![CDATA[<p>On Dec 23, The New York Times cited people familiar with the two companies to report that Elon Musk's SpaceX (SPCX) is on track to buy about $250 billion of Nvidia (NVDA) chips in 2027, roughly a third of Nvidia's projected $700 billion in sales.</p>
-<h3>Key points</h3>
-<ul>
-<li>$250 billion is about 35.7% of the $700 billion in 2027 sales Wall Street projects for Nvidia, making SpaceX its largest customer by far. Neither company has confirmed the figure, and the Times did not say whether the estimate includes hardware covered by Apollo's existing lease.</li>
-<li>Nvidia gave discounts on at least some purchases, priority access to components and deliveries and repairs in a fraction of the usual time. Rebates to SpaceX in recent quarters exceeded those to all other customers combined. Musk paused purchases for several weeks over price.</li>
-<li>On Nov 20 Apollo and Goldman priced about $44 billion of notes for SpaceX's GPUs (Saturn Funding Trust SPV about $40.2 billion). Nvidia also holds about $21 billion of SpaceX stock. Dec 23 premarket: Nvidia +1% area, SpaceX +1.6% area after Nvidia fell 4.60% on Dec 22 when S&amp;P cut it to AA-. US November PCE and final Q3 GDP at 22:30 KST tonight.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-news-spacex-nvidia-250b.html">Read the full story →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Flash</category>
-      <category>SpaceX</category>
-      <category>Nvidia</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 23 Dec 2026 21:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-news-spacex-nvidia-250b.png" type="image/png" length="1321184"/>
-    </item>
-    <item>
-      <title>S&amp;P 500 ends four-day run at 7,318 as Nvidia falls 4.6% on S&amp;P downgrade and chip curbs; bitcoin surges past $48,000</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html</guid>
-      <description>S&amp;P 500 7,318.07 (−0.42%) ends a four-session streak; Nasdaq 24,745.98 (−1.08%); SOX 9,662.63 (−4.57%). Nvidia $134.93 (−4.60%) after S&amp;P Global cut it to AA-. Bitcoin $48,585 (+8.05%), Upbit 65,158,000 won, Korea premium 0.2%, $421M of shorts liquidated in 24h. WTI $84.34, KOSPI 5,173.41 (−2.21%), PCE Dec 23.</description>
-      <content:encoded><![CDATA[<p>The S&amp;P 500 fell 0.42% to 7,318.07 on Dec 22 (US time), ending a four-session winning streak as the Philadelphia semiconductor index plunged 4.57% to 9,662.63. S&amp;P Global cut Nvidia to AA- from AA and the stock fell 4.60% to $134.93; AMD lost 5.80%.</p>
-<h3>Key points</h3>
-<ul>
-<li>Nasdaq 24,745.98 (−1.08%), Dow 49,781.23 (−0.04%), VIX 17.34 (+2.0%). 10-year 5.010%, 30-year 5.409% (fifth straight gain). Consumer confidence 92.2 vs 102.4.</li>
-<li>Bitcoin $48,585 at 07:33 KST Dec 23 (+8.05%), 24h low $44,636 on OKX, peak $49,600. Upbit 65,158,000 won (+6.69%). Korea premium BTC +0.17%, USDT +0.84%.</li>
-<li>CoinGlass: $606.38M liquidated in 24 hours, 69.5% shorts; bitcoin $301.11M, 83.85% shorts. ETFs Dec 21: BTC −$216.6M, ETH +$26.6M (third straight day); Dec 22 not yet published.</li>
-<li>KOSPI 5,173.41 (−2.21%), foreigners −1.1357tn won (13th straight day), Samsung −3.61%, SK hynix −5.21%, USD/KRW 1,339.3 (+6.9). WTI $84.34 (+3.3%), Brent $93.90 (+3.6%). Nov PCE and final Q3 GDP at 22:30 KST; January hike 84% priced.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Nvidia downgrade</category>
-      <category>Semiconductors</category>
-      <category>Bitcoin</category>
-      <category>Short liquidations</category>
-      <category>November PCE</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-cover.png" type="image/png" length="1224651"/>
     </item>
   </channel>
 </rss>

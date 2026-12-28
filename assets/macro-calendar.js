@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-28 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-29 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -60,24 +60,35 @@
       en: { title: 'Another tanker hit near Hormuz · Trump refuses to sign chip export bill', desc: 'UKMTO reported a tanker struck by an unknown projectile at 19:02 GMT on Dec 27 (04:02 KST Dec 28), 18 nm northeast of Khasab, Oman. The same day Trump said he would not sign the Export Controls Modernization Act but would not veto it, so it becomes law on Jan 1. Iran has not replied to the US direct-talks letter, and Houthis claimed attacks on Jeddah and Riyadh power stations.' }
     },
     {
+      id: 'cuba-dec28', at: '2026-12-28T16:00:00+09:00', cat: 'geopolitics', imp: 'high',
+      ko: { title: '미국, 쿠바 아바나 항 군사시설·해군 조선소 정밀 타격', desc: '12월 28일 미 동부시간 오전(한국시간 16시 무렵) 트럼프 대통령이 쿠바의 공격용 드론·미사일 프로그램을 겨냥한 정밀 타격을 발표했습니다. 미 남부사령부가 F-35로 아바나 항 군사시설과 해군 조선소를 타격했고 쿠바에서 1명이 다쳤으며 쿠바는 반박했습니다. 같은 날 뉴욕은 다우 50,481.92(−0.11%)·S&amp;P 500 7,418.97(−0.16%, 200일선 7,395 위)·나스닥 25,090.63(−0.38%)·SOX +0.84%(장중 −1.7%에서 반등)로 마감했고 VIX 15.44, 10년물 5.04%, 달러인덱스 106.43, WTI 79.89달러, 금 3,604.80달러였습니다.' },
+      en: { title: 'US precision strike on Cuba: Havana port military facility and naval shipyard', desc: 'On the morning of Dec 28 (US Eastern), President Trump announced a precision strike to eliminate Cuba\'s offensive drone and missile programme. US Southern Command used F-35s to hit a military facility and naval shipyard at the Port of Havana; one person was injured and Cuba rejected the account. The same day the Dow closed at 50,481.92 (−0.11%), the S&amp;P 500 at 7,418.97 (−0.16%, above its 200-day at 7,395), the Nasdaq at 25,090.63 (−0.38%) and SOX +0.84% after a −1.7% start, with the VIX at 15.44, the 10-year at 5.04%, DXY 106.43, WTI $79.89 and gold $3,604.80.' }
+    },
+    {
       id: 'reopen', at: '2026-12-28T09:00:00+09:00', cat: 'market', imp: 'high',
-      ko: { title: '미·한 증시 재개 · 코스피 배당기준일', desc: '12월 28일(월) 미국과 한국 증시가 재개장하고 코스피 배당기준일입니다. 주말 사이 트럼프 대통령의 칩 수출통제법 서명 거부(1월 1일 자동 발효), 호르무즈 유조선 피격, SK하이닉스 HBM4E 양산·딥시크 화웨이 칩 뉴스가 나왔습니다. 같은 날 미 11월 상품수지·소매·도매재고(8:30 ET), 12월 댈러스 연은 제조업지수, 2년(690억 달러)·5년(700억 달러) 국채 입찰, 연준 H.4.1(한국시간 12월 29일 06:30)이 나오고, 코인(COIN) 주가의 익스플로잇 첫 반응도 나옵니다.' },
-      en: { title: 'US and Korean markets reopen · KOSPI dividend record date', desc: 'US and Korean markets reopen on Monday, Dec 28, the KOSPI dividend record date. Over the weekend Trump declined to sign the chip export bill (law Jan 1), a tanker was hit near Hormuz, and SK hynix started HBM4E mass production as DeepSeek turned to Huawei chips. The same day brings the November goods trade balance and retail and wholesale inventories (08:30 ET), the December Dallas Fed index, $69 billion of 2-year and $70 billion of 5-year auctions and the Fed H.4.1 (06:30 KST Dec 29), plus COIN\'s first session to react to the exploit.' }
+      ko: { title: '미·한 증시 재개 · 코스피 배당기준일 (완료)', desc: '결과: 12월 28일 코스피 5,139.09(−2.05%, 개인 −2조 1,699억·기관 +1조 7,003억·외국인 +5,692억), 코스닥 737.70(+0.06%), 삼성전자 178,700원(−2.72%), SK하이닉스 1,134,000원(−3.74%), 원·달러 1,335.8원. 뉴욕은 다우 50,481.92(−0.11%)·S&amp;P 500 7,418.97(−0.16%)·나스닥 25,090.63(−0.38%).' },
+      en: { title: 'US and Korean markets reopen · KOSPI dividend record date (done)', desc: 'Result: on Dec 28 KOSPI closed at 5,139.09 (−2.05%; individuals −2.17tn won, institutions +1.70tn, foreigners +569.2bn), KOSDAQ at 737.70 (+0.06%), Samsung Electronics at 178,700 won (−2.72%), SK hynix at 1,134,000 won (−3.74%) and USD/KRW at 1,335.8. In New York the Dow fell 0.11% to 50,481.92, the S&amp;P 500 0.16% to 7,418.97 and the Nasdaq 0.38% to 25,090.63.' }
     },
     {
       id: 'data-dec28', at: '2026-12-28T22:30:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 11월 상품수지 속보치·소매·도매재고 · 12월 댈러스 연은 제조업지수', desc: '현지 12월 28일 08:30 ET. 2년물 690억 달러·5년물 700억 달러 국채 입찰과 연준 H.4.1(한국시간 12월 29일 06:30)도 같은 날 나옵니다.' },
-      en: { title: 'US November advance goods trade balance, retail and wholesale inventories & December Dallas Fed', desc: '08:30 ET Dec 28. $69 billion of 2-year and $70 billion of 5-year Treasury auctions and the Fed H.4.1 (06:30 KST Dec 29) follow the same day.' }
+      ko: { title: '미 11월 상품수지·소매·도매재고 · 12월 댈러스 연은 제조업지수 (발표 완료)', desc: '결과: 11월 상품수지 적자 1,627억 달러로 역대 최대(예상 1,456억~1,458억 달러), 수입 3,736억 달러 사상 최대·수출 2,109억 달러(−3.0%), AI 자본재 수입 1,815억 달러(+76.9% y/y·상품수입의 48.6%). 도매재고 +0.2%, 소매재고 −0.1%. 댈러스 연은 제조업지수 20.2(예상 7.5). 2년물 690억 달러·5년물 700억 달러 국채 입찰은 부진했다는 평가.' },
+      en: { title: 'US November goods trade balance, retail and wholesale inventories & December Dallas Fed (released)', desc: 'Result: the November goods trade deficit hit a record $162.7 billion (vs $145.6–145.8 billion expected) as imports rose to a record $373.6 billion and exports fell 3.0% to $210.9 billion; capital-goods imports were a record $181.5 billion (+76.9% y/y, 48.6% of goods imports). Wholesale inventories +0.2%, retail −0.1%, Dallas Fed 20.2 (vs 7.5 expected). The $69 billion 2-year and $70 billion 5-year auctions were described as weak.' }
     },
     {
       id: 'exdiv', at: '2026-12-29T09:00:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '코스피 배당락일', desc: '코스피 배당락일. 이어 미국 10월 케이스-쉴러 주택가격지수(한국시간 12월 30일 00:00)와 7년 국채 입찰이 나옵니다. 12월 컨퍼런스보드 소비자신뢰지수는 이미 12월 22일 92.2로 발표됐습니다.' },
-      en: { title: 'KOSPI ex-dividend date', desc: 'KOSPI ex-dividend date. The same US session brings the October Case-Shiller home price index (00:00 KST Dec 30) and a 7-year Treasury auction. The December Conference Board consumer confidence reading was already released on Dec 22 at 92.2.' }
+      ko: { title: '코스피 배당락일', desc: '12월 31일 결산배당 기준일 종목의 배당락일. 12월 결산배당 추정액 47조 원(지난해 11조 원의 4배), 이론 배당락 45~60포인트(0.86~1.15%). 삼성전자·삼성물산·삼성전기는 오늘 배당락 대상, SK하이닉스·현대차·기아는 기준일을 내년으로 넘김. 12월 30일 15:30 한국 폐장, 31일 휴장, 1월 4일 10:00 개장.' },
+      en: { title: 'KOSPI ex-dividend date', desc: 'Ex-dividend date for companies with a Dec 31 record date. December dividends are estimated at 47 trillion won (over 4x last year), for a theoretical drag of 45–60 points (0.86–1.15%). Samsung Electronics, Samsung C&amp;T and Samsung Electro-Mechanics go ex-dividend today; SK hynix, Hyundai and Kia moved their record dates to next year. Korea closes 2026 at 15:30 KST on Dec 30, is shut Dec 31 and reopens Jan 4 at 10:00.' }
     },
     {
-      id: 'data-dec29', at: '2026-12-30T00:00:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 10월 케이스-쉴러 주택가격 · 7년 국채 입찰', desc: '현지 12월 29일 발표. 케이스-쉴러 20개 도시(예상 전년 대비 +2.4%, 직전 +2.6%)와 FHFA 주택가격, 7년물 440억 달러 입찰. 12월 소비자신뢰지수는 12월 22일 92.2로 이미 발표됐습니다.' },
-      en: { title: 'US October Case-Shiller & 7-year auction', desc: 'Released Dec 29 (US): October Case-Shiller 20-city (+2.4% y/y expected vs +2.6% prior), FHFA house prices and a $44 billion 7-year auction. December consumer confidence was already released on Dec 22 at 92.2.' }
+      id: 'case-shiller', at: '2026-12-29T23:00:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '미 10월 케이스-쉴러·FHFA 주택가격', desc: '한국시간 12월 29일 23:00(현지 09:00 ET). 케이스-쉴러 20개 도시 예상 전년 대비 +2.4%(직전 +2.6%), 시즌 조정 전월 대비 직전 −0.5%, FHFA 주택가격 전월 대비 예상 +0.1%. 7년물 440억 달러 입찰은 12월 30일 03:00 KST.' },
+      en: { title: 'US October Case-Shiller and FHFA house prices', desc: '23:00 KST Dec 29 (09:00 ET): Case-Shiller 20-city forecast +2.4% y/y (prior +2.6%), prior m/m −0.5% s.a.; FHFA house prices expected +0.1% m/m. The $44 billion 7-year auction follows at 03:00 KST Dec 30.' }
+    },
+
+    {
+      id: 'auction-7y', at: '2026-12-30T03:00:00+09:00', cat: 'market', imp: 'low',
+      ko: { title: '미 7년물 440억 달러 국채 입찰', desc: '한국시간 12월 30일 03:00(현지 12월 29일 13:00 ET). 직전 낙찰 금리 4.708%, 응찰 배수 2.43배. 2년·5년물 입찰이 부진했던 가운데 10년물 5.04% 위에서 수요를 확인합니다.' },
+      en: { title: 'US $44 billion 7-year note auction', desc: '03:00 KST Dec 30 (13:00 ET Dec 29). $44 billion of 7-year notes; prior yield 4.708%, bid-to-cover 2.43. Tests demand with the 10-year at 5.04% after weak 2- and 5-year auctions.' }
     },
     {
       id: 'chicago-pmi', at: '2026-12-30T23:45:00+09:00', cat: 'data', imp: 'low',

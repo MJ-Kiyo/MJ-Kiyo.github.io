@@ -1,4 +1,4 @@
-/* AI 모델 API 단가 데이터 — 2026-12-28 확인(12-27 표 21개 유지, 신규 API 모델·단가 변동 없음; 12/27 Gemini Carbon·Neon 암호분석 가드레일은 정책 변경으로 가격 변화 없음), USD / 1M tokens, Standard(리스트) 단가
+/* AI 모델 API 단가 데이터 — 2026-12-29 확인(12-27 표 21개 유지, 신규 API 모델·단가 변동 없음; 12/28 Anthropic Umber Finch 기기 점검 제거·OpenAI Codex Cloud iOS 미리보기·Meta Stem Fission(오픈웨이트 음원 분리 모델, LLM 아님)은 API 가격과 무관), USD / 1M tokens, Standard(리스트) 단가
    · Google   https://ai.google.dev/gemini-api/docs/pricing  (Gemini Helium / 4 Neon / 4 Carbon)
    · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
    · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Cyber / 6.2 Sol / 6.1 Terra / 6 Luna)
@@ -225,6 +225,6 @@
     ratesFor: ratesFor,
     cost: cost,
     blended: blended,
-    checked: '2026-12-28'
+    checked: '2026-12-29'
   };
 })();

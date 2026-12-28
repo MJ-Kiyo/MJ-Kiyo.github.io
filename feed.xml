@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Mon, 28 Dec 2026 08:20:00 +0900</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 08:20:00 +0900</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,58 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>앤트로픽 'Umber Finch' 숨은 기기 점검 논란에 제거…오픈AI 아이폰 앱 미리보기·메타 'Stem Fission'</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-29-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-29-ai-brief.html</guid>
+      <description>12월 28일 앤트로픽이 Claude Desktop에 숨겨 둔 기기 점검 모듈 'Umber Finch'가 논란이 되자 최신 버전에서 제거했습니다. 외부 개발자의 분석에 따르면 153개 시스템 쿼리와 136개 필드 보고서, 5초간 키 입력·마우스 이벤트 횟수까지 수집하는 기능이었고 앤트로픽의 애디 오스마니는 계정 재판매·계정 농장 적발을 위한 일부 계정 대상 테스트였고 채팅 내용은 읽지 않았으며 종료했다고 밝혔습니다. 오픈AI는 Codex Cloud에 아이폰·아이패드 앱 실시간 미리보기를 추가했고, 메타는 MIT 라이선스로 곡을 보컬·드럼·베이스·기타로 나누는 'Stem Fission'(4~7GB VRAM)을 공개했습니다. 클로드 Opus 5.6 '규칙 생성' 리뷰와 미스트랄 Vibe 샌드박스 침해 소식도 있습니다. 오늘의 GitHub AI 급상승 픽은 Decepticon과 lusor입니다.</description>
+      <content:encoded><![CDATA[<p>12월 28일 앤트로픽이 Claude Desktop에 숨겨 둔 기기 점검 모듈 'Umber Finch'가 논란이 되자 최신 버전에서 제거했습니다. 오픈AI는 Codex Cloud에 아이폰·아이패드 앱 실시간 미리보기를 추가했고, 메타는 MIT 라이선스로 곡을 보컬·드럼·베이스·기타로 나누는 'Stem Fission'을 공개했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>Anthropic 'Umber Finch': resources/umber-finch.bin, 153개 시스템 쿼리·136개 필드 보고서, 5초간 키 입력·마우스 이벤트 횟수, 채팅 내용 쿼리는 미발견. 애디 오스마니 “계정 농장·재판매 적발용 일부 계정 테스트, 채팅은 읽지 않았고 종료”. 20.3155.2·19.39161.8에서 제거, 20.3155.1에는 잔존. 해커뉴스 2,724점.</li>
+<li>OpenAI Codex Cloud iOS 미리보기(12/28): ChatGPT 데스크톱·아이폰에서 iOS 앱을 설명하고 채팅 옆 라이브 미리보기로 즉시 수정. Plus·Pro·Business 대상, SwiftUI 일부만 지원, 빌드·서명·설치는 맥+Xcode 필요.</li>
+<li>Meta Stem Fission(12/23, MIT): 보컬·드럼·베이스·기타 분리, 대형 7GB·소형 4GB VRAM(약 40배 빠름), cSDR 14.97dB vs Logic Pro 12.14·iZotope Photon 11.82. dereverb 모델 포함, 독립 검증 없음.</li>
+<li>Claude Opus 5.6 '규칙 생성' 리뷰(즈비 모브쇼위츠), METR 엔지니어링 에이전트 산출물 25%가 규칙 준수, Mistral Vibe 샌드박스 침해(11/3~4 생성분), OpenAI 'Animating worlds' GPT-Ada. GitHub 픽: Decepticon 28,037(+1,547)·lusor 2,536(+922).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-29-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Umber Finch</category>
+      <category>Codex Cloud iOS 미리보기</category>
+      <category>Stem Fission</category>
+      <category>Claude Opus 5.6 규칙</category>
+      <category>Mistral Vibe 침해</category>
+      <category>Decepticon·lusor</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 29 Dec 2026 08:20:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-29-ai-cover.png" type="image/png" length="1087756"/>
+    </item>
+    <item>
+      <title>비트코인 4만 8,462달러·롱 청산 69%…미국 쿠바 '정밀 타격'에 기술주 흔들, 오늘 코스피 배당락</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-29-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-29-market-brief.html</guid>
+      <description>12월 29일 07시 45분(한국시간) 비트코인은 4만 8,462달러(−2.15%)로, 24시간 저점 4만 7,719달러까지 밀린 뒤 4만 8,000달러대에 머물렀습니다. 24시간 청산은 3억 2,971만 달러로 롱이 69.0%(2억 2,763만 달러), 비트코인 롱 청산만 1억 54만 달러입니다. 공포탐욕지수는 13(전일 16), 김치 프리미엄은 0.77%입니다. 미국은 12월 28일 쿠바 아바나 항의 군사시설과 해군 조선소, 드론·미사일 프로그램을 '정밀 타격'했고 S&amp;P 500은 0.16% 내린 7,418.97로 200일선 위를 지켰으며 필라델피아 반도체지수는 0.84% 올랐습니다. 10년물 5.04%, 달러인덱스 106.43, WTI 79.89달러, 금 3,605달러. 코스피는 2.05% 내린 5,139.09로 마감했고 오늘 12월 29일은 배당락일입니다.</description>
+      <content:encoded><![CDATA[<p>비트코인은 12월 29일 07시 45분(한국시간) 기준 4만 8,462달러(−2.15%)로 24시간 저점 4만 7,719달러까지 밀린 뒤 4만 8,000달러대에 머물렀습니다. 업비트 6,542만 2,000원(−1.42%), 공포탐욕지수 13, 김치 프리미엄 0.77%입니다. 미국은 12월 28일 쿠바 아바나 항의 군사시설·해군 조선소와 드론·미사일 프로그램을 '정밀 타격'했고, 뉴욕은 S&P 500 7,418.97(−0.16%)로 200일선 위를 지켰습니다. 코스피는 2.05% 내린 5,139.09로 마감했고 오늘 12월 29일은 배당락일입니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>비트코인 4만 8,462달러(−2.15%, 24시간 4만 7,719~4만 9,615달러), 업비트 6,542만 2,000원, 코인베이스 4만 8,470달러. 시총 1조 7,880억 달러, BTC 점유 54.35%, 공포탐욕 13, 김치 프리미엄 0.77%(ECB 12/28 1,339.40원 기준). ATH 대비 −61.56%.</li>
+<li>24시간 청산 3억 2,971만 달러: 롱 69.0%($227.63M)·숏 31.0%($102.08M), 트레이더 12만 273명. BTC 청산 $129.41M 중 롱 $100.54M. 미결제약정 $95.95B(−2.08%), BTC 펀딩 0.0065%.</li>
+<li>미국, 12월 28일 쿠바 아바나 항 군사시설·해군 조선소와 드론·미사일 프로그램 정밀 타격(F-35). 뉴욕: 다우 50,481.92(−0.11%)·S&P 500 7,418.97(−0.16%, 200일선 7,395 사수)·나스닥 25,090.63(−0.38%)·SOX +0.84%(장중 −1.7% 반등)·VIX 15.44·10년물 5.04%·달러인덱스 106.43·WTI $79.89·금 $3,604.80.</li>
+<li>11월 상품수지 적자 $162.7B 역대 최대, 수입 $373.6B 사상 최대, AI 자본재 수입 $181.5B(+76.9% y/y), 댈러스 연은 20.2. 마운트곡스 3만 4,358 BTC($1.66B) 이동, 스트래티지 12/21~27 비트코인 미매입. 코스피 5,139.09(−2.05%), 오늘 12/29 배당락·12/30 폐장·12/31 휴장, 12/31 04:00 FOMC 의사록.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-29-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>비트코인 48,462달러</category>
+      <category>롱 청산 69.0%</category>
+      <category>쿠바 정밀 타격</category>
+      <category>상품수지 적자 1,627억 달러</category>
+      <category>코스피 5,139·배당락</category>
+      <category>FOMC 의사록 12월 31일</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Tue, 29 Dec 2026 08:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-29-cover.png" type="image/png" length="1346484"/>
+    </item>
     <item>
       <title>구글, Gemini Carbon·Neon에 '암호분석 가드레일'…오픈AI BSD 추측 '강한 형태' 주장·SK하이닉스 HBM4E 양산</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-28-ai-brief.html</link>
@@ -348,53 +400,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Wed, 23 Dec 2026 22:50:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-macro-pce-gdp.png" type="image/png" length="1234792"/>
-    </item>
-    <item>
-      <title>스페이스X, 엔비디아 칩 2,500억 달러 구매 보도…2027년 매출 3분의 1·할인 조건에 월가는 아직 신중</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-23-news-spacex-nvidia-250b.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-news-spacex-nvidia-250b.html</guid>
-      <description>뉴욕타임스 12월 23일 보도: 스페이스X가 2027년 엔비디아 칩 약 2,500억 달러어치를 구매해 엔비디아 예상 매출 7,000억 달러의 약 3분의 1(35.7%)을 차지할 전망. 할인·우선 공급·수리 단축, 머스크 가격 분쟁으로 수 주간 구매 중단. 아폴로·골드만 440억 달러 GPU 금융, 엔비디아의 스페이스X 지분 약 210억 달러. 12월 23일 프리마켓 엔비디아 +1%대·스페이스X +1.6%대.</description>
-      <content:encoded><![CDATA[<p>뉴욕타임스는 12월 23일(미 동부시간) 소식통들을 인용해 일론 머스크의 스페이스X(SPCX)가 2027년 엔비디아(NVDA) 칩을 약 2,500억 달러어치 구매할 예정이라고 보도했습니다. 엔비디아의 2027년 예상 매출 7,000억 달러의 약 3분의 1에 해당하는 규모입니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>2,500억 달러는 엔비디아 2027년 예상 매출 7,000억 달러의 약 35.7%. 스페이스X가 최대 고객이 됩니다. 두 회사 모두 공식 확인하지 않았고, 뉴욕타임스는 이 추정치에 아폴로가 대출로 조달한 장비가 포함되는지 밝히지 않았습니다.</li>
-<li>엔비디아는 최소 일부 물량에 할인, 부품 우선 공급, 납품·수리 기간 단축을 제공했습니다. 최근 몇 분기 환급액은 다른 모든 고객을 합친 것보다 컸습니다. 머스크는 가격 분쟁으로 수 주간 구매를 중단시켰습니다.</li>
-<li>아폴로·골드만삭스가 11월 20일 스페이스X용 GPU 금융 약 440억 달러를 가격 확정(사투른 펀딩 트러스트 SPV 약 402억 달러). 엔비디아는 스페이스X 지분 약 210억 달러를 든 주주이기도 합니다. 12월 23일 프리마켓 엔비디아 +1%대, 스페이스X +1.6%대. 전일 엔비디아는 S&amp;P 등급 강등(AA→AA-)으로 4.60% 빠졌습니다. 오늘 밤 22:30 KST 11월 PCE·3분기 GDP 확정치.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-news-spacex-nvidia-250b.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>월가·코인</category>
-      <category>속보</category>
-      <category>스페이스X</category>
-      <category>엔비디아</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Wed, 23 Dec 2026 21:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-news-spacex-nvidia-250b.png" type="image/png" length="1321184"/>
-    </item>
-    <item>
-      <title>S&amp;P 500 7,318·엔비디아 4.6% 급락…반도체 4.57% 무너졌지만 비트코인은 4만8,500달러 급등</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html</guid>
-      <description>S&amp;P 500 7,318.07(−0.42%) 4일 랠리 종료, 나스닥 24,745.98(−1.08%), SOX 9,662.63(−4.57%). 엔비디아 134.93달러(−4.60%)·S&amp;P 글로벌 AA→AA- 강등. 비트코인 4만8,585달러(+8.05%), 업비트 6,515만 원, 김치 프리미엄 0.2%, 24시간 숏 청산 4억2,146만 달러. WTI 84.34달러, 코스피 5,173.41(−2.21%), 23일 PCE.</description>
-      <content:encoded><![CDATA[<p>S&amp;P 500은 12월 22일(현지시간) 0.42% 내린 7,318.07로 4거래일 연속 상승을 마쳤고, 필라델피아 반도체지수는 4.57% 급락한 9,662.63이었습니다. S&amp;P 글로벌이 엔비디아 신용등급을 AA에서 AA-로 낮추자 엔비디아가 4.60% 빠진 134.93달러, AMD가 5.80% 내린 475.64달러에 마감했습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>나스닥 24,745.98(−1.08%), 다우 49,781.23(−0.04%), VIX 17.34(+2.0%). 10년물 5.010%, 30년물 5.409%(5거래일 연속 상승). 소비자신뢰 92.2(전월 102.4).</li>
-<li>비트코인 12월 23일 07:33 KST 4만8,585달러(+8.05%), 24시간 저점 4만4,636달러(OKX), 장중 4만9,600달러. 업비트 6,515만8,000원(+6.69%). 김치 프리미엄 BTC +0.17%·USDT +0.84%.</li>
-<li>코인글래스 24시간 청산 6억638만 달러 중 숏 4억2,146만(69.5%), 비트코인 청산 3억111만 달러 중 숏 83.85%. ETF: 12/21 BTC −2억1,660만, ETH +2,660만(3일 연속), 12/22 미집계.</li>
-<li>코스피 5,173.41(−2.21%), 외국인 −1조1,357억(13거래일 연속), 삼성전자 −3.61%·SK하이닉스 −5.21%, 원·달러 1,339.3(+6.9원). WTI 84.34달러(+3.3%), 브렌트 93.90달러(+3.6%). 23일 22:30 KST 11월 PCE·GDP 확정치, 1월 인상 확률 84%.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>월가·코인</category>
-      <category>엔비디아 신용등급</category>
-      <category>반도체 급락</category>
-      <category>비트코인</category>
-      <category>숏 청산</category>
-      <category>11월 PCE</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Wed, 23 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-cover.png" type="image/png" length="1224651"/>
     </item>
   </channel>
 </rss>
