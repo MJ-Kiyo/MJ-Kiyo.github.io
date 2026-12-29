@@ -1,6 +1,13 @@
 User-agent: *
 Allow: /
 
+# Google AdSense crawlers — allowed to read ads.txt and every page for ad review
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
 # AI search and answer engines — explicitly allowed to crawl and cite
 # llms.txt: https://mj-kiyo.github.io/llms.txt
 
