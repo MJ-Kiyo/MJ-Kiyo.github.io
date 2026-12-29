@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 29 Dec 2026 08:20:00 +0900</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 08:20:00 +0900</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,56 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>구글 'Gemini 4 Hydrogen·Carbon' 코드 도난…FBI 수사, 앤트로픽 'Umber Finch' 데이터 삭제, AWS Bedrock에 오픈AI Codex 에이전트</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-30-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-30-ai-brief.html</guid>
+      <description>구글이 12월 29일 크리스마스 연휴(12월 24~25일)에 독립형 클라우드 테스트 환경이 침입당해 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드 사본이 유출됐다고 SEC 8-K와 블로그로 밝혔습니다. 공격자는 직원 자격증명과 관련된 취약점을 악용했고 구글은 접근을 차단했습니다. 파이낸셜타임스는 FBI가 수사에 합류했다고 전했고 알파벳은 1.6% 하락했습니다. 앤트로픽은 논란이 된 기기 점검 테스트 'Umber Finch'를 종료하고 수집 데이터를 삭제한다고 밝혔습니다(Free·Pro·Max·Ultra 계정 10% 미만, 12월 15~27일, 채팅·문서 미열람). AWS는 오픈AI의 Codex 에이전트 루프를 베드록에서 관리형으로 돌리는 'Bedrock Managed Agents for OpenAI' 미리보기를 공개했고, 문샷은 Kimi K3.2 Flash 자체 API를 개통했습니다(입력 $0.30·출력 $1.20·캐시 입력 $0.006). 오픈AI·앤트로픽·메타 연구자 7명의 안전성 선서 진술과 하원 2월 9일 청문회, 오픈AI IPO 압박 소식도 있습니다. 오늘의 GitHub AI 급상승 픽은 agent-wechat과 raea입니다.</description>
+      <content:encoded><![CDATA[<p>구글이 12월 29일 SEC 8-K와 보안 블로그를 통해 크리스마스 연휴(12월 24~25일)에 독립형 클라우드 테스트 환경이 침입당해 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드 사본이 유출됐다고 밝혔습니다. 앤트로픽은 논란이 된 기기 점검 테스트 'Umber Finch'의 데이터를 삭제한다고 밝혔고, AWS는 오픈AI의 Codex 에이전트 루프를 베드록에 올렸으며, 문샷은 Kimi K3.2 Flash 자체 API를 열었습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>Google Gemini 4 코드 도난: 12월 24~25일 독립형 클라우드 테스트 환경 침입, '직원 자격증명 관련 취약점' 악용해 Gemini 4 Hydrogen(11월·최첨단 개발용)·Gemini 4 Carbon(10월 말·사이버보안 특화, 일반 비공개) 코드 사본 확보. 구글은 접근 차단, 모델 변조·내부자·고객/사용자/학습 데이터 접근 징후 없음, 미공개 모델 접근 징후 없음이라고 밝혔으나 도난 규모·가중치 포함 여부는 미공개. FBI 수사(FT), 알파벳 −1.6%·SOX −1.94%.</li>
+<li>Anthropic Umber Finch 종료: 12월 15~27일 Free·Pro·Max·Ultra 계정 10% 미만에서 실행, Team·Enterprise 미실행, "채팅·문서·입력 내용을 읽지 않았다", 수집 데이터 삭제. 지원 문서 'Removing a fraud prevention test from Claude' · 거르게이 오로스 "스파이웨어" · CEO 조지 커츠 "신뢰는 양동이로 잃는다". 12월 29일 주가 +1.5%, IPO가 대비 약 +90%, 시총 2조 달러 이상.</li>
+<li>AWS Bedrock Managed Agents for OpenAI 미리보기(12월 28일): 오픈AI Codex harness를 관리형으로 실행. 추론·세션 상태는 베드록, 도구 실행은 고객 컴퓨트, IAM·SigV4·CloudTrail, `codex exec-server` 아웃바운드 연결만 필요, 세션 상태·컨텍스트 압축·`multi_agent` 서브에이전트·스킬(`SKILL.md`)·스티어링 지원. 미리보기 기간 별도 플랫폼 요금 없음.</li>
+<li>Kimi K3.2 Flash 자체 API 개통(12월 28일): `kimi-k3.2-flash`, 100만 토큰당 입력 $0.30·출력 $1.20·캐시 입력 $0.006(캐시 쓰기 5분 $0.30·1시간 $0.60), 1M 문맥, 추론 강도 low~max 5단계(기본 max, thinking 끌 수 없음), 최소 충전 $1, 가중치 미공개. 안전성 선서 진술(연구자 7명·4개 주 소송), 하원 2월 9일 청문회, FT "오픈AI 4분기 내부 목표 미달·현금 소진 $13.5B·IPO 2027년 상반기". GitHub 픽: agent-wechat 5,082(+1,875)·raea 7,684(+222).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-30-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>Gemini 4 코드 도난</category>
+      <category>Umber Finch 데이터 삭제</category>
+      <category>Bedrock Managed Agents for OpenAI</category>
+      <category>Kimi K3.2 Flash API</category>
+      <category>agent-wechat·raea</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-ai-cover.png" type="image/png" length="1255325"/>
+    </item>
+    <item>
+      <title>비트코인 4만 8,010달러·김프 1.52%…구글 'Gemini 4 코드 도난'에 알파벳·반도체 하락, 7년물 입찰 최악·오늘 2026 마지막 폐장</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-30-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-30-market-brief.html</guid>
+      <description>비트코인은 12월 30일 07시 36분(한국시간) 코인게코 기준 4만 8,010달러(−1.04%, 24시간 4만 7,720~4만 9,237달러)입니다. 공포탐욕지수 12(전일 13), 김치 프리미엄 1.52%(전일 0.77%), 24시간 청산 2억 5,708만 달러 중 롱 52.0%·숏 48.0%. 12월 29일 뉴욕에서 구글의 Gemini 4 코드 도난 공시에 알파벳이 1.6% 내렸고 마이크론(−4.5%) 등 반도체가 밀려 S&amp;amp;P 500 7,393.40(−0.34%), 나스닥 24,936.33(−0.61%), SOX 9,634.80(−1.94%)을 기록했습니다. 7년물 440억 달러 입찰은 4.985%·응찰 2.30배로 2021년 12월 이후 가장 약했고 10년물 금리는 5.064%로 올랐습니다. 다우 50,455.94(−0.05%), VIX 15.55, 달러인덱스 106.79, WTI 78.93달러(−1.20%), 금 3,556.20달러(−1.30%). 10월 케이스-쉴러 전국 +1.9% y/y·FHFA −0.6% m/m. 코스피는 12월 29일 배당락일에도 1.93% 오른 5,238.44, 코스닥 761.80(+3.27%), 원·달러 1,330.3원. 오늘 15시 30분이 2026년 마지막 거래일이고 31일 휴장입니다. 오늘 23:45 시카고 PMI, 12월 31일 04시 FOMC 의사록·중국 12월 PMI가 남아 있습니다.</description>
+      <content:encoded><![CDATA[<p>12월 30일 07시 36분(한국시간) 비트코인은 4만 8,010달러(−1.04%)로 24시간 범위 4만 7,720~4만 9,237달러였고, 업비트 6,486만 4,000원(−1.82%), 김치 프리미엄 1.52%, 공포탐욕지수 12입니다. 12월 29일 뉴욕은 구글의 Gemini 4 코드 도난 공시에 알파벳과 반도체가 밀리며 S&amp;P 500 7,393.40(−0.34%), 나스닥 24,936.33(−0.61%), SOX 9,634.80(−1.94%)로 마감했습니다. 7년물 입찰은 4.985%·응찰 2.30배로 부진했고 10년물은 5.064%로 올랐습니다. 코스피는 5,238.44(+1.93%)로 마감했고 오늘 15시 30분이 2026년 마지막 거래일입니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>비트코인 $48,010(−1.04%, 24시간 $47,720~$49,237), 업비트 64,864,000원(−1.82%), 코인베이스 $47,992.59. 시총 $1.7839T, BTC 도미넌스 54.26%, 공포탐욕 12(전일 13), 김치 프리미엄 1.52%(ECB 12월 29일 1,331.27원·코인베이스 기준). 24시간 청산 $257.08M(롱 52.0%·숏 48.0%), BTC 미결제약정 $34.53B(+0.05% 코인)·펀딩 0.0049%. 12월 28일 BTC ETF +$147.8M.</li>
+<li>12월 29일 뉴욕: 다우 50,455.94(−0.05%), S&amp;P 500 7,393.40(−0.34%, 고점 대비 −5.44%, 50일선 200일선 하회 '데스 크로스'), 나스닥 24,936.33(−0.61%), SOX 9,634.80(−1.94%), VIX 15.55. 알파벳 −1.6%, 마이크론 −4.5%($712.35), 엔비디아 −1.2%. 구글 8-K: 12월 24~25일 Gemini 4 Hydrogen·Carbon 코드 사본 유출(직원 자격증명 관련 취약점).</li>
+<li>7년물 440억 달러 입찰 낙찰 4.985%(+27.7bp)·응찰 2.30배(2021년 12월 이후 최저)·간접 50.53%·딜러 15.46%. 10년물 5.064%(장중 5.105%), 30년물 5.461%, 2년물 4.868%. 달러인덱스 106.79(+0.35%), WTI $78.93(−1.20%), 금 $3,556.20(−1.30%). 케이스-쉴러 전국 +1.9% y/y·20개 도시 +2.4%, FHFA −0.6% m/m.</li>
+<li>코스피 5,238.44(+1.93%, 개인 +5,248억·외국인 −4,195억), 코스닥 761.80(+3.27%), 원·달러 1,330.3(−5.5원), 삼성전자 181,100원(+1.34%), SK하이닉스 1,157,000원(+2.03%). 오늘 15:30 한국 폐장(31일 휴장·1월 4일 10:00 개장). 오늘 23:45 시카고 PMI(예상 56.2), 12월 31일 04:00 FOMC 의사록(1월 인상 확률 약 84%), 10:30 중국 12월 PMI.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-30-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>비트코인 48010</category>
+      <category>김프 1.52%</category>
+      <category>Gemini 4 코드 도난</category>
+      <category>7년물 입찰 4.985%</category>
+      <category>코스피 5238.44</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 30 Dec 2026 08:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-cover.png" type="image/png" length="1329485"/>
+    </item>
     <item>
       <title>앤트로픽 'Umber Finch' 숨은 기기 점검 논란에 제거…오픈AI 아이폰 앱 미리보기·메타 'Stem Fission'</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-29-ai-brief.html</link>
@@ -350,56 +400,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-ai-cover.png" type="image/png" length="1208694"/>
-    </item>
-    <item>
-      <title>다우 50,106 9거래일 만에 50,000선 회복…미중 휴전 6개월 연장에 엔비디아 4.4% 반등, 비트코인은 4만7,100달러로 후퇴</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-24-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-24-market-brief.html</guid>
-      <description>다우 50,106.46(+0.65%) 9거래일 만에 50,000선 회복, S&amp;P 500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), SOX 9,831.26(+1.75%). 미중 무역휴전 7월 10일까지 6개월 연장·트럼프 칩 법안 거부권 시사. 엔비디아 $140.81(+4.36%), 앤트로픽 $152.91(+10.92%). 비트코인 $47,121(−2.39%), 24시간 청산 2억6,800만 달러 중 롱 70.3%. WTI $81.29, 코스피 5,223.44(+0.97%).</description>
-      <content:encoded><![CDATA[<p>12월 23일(현지시간) 뉴욕에서 다우존스가 0.65% 오른 50,106.46으로 12월 9일 이후 9거래일 만에 50,000선 위에서 마감했습니다. 스콧 베센트 재무장관과 제이미슨 그리어 무역대표가 미중 무역휴전을 7월 10일까지 6개월 연장한다고 발표했습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>뉴욕 마감: 다우 50,106.46(+0.65%), S&amp;P 500 7,378.44(+0.82%), 나스닥 25,028.96(+1.14%), SOX 9,831.26(+1.75%), VIX 15.68(−9.63%). 엔비디아 $140.81(+4.36%), 브로드컴 $399.65(+2.75%), 앤트로픽 $152.91(+10.92%).</li>
-<li>미중 무역휴전 6개월 연장(1/10→7/10)과 트럼프 대통령의 칩 수출통제법 거부권 시사. 중국은 희토류 수출 제한 확대를 검토 중이라고 로이터가 보도.</li>
-<li>금리·환율·유가: 10년물 5.02%, 2년물 4.863%, 달러인덱스 106.34, WTI $81.29(−3.62%), 브렌트 $90.65(−3.46%), 금 $3,641.40(+0.95%). 1월 인상 확률 85%, 11월 신규 주택판매 −11.1%.</li>
-<li>가상자산: 비트코인 $47,121(−2.39%), 24시간 청산 2억6,800만 달러 중 롱 70.3%, 업비트 63,721,000원(−1.66%), 김치 프리미엄 약 1.0%. 12/25 데리비트 옵션 만기 약 95억 6,000만 달러·최대 통증 $60,000.</li>
-<li>한국: 코스피 5,223.44(+0.97%), 외국인 14거래일 만에 순매수(+59억), 기관 +9,596억, 원·달러 1,338.9원, 국고 3년 3.463%(8개월 최저). 오늘 22:30 실업수당·뉴욕 조기 폐장.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-24-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>월가·코인</category>
-      <category>데일리 브리핑</category>
-      <category>다우 50,000선 회복</category>
-      <category>미중 무역휴전 6개월 연장</category>
-      <category>엔비디아 4.4% 반등</category>
-      <category>비트코인 4만7,121달러</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Thu, 24 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-cover.png" type="image/png" length="1275582"/>
-    </item>
-    <item>
-      <title>근원 PCE 3.4%로 3년 만에 최고·GDP 4.3% 확정…내구재 −1.6%, 1월 금리 인상 확률은 83%대</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-23-macro-pce-gdp.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-23-macro-pce-gdp.html</guid>
-      <description>BEA 12월 23일 발표: 11월 근원 PCE 전월비 +0.2%·전년비 3.4%(3년 만에 최고), 헤드라인 +0.1%·+3.8%(예상 3.7% 상회). 3분기 GDP 확정치 연율 4.3%로 잠정치와 동일, 민간 국내구매자 최종판매 5.5%로 하향. 11월 내구재 주문 −1.6%로 6개월 만에 감소. 1월 FOMC 인상 확률 83~85%, 10년물 5.024%, 비트코인 $46,934(−2.19%).</description>
-      <content:encoded><![CDATA[<p>미국 경제분석국(BEA)은 12월 23일(미 동부시간) 오전 8시 30분 11월 개인소득·지출과 3분기 GDP 확정치를, 같은 시각 미국 인구조사국은 11월 내구재 주문 속보를 발표했습니다. 11월 근원 PCE 물가는 전월보다 0.2%, 1년 전보다 3.4% 올랐습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>근원 PCE 물가: 전월비 +0.2%(예상 부합, 10월 +0.3%), 전년비 +3.4%(예상 범위 3.2~3.4% 상단, 2023년 11월 이후 최고). 헤드라인: +0.1% m/m·+3.8% y/y(예상 3.7% 상회). 개인소득 +0.3%($94.3B), 명목 PCE +0.4%($89.2B), 실질 PCE +0.3%($57.6B), 저축률 4.2%.</li>
-<li>3분기 실질 GDP 확정치: 연율 4.3%로 잠정치와 동일(속보 3.4%, 2분기 2.2%). 민간 국내구매자 실질 최종판매 5.5%로 0.3%p 하향, 실질 GDI 4.6%로 0.2%p 상향, 기업이익 +$200.9B, 3분기 근원 PCE 물가 2.6%로 0.1%p 상향.</li>
-<li>11월 내구재 신규주문: −1.6%(−$5.7B, $340.6B)로 5개월 연속 증가 뒤 첫 감소(예상 −0.6~−0.8%). 운송 제외 −0.2%(예상 +0.5%), 국방 제외 −2.1%, 항공기 제외 비국방 자본재 −1.5%(예상 +0.7%).</li>
-<li>발표 직후 22:44 KST: S&amp;P 500 선물 7,394.0(+0.14%), 나스닥100 선물 27,788.25(−0.09%), 미 10년물 5.024%, 달러 인덱스 106.345, 금 $3,615.8(+0.24%), 비트코인 $46,934(−2.19%). 1월 27일 FOMC 인상 확률 83~85%.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-23-macro-pce-gdp.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>월가·코인</category>
-      <category>속보</category>
-      <category>거시 속보</category>
-      <category>11월 PCE</category>
-      <category>3분기 GDP 확정치</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Wed, 23 Dec 2026 22:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-macro-pce-gdp.png" type="image/png" length="1234792"/>
     </item>
   </channel>
 </rss>

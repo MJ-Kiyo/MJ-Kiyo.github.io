@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Tue, 29 Dec 2026 08:20:00 +0900</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 08:20:00 +0900</pubDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,56 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Google says a hacker stole code from Gemini 4 Hydrogen and Carbon; Anthropic deletes Umber Finch data; AWS puts OpenAI's Codex harness on Bedrock</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-30-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-30-ai-brief.html</guid>
+      <description>Google disclosed on Dec 29, via an SEC 8-K and a blog post, that its standalone cloud testing environment was breached on Dec 24–25 and that copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon were taken, exploiting a vulnerability involving an employee credential; Google says it blocked the access. The Financial Times reported the FBI is involved and Alphabet fell 1.6%. Anthropic said it ended the criticized device-check test 'Umber Finch' and is deleting the data collected (under 10% of Free, Pro, Max and Ultra accounts, Dec 15–27; chats and documents not read). AWS previewed Bedrock Managed Agents for OpenAI, running OpenAI's Codex agent loop as a managed service on Bedrock, and Moonshot opened the self-serve Kimi K3.2 Flash API ($0.30 input, $1.20 output, $0.006 cached input). Sworn declarations from seven researchers, a Feb 9 House hearing and OpenAI IPO pressure also featured. Today's GitHub AI picks are agent-wechat and raea.</description>
+      <content:encoded><![CDATA[<p>Google said in an SEC 8-K and a security blog post on Dec 29 that its standalone cloud testing environment was breached on Dec 24–25 and that copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon were taken. Anthropic said it is deleting data from its criticized device-check test 'Umber Finch', AWS put OpenAI's Codex agent loop on Bedrock as a managed service, and Moonshot opened the self-serve Kimi K3.2 Flash API.</p>
+<h3>Key points</h3>
+<ul>
+<li>Google Gemini 4 code theft: intruder breached a standalone cloud testing environment Dec 24–25 via a vulnerability "involving an employee credential" and obtained copies of code from Gemini 4 Hydrogen (released November, cutting-edge development work) and Gemini 4 Carbon (late October, cyber capabilities, withheld from the public). Google says access is blocked, with no signs of model tampering, insider involvement or unauthorized access to customer/user/training data and no indication of access to unreleased models; it did not disclose scope or whether weights were taken. FBI involved (FT); Alphabet −1.6%, SOX −1.94%.</li>
+<li>Anthropic Umber Finch wind-down: ran Dec 15–27 on under 10% of Free, Pro, Max and Ultra accounts, not Team or Enterprise, "did not read your chats, documents, or anything you typed", collected data being deleted. Support article 'Removing a fraud prevention test from Claude'; Gergely Orosz called it "spyware", CrowdStrike CEO George Kurtz: "Trust. Earned in drips. Lost in buckets." Shares +1.5% Dec 29, ~90% above IPO price, valued over $2 trillion.</li>
+<li>AWS Bedrock Managed Agents for OpenAI preview (Dec 28): runs OpenAI's Codex harness as a managed service; inference and session state stay on Bedrock, tool execution on customer compute; IAM, SigV4, CloudTrail; outbound-only `codex exec-server`; session state, context compaction, `multi_agent` subagents, skills (`SKILL.md`), steering; no separate platform fee during preview.</li>
+<li>Kimi K3.2 Flash self-serve API (Dec 28): `kimi-k3.2-flash`, $0.30 input / $1.20 output / $0.006 cached input per 1M tokens (cache writes $0.30 for 5 min, $0.60 for 1h), 1M context, five reasoning levels low–max (default max, thinking always on), $1 minimum top-up, weights not public. Safety declarations (seven researchers, four-state suit), Feb 9 House hearing, FT: OpenAI missed Q4 targets, burned $13.5B, IPO targeted H1 2027. GitHub picks: agent-wechat 5,082 (+1,875), raea 7,684 (+222).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-30-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Gemini 4 code theft</category>
+      <category>Umber Finch data deletion</category>
+      <category>Bedrock Managed Agents for OpenAI</category>
+      <category>Kimi K3.2 Flash API</category>
+      <category>agent-wechat and raea</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-ai-cover.png" type="image/png" length="1255325"/>
+    </item>
+    <item>
+      <title>Bitcoin $48,010 and kimchi premium 1.52% — Google's Gemini 4 code theft drags Alphabet and chips lower, 7-year auction weakest since 2021, Korea's last day of 2026</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-30-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-30-market-brief.html</guid>
+      <description>Bitcoin was $48,010 (−1.04%) at 07:36 KST on Dec 30 on CoinGecko, within a 24-hour range of $47,720–$49,237. Fear &amp; Greed is 12 (from 13), the Korea premium 1.52% (from 0.77%) and 24-hour liquidations $257.08M, 52.0% longs. In New York on Dec 29 Google's disclosure that code from Gemini 4 Hydrogen and Carbon was stolen hit Alphabet (−1.6%) and chips (Micron −4.5%): S&amp;P 500 7,393.40 (−0.34%), Nasdaq 24,936.33 (−0.61%), SOX 9,634.80 (−1.94%). A $44 billion 7-year auction cleared at 4.985% with a 2.30 bid-to-cover, the weakest since December 2021, and the 10-year yield rose to 5.064%. Dow 50,455.94 (−0.05%), VIX 15.55, DXY 106.79, WTI $78.93 (−1.20%), gold $3,556.20 (−1.30%). October Case-Shiller +1.9% y/y, FHFA −0.6% m/m. KOSPI rose 1.93% to 5,238.44 on ex-dividend day, KOSDAQ 761.80 (+3.27%), USD/KRW 1,330.3. Korea's final 2026 session ends at 15:30 today; Chicago PMI is at 23:45 KST, then the FOMC minutes at 04:00 KST Dec 31 and China's December PMIs at 10:30.</description>
+      <content:encoded><![CDATA[<p>At 07:36 KST on Dec 30 bitcoin was $48,010 (−1.04%) within a 24-hour range of $47,720–$49,237, with Upbit at 64,864,000 won (−1.82%), the Korea premium at 1.52% and Fear &amp; Greed at 12. New York fell on Dec 29 as Google's Gemini 4 code theft disclosure hit Alphabet and chips: S&amp;P 500 7,393.40 (−0.34%), Nasdaq 24,936.33 (−0.61%), SOX 9,634.80 (−1.94%). A weak $44 billion 7-year auction (4.985%, 2.30x) took the 10-year yield to 5.064%. KOSPI rose 1.93% to 5,238.44 and Korea's final 2026 session ends at 15:30 today.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $48,010 (−1.04%, 24h $47,720–$49,237), Upbit 64,864,000 won (−1.82%), Coinbase $47,992.59. Market cap $1.7839T, BTC dominance 54.26%, Fear &amp; Greed 12 (from 13), Korea premium 1.52% (ECB Dec 29 cross of 1,331.27, Coinbase basis). 24h liquidations $257.08M (52.0% longs, 48.0% shorts), BTC open interest $34.53B (+0.05% in coins), funding 0.0049%. Dec 28 spot BTC ETF +$147.8M.</li>
+<li>Dec 29 New York: Dow 50,455.94 (−0.05%), S&amp;P 500 7,393.40 (−0.34%, 5.44% below its record, first death cross since April 2025), Nasdaq 24,936.33 (−0.61%), SOX 9,634.80 (−1.94%), VIX 15.55. Alphabet −1.6%, Micron −4.5% ($712.35), Nvidia −1.2%. Google 8-K: copies of code from Gemini 4 Hydrogen and Carbon taken Dec 24–25 via an employee-credential vulnerability.</li>
+<li>$44 billion 7-year auction cleared at 4.985% (+27.7bp) with a 2.30 bid-to-cover (weakest since December 2021), indirect 50.53%, dealers 15.46%. 10-year 5.064% (5.105% intraday), 30-year 5.461%, 2-year 4.868%. DXY 106.79 (+0.35%), WTI $78.93 (−1.20%), gold $3,556.20 (−1.30%). Case-Shiller national +1.9% y/y, 20-city +2.4%, FHFA −0.6% m/m.</li>
+<li>KOSPI 5,238.44 (+1.93%, individuals +524.8bn won, foreigners −419.5bn), KOSDAQ 761.80 (+3.27%), USD/KRW 1,330.3 (−5.5 won), Samsung Electronics 181,100 won (+1.34%), SK hynix 1,157,000 won (+2.03%). Korea closes 2026 at 15:30 today (closed Dec 31, reopens Jan 4 at 10:00). Chicago PMI at 23:45 KST (forecast ~56.2), FOMC minutes at 04:00 KST Dec 31 (Jan hike odds ~84%), China December PMI at 10:30.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-30-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>bitcoin $48,010</category>
+      <category>Korea premium 1.52%</category>
+      <category>Gemini 4 code theft</category>
+      <category>7-year auction 4.985%</category>
+      <category>KOSPI 5,238.44</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 30 Dec 2026 08:10:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-cover.png" type="image/png" length="1329485"/>
+    </item>
     <item>
       <title>Anthropic removes hidden 'Umber Finch' device scanner from Claude Desktop; OpenAI previews iPhone apps from Codex Cloud; Meta's Stem Fission splits songs on 4–7GB of VRAM</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-29-ai-brief.html</link>
@@ -349,56 +399,6 @@
       <dc:language>en</dc:language>
       <pubDate>Thu, 24 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-ai-cover.png" type="image/png" length="1208694"/>
-    </item>
-    <item>
-      <title>Dow closes at 50,106, back above 50,000 for the first time since Dec 9, as a six-month US-China truce extension lifts Nvidia 4.4%; bitcoin slips to $47,121</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-24-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-24-market-brief.html</guid>
-      <description>Dow 50,106.46 (+0.65%), back above 50,000 for the first time since Dec 9; S&amp;P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), SOX 9,831.26 (+1.75%). US-China truce extended to July 10; Trump signals veto of chip bill. Nvidia $140.81 (+4.36%), Anthropic $152.91 (+10.92%). Bitcoin $47,121 (−2.39%); $268.0m liquidated in 24h, 70.3% longs. WTI $81.29 (−3.62%), KOSPI 5,223.44 (+0.97%).</description>
-      <content:encoded><![CDATA[<p>US stocks resumed their year-end rally on Dec 23. The Dow rose 0.65% to 50,106.46, its first close above 50,000 since Dec 9, as Treasury Secretary Bessent and USTR Greer extended the US-China trade truce to July 10 from Jan 10.</p>
-<h3>Key points</h3>
-<ul>
-<li>New York close: Dow 50,106.46 (+0.65%), S&amp;P 500 7,378.44 (+0.82%), Nasdaq 25,028.96 (+1.14%), SOX 9,831.26 (+1.75%), VIX 15.68 (−9.63%). Nvidia $140.81 (+4.36%), Broadcom $399.65 (+2.75%), Anthropic $152.91 (+10.92%).</li>
-<li>Six-month US-China truce extension (Jan 10 to July 10) and Trump hinting at a veto of the chip export bill; Reuters reports China weighing broader rare-earth curbs.</li>
-<li>Rates, FX and oil: 10-year 5.02%, 2-year 4.863%, DXY 106.34, WTI $81.29 (−3.62%), Brent $90.65 (−3.46%), gold $3,641.40 (+0.95%). January hike odds 85%; November new home sales −11.1%.</li>
-<li>Crypto: bitcoin $47,121 (−2.39%), $268.0m liquidated in 24h with 70.3% longs, Upbit 63,721,000 won (−1.66%), Korea premium about 1.0%. Deribit's Dec 25 expiry is about $9.56bn with max pain at $60,000.</li>
-<li>Korea: KOSPI 5,223.44 (+0.97%), foreign investors net buyers for the first time in 14 sessions (+5.9bn won), institutions +959.6bn won, USD/KRW 1,338.9, 3-year yield 3.463% (8-month low). Jobless claims at 22:30 KST and an early NYSE close today.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-24-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Daily Briefing</category>
-      <category>Dow 50,000</category>
-      <category>US-China truce extension</category>
-      <category>Nvidia rebounds 4.4%</category>
-      <category>Bitcoin $47,121</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Thu, 24 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-24-cover.png" type="image/png" length="1275582"/>
-    </item>
-    <item>
-      <title>Core PCE 3.4%, a three-year high; final Q3 GDP holds at 4.3% as durable goods orders fall 1.6%</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html</guid>
-      <description>BEA, Dec 23: November core PCE +0.2% m/m and +3.4% y/y (highest since November 2023), headline +0.1% m/m and +3.8% y/y (vs 3.7% expected). Final Q3 GDP 4.3%, final sales to private domestic purchasers revised down to 5.5%. November durable goods orders −1.6%, first drop in six months. Jan FOMC hike odds 83–85%, 10-year 5.024%, bitcoin $46,934 (−2.19%).</description>
-      <content:encoded><![CDATA[<p>On Dec 23 at 8:30 a.m. ET, the BEA released November personal income and outlays and the third estimate of Q3 GDP, while the Census Bureau released the November durable goods advance report. November core PCE prices rose 0.2% on the month and 3.4% from a year earlier.</p>
-<h3>Key points</h3>
-<ul>
-<li>Core PCE: +0.2% m/m (in line; Oct +0.3%) and +3.4% y/y (top of the 3.2–3.4% forecast range; highest since November 2023). Headline: +0.1% m/m and +3.8% y/y (vs 3.7% expected). Personal income +0.3% ($94.3B), nominal PCE +0.4% ($89.2B), real PCE +0.3% ($57.6B), saving rate 4.2%.</li>
-<li>Q3 real GDP third estimate: 4.3% annualized, unchanged from the second estimate (advance 3.4%; Q2 2.2%). Final sales to private domestic purchasers revised down 0.3 pt to 5.5%, real GDI up 0.2 pt to 4.6%, corporate profits +$200.9B, Q3 core PCE price index up 0.1 pt to 2.6%.</li>
-<li>November durable goods orders: −1.6% (−$5.7B to $340.6B), first drop after five monthly increases (forecast −0.6% to −0.8%). Ex-transportation −0.2% (forecast +0.5%), ex-defense −2.1%, nondefense capital goods ex-aircraft −1.5% (forecast +0.7%).</li>
-<li>At 22:44 KST after the release: S&amp;P 500 futures 7,394.0 (+0.14%), Nasdaq 100 futures 27,788.25 (−0.09%), 10-year yield 5.024%, dollar index 106.345, gold $3,615.8 (+0.24%), bitcoin $46,934 (−2.19%). Jan 27 FOMC hike odds 83–85%.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-23-macro-pce-gdp.html">Read the full story →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Flash</category>
-      <category>Macro</category>
-      <category>November PCE</category>
-      <category>Q3 GDP</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Wed, 23 Dec 2026 22:50:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-23-macro-pce-gdp.png" type="image/png" length="1234792"/>
     </item>
   </channel>
 </rss>

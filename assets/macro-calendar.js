@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-29 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-30 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -76,24 +76,24 @@
     },
     {
       id: 'exdiv', at: '2026-12-29T09:00:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '코스피 배당락일', desc: '12월 31일 결산배당 기준일 종목의 배당락일. 12월 결산배당 추정액 47조 원(지난해 11조 원의 4배), 이론 배당락 45~60포인트(0.86~1.15%). 삼성전자·삼성물산·삼성전기는 오늘 배당락 대상, SK하이닉스·현대차·기아는 기준일을 내년으로 넘김. 12월 30일 15:30 한국 폐장, 31일 휴장, 1월 4일 10:00 개장.' },
-      en: { title: 'KOSPI ex-dividend date', desc: 'Ex-dividend date for companies with a Dec 31 record date. December dividends are estimated at 47 trillion won (over 4x last year), for a theoretical drag of 45–60 points (0.86–1.15%). Samsung Electronics, Samsung C&amp;T and Samsung Electro-Mechanics go ex-dividend today; SK hynix, Hyundai and Kia moved their record dates to next year. Korea closes 2026 at 15:30 KST on Dec 30, is shut Dec 31 and reopens Jan 4 at 10:00.' }
+      ko: { title: '코스피 배당락일 (완료)', desc: '결과: 12월 29일 코스피 5,238.44(+1.93%, 개인 +5,248억 순매수·외국인 −4,195억·기관 −918억), 코스닥 761.80(+3.27%), 원·달러 1,330.3원(−5.5원), 삼성전자 181,100원(+1.34%), SK하이닉스 1,157,000원(+2.03%). 이론 배당락 45~60포인트를 뛰어넘어 반등했습니다. 12월 30일 15:30 한국 폐장, 31일 휴장, 1월 4일 10:00 개장.' },
+      en: { title: 'KOSPI ex-dividend date (done)', desc: 'Result: on Dec 29 KOSPI rose 1.93% to 5,238.44 (individuals +524.8bn won, foreigners −419.5bn, institutions −91.8bn), KOSDAQ jumped 3.27% to 761.80, USD/KRW fell 5.5 won to 1,330.3, Samsung Electronics added 1.34% to 181,100 won and SK hynix 2.03% to 1,157,000 won — a rebound that shrugged off the 45–60 point theoretical drag. Korea closes 2026 at 15:30 KST on Dec 30, is shut Dec 31 and reopens Jan 4 at 10:00.' }
     },
     {
       id: 'case-shiller', at: '2026-12-29T23:00:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 10월 케이스-쉴러·FHFA 주택가격', desc: '한국시간 12월 29일 23:00(현지 09:00 ET). 케이스-쉴러 20개 도시 예상 전년 대비 +2.4%(직전 +2.6%), 시즌 조정 전월 대비 직전 −0.5%, FHFA 주택가격 전월 대비 예상 +0.1%. 7년물 440억 달러 입찰은 12월 30일 03:00 KST.' },
-      en: { title: 'US October Case-Shiller and FHFA house prices', desc: '23:00 KST Dec 29 (09:00 ET): Case-Shiller 20-city forecast +2.4% y/y (prior +2.6%), prior m/m −0.5% s.a.; FHFA house prices expected +0.1% m/m. The $44 billion 7-year auction follows at 03:00 KST Dec 30.' }
+      ko: { title: '미 10월 케이스-쉴러·FHFA 주택가격 (발표 완료)', desc: '결과: 케이스-쉴러 전국 +1.9% y/y(전월 +2.1%), 20개 도시 +2.4%(전월 +2.6%), 10개 도시 +3.4%. 계절 조정 전월 대비 전국 +0.1%, 조정 전 −0.4%. 시카고 +6.5%·뉴욕 +5.3%·마이애미 +4.7%, 시애틀 −2.8%. 실질 기준 17개월 연속 하락, 10월 말 30년 모기지 7.2%. FHFA는 전월 대비 −0.6%, 전년 대비 +1.5%(9월 +0.1%로 상향).' },
+      en: { title: 'US October Case-Shiller and FHFA house prices (released)', desc: 'Result: Case-Shiller national +1.9% y/y (prior +2.1%), 20-city +2.4% (prior +2.6%), 10-city +3.4%; s.a. +0.1% m/m, n.s.a. −0.4%. Chicago +6.5%, New York +5.3%, Miami +4.7%, Seattle −2.8%. Real prices fell for a 17th straight month; 30-year mortgages at 7.2% at end-October. FHFA fell 0.6% m/m and rose 1.5% y/y (September revised up to +0.1%).' }
     },
 
     {
       id: 'auction-7y', at: '2026-12-30T03:00:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '미 7년물 440억 달러 국채 입찰', desc: '한국시간 12월 30일 03:00(현지 12월 29일 13:00 ET). 직전 낙찰 금리 4.708%, 응찰 배수 2.43배. 2년·5년물 입찰이 부진했던 가운데 10년물 5.04% 위에서 수요를 확인합니다.' },
-      en: { title: 'US $44 billion 7-year note auction', desc: '03:00 KST Dec 30 (13:00 ET Dec 29). $44 billion of 7-year notes; prior yield 4.708%, bid-to-cover 2.43. Tests demand with the 10-year at 5.04% after weak 2- and 5-year auctions.' }
+      ko: { title: '미 7년물 440억 달러 국채 입찰 (발표 완료)', desc: '결과: 낙찰 금리 4.985%(직전 4.708%, +27.7bp), 응찰 배수 2.30배(직전 2.43배, 2021년 12월 이후 최저). 간접 입찰 50.53%(직전 58.20%), 기본 딜러 15.46%(직전 8.61%), 쿠폰 4.875%, 테일 1.5bp. 부진한 입찰에 10년물 5.064%(장중 5.105%, 12월 4일 이후 최고)·30년물 5.461%로 상승.' },
+      en: { title: 'US $44 billion 7-year note auction (done)', desc: 'Result: cleared at 4.985% (prior 4.708%, +27.7bp) with a 2.30 bid-to-cover (prior 2.43, weakest since December 2021). Indirect bidders 50.53% (prior 58.20%), primary dealers 15.46% (prior 8.61%), coupon 4.875%, tail 1.5bp. The weak auction helped push the 10-year to 5.064% (5.105% intraday, highest since Dec 4) and the 30-year to 5.461%.' }
     },
     {
       id: 'chicago-pmi', at: '2026-12-30T23:45:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 12월 시카고 PMI', desc: '현지 12월 30일 09:45 ET. 11월 57.4에 이어 제조업 체감 지표입니다.' },
-      en: { title: 'US December Chicago PMI', desc: '9:45 am ET Dec 30, following November\'s 57.4.' }
+      ko: { title: '미 12월 시카고 PMI', desc: '현지 12월 30일 09:45 ET(한국시간 23:45). 11월 57.4에 이어 제조업 체감 지표이며 예상은 56.2 전후입니다.' },
+      en: { title: 'US December Chicago PMI', desc: '9:45 am ET Dec 30 (23:45 KST), following November\'s 57.4; forecast around 56.2.' }
     },
     {
       id: 'kr-close', at: '2026-12-30T15:30:00+09:00', cat: 'market', imp: 'low',
@@ -107,8 +107,8 @@
     },
     {
       id: 'fomc-minutes', at: '2026-12-31T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: '12월 8~9일 FOMC 의사록 (현지 12월 30일 14:00 ET)', desc: '한국시간 12월 31일 04:00 공개. 1월 27일 25bp 인상 확률이 86%인 가운데, 2027년 인상 경로와 12월 인상 배경에 대한 위원들 발언이 담깁니다.' },
-      en: { title: 'FOMC minutes for Dec 8–9 (2:00 pm ET Dec 30)', desc: 'Released 04:00 KST Dec 31. With January hike odds at 86%, the minutes show how far the committee leans toward more hikes in 2027.' }
+      ko: { title: '12월 8~9일 FOMC 의사록 (현지 12월 30일 14:00 ET)', desc: '한국시간 12월 31일 04:00 공개. 1월 27일 25bp 인상 확률이 약 84%, 3월까지 누적 96.0%인 가운데, 2027년 인상 경로와 12월 인상 배경에 대한 위원들 발언이 담깁니다.' },
+      en: { title: 'FOMC minutes for Dec 8–9 (2:00 pm ET Dec 30)', desc: 'Released 04:00 KST Dec 31. With January hike odds around 84% and a 96.0% cumulative chance by March, the minutes show how far the committee leans toward more hikes in 2027.' }
     },
     {
       id: 'china-pmi', at: '2026-12-31T10:30:00+09:00', cat: 'data', imp: 'medium',
@@ -142,8 +142,8 @@
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 86%, 3월까지 누적 인상 확률을 96.5%로 봅니다.' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 86% chance of a 25bp move and 96.5% cumulatively by March (roughly 4.76% by September).' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 84%, 3월까지 누적 인상 확률을 96.0%로 봅니다(12월 29일).' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 84% chance of a 25bp move and 96.0% cumulatively by March (Dec 29).' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,

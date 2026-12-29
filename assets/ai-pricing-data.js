@@ -1,10 +1,10 @@
-/* AI 모델 API 단가 데이터 — 2026-12-29 확인(12-27 표 21개 유지, 신규 API 모델·단가 변동 없음; 12/28 Anthropic Umber Finch 기기 점검 제거·OpenAI Codex Cloud iOS 미리보기·Meta Stem Fission(오픈웨이트 음원 분리 모델, LLM 아님)은 API 가격과 무관), USD / 1M tokens, Standard(리스트) 단가
+/* AI 모델 API 단가 데이터 — 2026-12-30 확인(12-27 표 21개 유지, 신규 API 모델·단가 변동 없음; 12/28 Moonshot Kimi K3.2 Flash 자체 API 개통(입력 $0.30·출력 $1.20·캐시 입력 $0.006, 캐시 쓰기 5분 $0.30·1시간 $0.60, 최소 충전 $1, 가중치 미공개)은 표 단가와 동일; 12/29 Google Gemini 4 Hydrogen·Carbon 코드 도난 공시·AWS Bedrock Managed Agents for OpenAI 미리보기(미리보기 기간 별도 플랫폼 요금 없음)는 API 단가와 무관), USD / 1M tokens, Standard(리스트) 단가
    · Google   https://ai.google.dev/gemini-api/docs/pricing  (Gemini Helium / 4 Neon / 4 Carbon)
    · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
    · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Cyber / 6.2 Sol / 6.1 Terra / 6 Luna)
    · DeepSeek https://api-docs.deepseek.com/quick_start/pricing (V4.1 Flash, 피크 단가, 비수기 50%)
    · Mistral / Prime Intellect / NVIDIA / Meta: 각 공식 발표·OpenRouter (확인일 2026-12-25)
-   · Moonshot Kimi K3.2 Flash: OpenRouter https://openrouter.ai/moonshotai/kimi-k3.2-flash (12/25 등록)
+   · Moonshot Kimi K3.2 Flash: Kimi API https://platform.moonshot.ai (12/28 자체 API 개통) · OpenRouter https://openrouter.ai/moonshotai/kimi-k3.2-flash (12/25 등록)
    · inclusionAI Ling 3.3 Flash: Ant Ling 가격·HF 모델 카드 https://huggingface.co/inclusionAI/Ling-3.3-flash (12/25)
    값이 바뀌면 이 파일만 고치면 모든 AI 비용 페이지·허브에 함께 반영됩니다. */
 (function () {
@@ -225,6 +225,6 @@
     ratesFor: ratesFor,
     cost: cost,
     blended: blended,
-    checked: '2026-12-29'
+    checked: '2026-12-30'
   };
 })();
