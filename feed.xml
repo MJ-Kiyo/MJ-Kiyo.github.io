@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:00:00 +0900</lastBuildDate>
     <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>비트텐서(TAO), 해킹 의심 속 블록 생성 중단…5개 계정서 229,157 TAO(3,900만 달러) 유출·wTAO 77% 폭락</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-30-news-bittensor-halt-exploit.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-30-news-bittensor-halt-exploit.html</guid>
+      <description>탈중앙화 AI 네트워크 비트텐서(Bittensor)가 12월 30일 06:22 UTC(한국시간 15:22) 블록 #9,833,943을 마지막으로 블록 생성을 중단. 휴면 상태이던 5개 계정에서 03:59~06:09 UTC 사이 229,157 TAO(약 3,900만 달러, 마지막 블록 기준 온체인 공급량의 1.93%)가 유출됨. 이더리움 지갑이 139,204 wTAO(유통량 223,458개의 약 62%)와 19,049 TAO를 받아 7,871 ETH(약 1,236만 달러)로 매도. wTAO는 175달러에서 약 40달러까지 77% 폭락한 뒤 119달러로 반등, TAO는 7.3% 하락. 업비트·빗썸은 TAO 입출금 중단. 19:52 KST CoinGecko 기준 TAO $156.82·wTAO $130.97. 원인 공식 발표 없음; BlockPinned는 12월 15일 RISC Zero 키 변경 증명 검증 취약점 패치가 이후 7차례 업그레이드에 모두 빠졌다고 지적.</description>
+      <content:encoded><![CDATA[<p>탈중앙화 AI 네트워크 비트텐서(Bittensor)가 12월 30일(수) 오전 6시 22분(UTC·한국시간 오후 3시 22분) 블록 #9,833,943을 마지막으로 블록 생성을 멈췄습니다. 팀은 디스코드에서 이상 이체를 탐지한 뒤 의도적으로 중단하고 원인 조사와 패치 작업 중이라고 밝혔습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>유출: TraceFast는 03:59~06:09 UTC(한국시간 12:59~15:09) 휴면 상태이던 계정 5개에서 약 229,000 TAO(3,900만 달러)가 빠져나갔다고 추정. BlockPinned는 서명 없는 트랜잭션으로 같은 새 키가 6개 지갑에 붙었고 그중 5개에서 총 229,157 TAO(마지막 블록 기준 온체인 공급량의 1.93%)가 빠졌다고 분석. 단일 최대 이체 108,064 TAO. 마지막 블록은 06:22 UTC(15:22 KST). 2024년 7월 약 800만 달러 유출 때도 체인을 멈춘 적 있음.</li>
+<li>이더리움 현금화: Lookonchain에 따르면 지갑 0xBace가 139,204 wTAO(유통량 223,458개의 약 62%)와 19,049 TAO를 받아 7,871 ETH(약 12.36M달러)로 매도. BSC News는 wTAO가 04:05~06:15 UTC 모두 새로 민팅됐고 CoW Protocol에서 2,222~10,000개씩 팔렸으며, ETH는 06:53·07:05 UTC에 신규 지갑 2곳으로 3,935.67 ETH씩 이동했다고 전함. TraceFast는 매도 단가가 04:44 UTC 170달러에서 06:33 UTC 24달러까지 내려갔다고 함. 체인 중단으로 수령 지갑의 69,161 TAO(1,100만 달러 이상)는 이동 차단.</li>
+<li>원인: Opentensor 재단 공식 발표 없음. BlockPinned는 12월 15일(UTC) RISC Zero 보안 권고가 키 변경 증명 검증 소프트웨어의 치명적 결함 패치를 담았는데, 이후 7차례 네트워크 업그레이드가 모두 패치되지 않은 버전을 썼다고 지적(이번 사건 악용 여부는 미확인).</li>
+<li>시장: CoinGecko 기준 wTAO는 04:45 UTC 175달러에서 약 40달러까지 77% 폭락 후 09:20 UTC 119달러로 반등, 네이티브 TAO는 7.3% 하락해 163달러. 19:52 KST TAO $156.82(-10.11%)·wTAO $130.97(-26.02%), ETH $1,575.49(+1.72%)·BTC $48,672(+0.83%). 업비트·빗썸은 보안 우려로 TAO 입출금 중단.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-30-news-bittensor-halt-exploit.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>비트텐서</category>
+      <category>TAO</category>
+      <category>wTAO</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-news-bittensor-halt-exploit.png" type="image/png" length="1069784"/>
+    </item>
     <item>
       <title>구글 'Gemini 4 Hydrogen·Carbon' 코드 도난…FBI 수사, 앤트로픽 'Umber Finch' 데이터 삭제, AWS Bedrock에 오픈AI Codex 에이전트</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-30-ai-brief.html</link>

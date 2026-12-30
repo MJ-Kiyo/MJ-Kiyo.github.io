@@ -11,7 +11,7 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 08:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:00:00 +0900</lastBuildDate>
     <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Bittensor halts block production amid suspected exploit: 229,157 TAO (~$39M) drained from five accounts, wrapped TAO plunges 77%</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-30-news-bittensor-halt-exploit.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-30-news-bittensor-halt-exploit.html</guid>
+      <description>Decentralized AI network Bittensor stopped producing blocks on Dec 30, last block #9,833,943 at 06:22 UTC (15:22 KST). About 229,157 TAO (~$39M, 1.93% of on-chain supply at the last block) left five dormant accounts between 03:59 and 06:09 UTC. An Ethereum wallet received 139,204 wTAO (~62% of the 223,458 wTAO supply) and 19,049 TAO and sold them for 7,871 ETH (~$12.36M). wTAO fell 77% from $175 to about $40 before recovering to $119; TAO fell 7.3% to $163. Upbit and Bithumb suspended TAO deposits and withdrawals. At 19:52 KST: TAO $156.82, wTAO $130.97. No official cause yet; BlockPinned flags an unpatched RISC Zero key-change proof fix (Dec 15) across seven upgrades.</description>
+      <content:encoded><![CDATA[<p>Decentralized AI network Bittensor stopped producing blocks on Wednesday, Dec 30, with its last block (#9,833,943) at 06:22 UTC (3:22 p.m. KST). The team said on Discord the halt was intentional after unusual transfers were detected, and that it is investigating and working on a fix.</p>
+<h3>Key points</h3>
+<ul>
+<li>Outflow: TraceFast estimated about 229,000 TAO ($39 million) left five dormant accounts between 03:59 and 06:09 UTC. BlockPinned says unsigned transactions attached the same new key to six wallets, five of which lost 229,157 TAO — 1.93% of on-chain supply at the last block. Largest single transfer: 108,064 TAO. The network also halted in July 2024 after an ~$8 million drain.</li>
+<li>Ethereum cash-out: Lookonchain flagged wallet 0xBace, which received 139,204 wTAO (about 62% of the 223,458 wTAO supply) and 19,049 TAO and sold them for 7,871 ETH (~$12.36M). BSC News says the wTAO was all freshly minted between 04:05 and 06:15 UTC, sold in 2,222–10,000 wTAO chunks via CoW Protocol, and the ETH went out as 3,935.67 ETH to two new wallets at 06:53 and 07:05 UTC. TraceFast says sale prices slid from $170 at 04:44 UTC to $24 at 06:33 UTC. Another 69,161 TAO (over $11M) in a receiving wallet was frozen by the halt.</li>
+<li>Cause: Opentensor Foundation has not announced one. BlockPinned flags a RISC Zero advisory dated Dec 15 documenting a patch for a critical flaw in key-change proof verification; all seven upgrades since still used the unpatched version (not confirmed as the cause).</li>
+<li>Market: wTAO fell 77% from $175 at 04:45 UTC to about $40, then recovered to $119 by 09:20 UTC; native TAO fell 7.3% to $163. At 19:52 KST: TAO $156.82 (−10.11%), wTAO $130.97 (−26.02%), ETH $1,575.49 (+1.72%), BTC $48,672 (+0.83%). Upbit and Bithumb suspended TAO deposits and withdrawals.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-30-news-bittensor-halt-exploit.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>Bittensor</category>
+      <category>TAO</category>
+      <category>wTAO</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Wed, 30 Dec 2026 20:00:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-news-bittensor-halt-exploit.png" type="image/png" length="1069784"/>
+    </item>
     <item>
       <title>Google says a hacker stole code from Gemini 4 Hydrogen and Carbon; Anthropic deletes Umber Finch data; AWS puts OpenAI's Codex harness on Bedrock</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-30-ai-brief.html</link>
