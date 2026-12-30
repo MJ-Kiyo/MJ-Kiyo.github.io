@@ -11,7 +11,7 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 20:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:40:00 +0900</lastBuildDate>
     <pubDate>Wed, 30 Dec 2026 08:20:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -21,6 +21,31 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>FOMC 의사록 "50bp 인상 장점도 봤다"는 소수…추가 인상은 '거의 모두', 중립금리 상향·준비금 매입 100억 달러 재개</title>
+      <link>https://mj-kiyo.github.io/posts/2026-12-30-macro-fomc-minutes.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-30-macro-fomc-minutes.html</guid>
+      <description>연준이 12월 31일 04:00(한국시간) 공개한 12월 8~9일 FOMC 의사록. 모든 참석자가 25bp 인상(4.00~4.25%)을 지지하고 12-0 표결. 'a couple'이 50bp 인상 장점을 봤으나 25bp 결정, 'almost all'은 추가 인상이 적절할 가능성이 크다고 판단. 'most'는 2% 목표 진전이 정체(stalled)됐다고 평가, 'almost all'은 물가 리스크가 상방으로 기울었다고 봄. 'several'은 중립금리 추정치를 상향. 데스크는 직전 4개월 0이던 준비금관리매입(RMP)을 다음 기간 100억 달러 규모로 계획. 의사록은 10월 헤드라인 PCE 3.8%·근원 3.3%, 11월 실업률 4.0% 기준이며 12월 23일 나온 11월 근원 PCE 3.4%는 미반영. 발표 직후 14:02 ET S&amp;P 500 7,321.22(−0.98%)·10년물 5.06%·달러인덱스 106.96·금 $3,528.60·비트코인 $48,283. 다음 회의 2027년 1월 26~27일.</description>
+      <content:encoded><![CDATA[<p>연준이 12월 31일 오전 4시(한국시간·미국 동부 12월 30일 오후 2시) 12월 8~9일 FOMC 회의 의사록을 공개했습니다. 모든 참석자가 연방기금금리 목표범위를 25bp 올려 4.00~4.25%로 정한 결정을 지지했고 표결은 12-0이었습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>정책금리: 4.00~4.25%(+25bp), 12-0. IORB 4.15%·재할인율 4.25% 12월 10일 발효. 상설 익일 레포 4.25%, 역레포 4.00%(거래상대방당 하루 1,600억 달러 한도).</li>
+<li>50bp·추가 인상: "a couple of participants"가 50bp 인상의 장점을 봤으나 25bp가 적절하다고 결론. "almost all"은 기본 전망에서 추가 인상이 적절할 가능성이 크다고 판단. "a couple"은 2%로의 설득력 있는 진전이 없으면 25bp 초과 인상이 적절해질 수 있다고 봄.</li>
+<li>물가·중립금리: "most"는 2% 목표 진전이 정체(stalled)됐다고 평가, "almost all"은 리스크가 상방으로 기울었다고 봄(관세·에너지·지정학·데이터센터 구축·가격 전가·임금). "several"은 중립금리 추정치를 상향. 12월 SEP 2027년 말 중간값 4.6%(9월 4.1%), 18명 중 9명 4.625%·8명 4.875%·1명 3.625%.</li>
+<li>준비금: 데스크는 직전 4개월간 0이던 준비금관리매입(RMP)을 다음 기간 100억 달러 규모로 계획.</li>
+<li>데이터: 의사록은 10월 헤드라인 PCE 3.8%·근원 3.3%, 11월 실업률 4.0%, 6개월 평균 고용 약 +6만 명 기준. 12월 23일 나온 11월 근원 PCE 3.4%(3년 만에 최고)는 미반영.</li>
+<li>시장: 발표 직전 13:55 ET S&amp;P 500 7,330.85(−0.85%), 발표 직후 14:02 ET 7,321.22(−0.98%)·나스닥100 −0.96%·다우 49,976.00(−0.95%)·10년물 5.06%·달러인덱스 106.96·WTI $76.98(−2.47%)·금 $3,528.60(−1.00%)·비트코인 $48,283(+0.52%)·VIX 16.84(+8.30%). 1월 인상 확률 84~85%.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2026-12-30-macro-fomc-minutes.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>속보</category>
+      <category>FOMC 의사록</category>
+      <category>연준 금리</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Thu, 31 Dec 2026 04:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-30-macro-fomc-minutes.png" type="image/png" length="1279134"/>
+    </item>
     <item>
       <title>비트텐서(TAO), 해킹 의심 속 블록 생성 중단…5개 계정서 229,157 TAO(3,900만 달러) 유출·wTAO 77% 폭락</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-30-news-bittensor-halt-exploit.html</link>
