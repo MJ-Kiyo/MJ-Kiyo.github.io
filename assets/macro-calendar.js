@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-30 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2026-12-31 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -90,25 +90,25 @@
       ko: { title: '미 7년물 440억 달러 국채 입찰 (발표 완료)', desc: '결과: 낙찰 금리 4.985%(직전 4.708%, +27.7bp), 응찰 배수 2.30배(직전 2.43배, 2021년 12월 이후 최저). 간접 입찰 50.53%(직전 58.20%), 기본 딜러 15.46%(직전 8.61%), 쿠폰 4.875%, 테일 1.5bp. 부진한 입찰에 10년물 5.064%(장중 5.105%, 12월 4일 이후 최고)·30년물 5.461%로 상승.' },
       en: { title: 'US $44 billion 7-year note auction (done)', desc: 'Result: cleared at 4.985% (prior 4.708%, +27.7bp) with a 2.30 bid-to-cover (prior 2.43, weakest since December 2021). Indirect bidders 50.53% (prior 58.20%), primary dealers 15.46% (prior 8.61%), coupon 4.875%, tail 1.5bp. The weak auction helped push the 10-year to 5.064% (5.105% intraday, highest since Dec 4) and the 30-year to 5.461%.' }
     },
-    {
+        {
       id: 'chicago-pmi', at: '2026-12-30T23:45:00+09:00', cat: 'data', imp: 'low',
-      ko: { title: '미 12월 시카고 PMI', desc: '현지 12월 30일 09:45 ET(한국시간 23:45). 11월 57.4에 이어 제조업 체감 지표이며 예상은 56.2 전후입니다.' },
-      en: { title: 'US December Chicago PMI', desc: '9:45 am ET Dec 30 (23:45 KST), following November\'s 57.4; forecast around 56.2.' }
+      ko: { title: '미 12월 시카고 PMI (발표 완료)', desc: '결과: 53.9로 예상(56.2~56.6)과 전월(57.4)을 밑돌며 8월 이후 최저. 그래도 4개월 연속 50 위를 지켰습니다. 생산 −13.1포인트(8월 이후 첫 위축), 지불가격 −11.0포인트(3월 이후 최저), 수주잔고 +10.0포인트(2021년 8월 이후 최고).' },
+      en: { title: 'US December Chicago PMI (released)', desc: 'Result: 53.9 versus 56.2–56.6 expected and 57.4 prior, the lowest since August but a fourth month above 50. Production fell 13.1 points into contraction for the first time since August, prices paid dropped 11.0 points to the lowest since March, and order backlogs rose 10.0 points to the highest since August 2021.' }
     },
-    {
+        {
       id: 'kr-close', at: '2026-12-30T15:30:00+09:00', cat: 'market', imp: 'low',
-      ko: { title: '2026년 한국 증시 마지막 거래일 (연말 폐장)', desc: '코스피·코스닥 2026년 최종 매매거래일로 15:30 장을 마칩니다. 12월 31일은 연말 휴장일이며 결제일에서도 제외됩니다.' },
-      en: { title: 'Final Korean trading day of 2026', desc: 'KOSPI and KOSDAQ close the 2026 book at 15:30. Dec 31 is a year-end market holiday and is excluded from settlement.' }
+      ko: { title: '2026년 한국 증시 마지막 거래일 (폐장)', desc: '결과: 코스피 5,177.80(−1.16%)·코스닥 779.11(+2.27%), 원·달러 1,333.0원(+2.7원). 코스피 연간 +22.9%(상반기 +101.1%·하반기 −38.9%), 코스닥 연간 −15.8%. 폐장일 외국인 −2,460억·기관 −9,193억·개인 +1조 1,404억. 12월 31일 휴장, 1월 4일 10:00 개장.' },
+      en: { title: 'Final Korean trading day of 2026 (closed)', desc: 'Result: KOSPI 5,177.80 (−1.16%) and KOSDAQ 779.11 (+2.27%); USD/KRW 1,333.0 (+2.7 won). KOSPI gained 22.9% in 2026 (+101.1% in H1, −38.9% in H2); KOSDAQ fell 15.8%. On the day foreigners sold a net 246.0 billion won, institutions 919.3 billion and individuals bought 1.1404 trillion won. Dec 31 is a holiday; Jan 4 opens at 10:00.' }
     },
     {
       id: 'kr-holiday', at: '2026-12-31T09:00:00+09:00', cat: 'market', imp: 'low',
       ko: { title: '한국 증시 연말 휴장 · 2027년 첫 장은 1월 4일 10시', desc: '12월 31일은 휴장이며 결제일도 아닙니다. 2027년 첫 거래일인 1월 4일(월)은 개장식 때문에 정규장이 오전 10시에 열립니다(1시간 순연).' },
       en: { title: 'Korean market year-end holiday · first 2027 session Jan 4 at 10:00', desc: 'Dec 31 is a market holiday and not a settlement day. On Jan 4, the first session of 2027, the regular market opens at 10:00 due to the opening ceremony.' }
     },
-    {
+        {
       id: 'fomc-minutes', at: '2026-12-31T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: '12월 8~9일 FOMC 의사록 (현지 12월 30일 14:00 ET)', desc: '한국시간 12월 31일 04:00 공개. 1월 27일 25bp 인상 확률이 약 84%, 3월까지 누적 96.0%인 가운데, 2027년 인상 경로와 12월 인상 배경에 대한 위원들 발언이 담깁니다.' },
-      en: { title: 'FOMC minutes for Dec 8–9 (2:00 pm ET Dec 30)', desc: 'Released 04:00 KST Dec 31. With January hike odds around 84% and a 96.0% cumulative chance by March, the minutes show how far the committee leans toward more hikes in 2027.' }
+      ko: { title: '12월 8~9일 FOMC 의사록 (공개 완료)', desc: '결과: 25bp 인상(4.00~4.25%)은 12-0. \"a couple\"이 50bp 인상 장점도 봤으나 25bp로 결정, \"almost all\"이 추가 인상이 적절할 가능성이 크다고 판단, \"most\"는 물가 진전이 정체됐다고 평가, \"several\"은 중립금리를 상향. 데스크는 준비금관리매입을 다음 기간 100억 달러로 재개. 발표 뒤 2년물 4.845%(−약 2bp)·10년물 5.064%(보합)·30년물 5.479%, 1월 25bp 인상 확률 85%.' },
+      en: { title: 'FOMC minutes for Dec 8–9 (released)', desc: 'Result: the 25bp hike to 4.00–4.25% was approved 12-0. A couple saw some merit in 50bp but went with 25bp; almost all judged further increases likely appropriate; most said progress on inflation had stalled; several raised neutral rate estimates. The desk returns to $10 billion of reserve management purchases. After the release: 2-year 4.845% (−~2bp), 10-year 5.064% (unchanged), 30-year 5.479%, January hike odds 85%.' }
     },
     {
       id: 'china-pmi', at: '2026-12-31T10:30:00+09:00', cat: 'data', imp: 'medium',
@@ -117,8 +117,13 @@
     },
     {
       id: 'claims-dec31', at: '2026-12-31T22:30:00+09:00', cat: 'data', imp: 'medium',
-      ko: { title: '미 주간 신규 실업수당 청구 (12월 26일까지 한 주)', desc: '예상 18만 5,000명(전주 18만 1,000명).' },
-      en: { title: 'US weekly jobless claims (week to Dec 26)', desc: '185,000 expected (181,000 prior).' }
+      ko: { title: '미 주간 신규 실업수당 청구 (12월 26일까지 한 주)', desc: '예상 18만 8,000~19만 명(전주 18만 1,000명, 연속 청구 전주 165만 2,000명).' },
+      en: { title: 'US weekly jobless claims (week to Dec 26)', desc: 'Expected 188,000–190,000 (prior 181,000; continuing claims prior 1.652 million).' }
+    },
+    {
+      id: 'us-close-2026', at: '2027-01-01T06:00:00+09:00', cat: 'market', imp: 'medium',
+      ko: { title: '미국 증시 2026년 마지막 장 마감 (정상 폐장 · 채권은 03:00 조기 마감)', desc: '현지 12월 31일은 조기 폐장 없이 정상(16:00 ET, 한국시간 1월 1일 06:00) 마감입니다. 채권시장은 SIFMA 권고로 14:00 ET(한국시간 1월 1일 03:00)에 먼저 닫습니다. 1월 1일 신정 휴장, 1월 4일 재개장.' },
+      en: { title: 'US stocks close 2026 (full session; bonds early at 03:00 KST)', desc: 'Dec 31 is a full session with no early stock close (16:00 ET, 06:00 KST Jan 1); SIFMA recommends bonds close at 14:00 ET (03:00 KST Jan 1). Jan 1 is a holiday and markets reopen Jan 4.' }
     },
     {
       id: 'chipbill', at: '2027-01-01T09:00:00+09:00', cat: 'geopolitics', imp: 'medium',
@@ -142,8 +147,8 @@
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 84%, 3월까지 누적 인상 확률을 96.0%로 봅니다(12월 29일).' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 84% chance of a 25bp move and 96.0% cumulatively by March (Dec 29).' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 85%로 봅니다(CME 페드워치, 12월 30일).' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 85% chance of a 25bp move (CME FedWatch, Dec 30).' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,
