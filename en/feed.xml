@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 08:40:00 +0900</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 08:40:00 +0900</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:50:00 +0900</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 19:50:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Trump imposes 15% tariff on refined copper from Jan 1, rising to 30% in 2028 — COMEX jumps 12%, LME tops $13,000, Freeport up 13%</title>
+      <link>https://mj-kiyo.github.io/en/posts/2026-12-31-news-trump-copper-tariff.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-31-news-trump-copper-tariff.html</guid>
+      <description>President Donald Trump signed a Section 232 proclamation on Dec 30 imposing a 15% ad valorem tariff on imports of refined copper and copper alloys from Jan 1, 2027, rising to 30% on Jan 1, 2028. The levies cover copper cathodes, wire bars, billets and unwrought alloys such as brass and bronze; ores, concentrates and scrap are excluded. On Dec 31, LME three-month copper surged as much as 9.02% to $13,088 a ton before trading at $12,321 (+2.6%) at 10:00 GMT. Shanghai copper hit its 9% daily limit and closed the morning session +7.98% at 98,770 yuan (about $14,825). COMEX continuous copper rose 12% to $6.14 a pound; premarket Freeport-McMoRan +13%, Hudbay +12%, Ero Copper +9.8%, Southern Copper +6.7%.</description>
+      <content:encoded><![CDATA[<p>President Donald Trump signed a proclamation under Section 232 of the Trade Expansion Act on Wednesday, Dec 30, imposing a 15% ad valorem tariff on American imports of refined copper and copper alloys from Jan 1, 2027, rising to 30% on Jan 1, 2028. It applies from 12:01 a.m. Washington time on Jan 1 (05:01 GMT, 2:01 p.m. KST) and covers copper cathodes, wire bars, billets and unwrought alloys such as brass and bronze; copper ores, concentrates and scrap are excluded.</p>
+<h3>Key points</h3>
+<ul>
+<li>Tariff: 15% from Jan 1, 2027 and 30% from Jan 1, 2028 (Section 232 ad valorem). Covers cathodes, wire bars, billets and unwrought alloys; ores, concentrates and scrap excluded. Stacks on other tariffs. No country exempt outright; partners with a trade deal by Jan 1, 2028 can have the duty paused or changed. Refunds for exported goods made with copper smelted and cast in eligible partners (Canada, Mexico, UK, EU, Japan, South Korea and others). Commerce to propose copper derivatives in the coming weeks.</li>
+<li>Market: LME 3M copper surged as much as 9.02% to $13,088/t, then $12,972 (+8.05%) at 04:30 GMT and $12,321 (+2.6%) at 10:00 GMT, flipping to an annual gain of more than 3%. SHFE copper hit its 9% limit and closed the morning +7.98% at 98,770 yuan (about $14,825). COMEX continuous (HG00) +12% to $6.14/lb at 4:59 a.m. ET; March contract up as much as 18.6% to $6.4965/lb.</li>
+<li>Miners premarket (5:33 a.m. ET): Freeport-McMoRan +13%, Hudbay Minerals +12%, Ero Copper +9.8%, Southern Copper +6.7%, Teck +6%, BHP +4.8%, Rio Tinto +2.6%. US refined copper output 850,000 tons in 2025 (half of consumption); Jan-Oct imports 1.79 million tons (above the 2025 record of 1.64 million); stocks about 1.7 million tons. Only two primary smelters: Freeport and Rio Tinto.</li>
+<li>Inflation: the Dec FOMC minutes released the day before said almost all participants saw upside inflation risks, including tariff pass-through. 10-year 5.064%, January hike odds 84-85%. The New York regular session opens at 10:30 p.m. KST on Dec 31, so closes were not available.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-31-news-trump-copper-tariff.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>refined copper tariff</category>
+      <category>Section 232</category>
+      <category>COMEX copper</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Thu, 31 Dec 2026 19:50:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-31-news-trump-copper-tariff.png" type="image/png" length="1284834"/>
+    </item>
     <item>
       <title>Dow falls 493 points for a third straight loss and the S&amp;P turns negative for December — bitcoin climbs to $49,764 before 2026's last session</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-31-market-brief.html</link>
@@ -423,32 +447,6 @@
       <dc:language>en</dc:language>
       <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-ai-cover.png" type="image/png" length="1284541"/>
-    </item>
-    <item>
-      <title>Dow 50,539 and S&amp;P 7,431 open the Santa rally higher, while Trump's chip-bill pledge leaves semis down 4.4% on the week; bitcoin holds $49,100 ahead of today's $10bn options expiry</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-market-brief.html</guid>
-      <description>Dow 50,539.15 (+0.86%), S&amp;P 500 7,430.93 (+0.71%), Nasdaq 25,187.15 (+0.63%), SOX 9,743.25 (−0.90%, week −4.4%). Trump tells NBC he will sign the chip export bill and not veto it. Nvidia $141.83 (+0.72%), Anthropic $157.05 (+2.71%). Bitcoin $49,124 (+4.39%); $382.5m liquidated in 24h, 70.8% shorts; ~$10bn Deribit expiry at 17:00 KST. WTI $80.93, KOSPI 5,246.43 (+0.44%).</description>
-      <content:encoded><![CDATA[<p>US stocks opened the Santa Claus rally window higher in the Dec 24 shortened session. Late in the day President Trump told NBC he would sign the China chip export bill and not veto it, and chip stocks gave up gains. Bitcoin held around $49,100 after coming within $130 of $50,000 overnight, with a roughly $10 billion options expiry due today.</p>
-<h3>Key points</h3>
-<ul>
-<li>New York close: Dow 50,539.15 (+0.86%), S&amp;P 500 7,430.93 (+0.71%, highest since Nov 13), Nasdaq 25,187.15 (+0.63%), Russell 2000 +0.47%, SOX 9,743.25 (−0.90%), VIX 14.82 (−5.48%). All 11 sectors rose; week: S&amp;P +1.78%, Nasdaq +1.2%, Dow +1.95%.</li>
-<li>Trump told NBC "I'm not going to do a veto"; SOX fell 4.4% on the week. Nvidia $141.83 (+0.72%), Micron −1.41%, AMD −1.34%, Marvell −2.41%, Anthropic $157.05 (+2.71%) record close.</li>
-<li>Rates, FX, commodities: 10-year 5.028% flat, 2-year 4.864%, DXY 106.06 (−0.28%), WTI $80.93 (−0.44%), Brent $90.80 (+0.17%), gold $3,646.70 (+0.78%). January hike odds 86%. Jobless claims 181,000 (4-week average lowest since June 1969).</li>
-<li>Crypto: bitcoin $49,124 (+4.39%), 24h range $46,901–$49,866, Upbit 66,035,000 won (+3.85%), Korea premium about 0.7% (ECB basis). $382.5m liquidated in 24h, 70.8% shorts; Dec 23 spot ETFs +$19.8m. Today 17:00 KST: ~$10bn Deribit expiry, max pain $60,000.</li>
-<li>Korea: KOSPI 5,246.43 (+0.44%), institutions +1.544tn won, foreigners −406.7bn, KOSDAQ 737.23 (−0.45%), won 1,335.4 (−3.5), Korea 3-year 3.456% (−0.7bp). Korea and US markets closed Dec 25; reopen Dec 28, the KOSPI dividend record date.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-market-brief.html">Read the full story →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Daily Briefing</category>
-      <category>Dow 50,539</category>
-      <category>Trump chip bill signature</category>
-      <category>SOX down 4.4% on the week</category>
-      <category>bitcoin $49,124</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Fri, 25 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-cover.png" type="image/png" length="1397412"/>
     </item>
 </channel>
 </rss>
