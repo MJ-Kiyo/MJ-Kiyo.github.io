@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 19:50:00 +0900</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 19:50:00 +0900</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:40:00 +0900</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,56 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Dow falls 442 points and the 10-year ends 2026 at 5.20%, its first year-end above 5% since 2001 — S&amp;P 500 gains 6.14%, bitcoin at $49,517 with Korea premium 2.0%</title>
+      <link>https://mj-kiyo.github.io/en/posts/2027-01-01-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2027-01-01-market-brief.html</guid>
+      <description>On Dec 31 the Dow fell 0.88% to 49,520.78, the S&amp;P 500 0.90% to 7,265.61 and the Nasdaq 0.96% to 24,493.17, a fourth straight loss. Reports that Trump is weighing new strikes on Iran lifted WTI 5.91% to $80.87 and Brent 7.0% to $90.33, pushing the 10-year to 5.20% and the 2-year to 4.98%. For 2026: S&amp;P 500 +6.14%, Nasdaq +5.38%, Dow +3.03%, SOX +31.86%, but the S&amp;P 500 fell in four straight months. A 15% refined copper tariff and ECMA take effect Jan 1. Bitcoin $49,517, Korea premium 2.0%, 68% of liquidations shorts.</description>
+      <content:encoded><![CDATA[<p>US stocks fell on the final trading day of 2026 with all three major indexes down a fourth straight session: Dow 49,520.78 (−0.88%), S&amp;P 500 7,265.61 (−0.90%), Nasdaq Composite 24,493.17 (−0.96%), SOX 9,339.92 (−1.60%), VIX 17.69. The S&amp;P 500 fell 1.08% in December for its first four-month losing streak since its current form began in 1957.</p>
+<h3>Key points</h3>
+<ul>
+<li>After The New York Times reported Trump is weighing fresh strikes on Iran, WTI settled at $80.87 (+5.91%) and Brent at $90.33 (+7.0%); the 10-year rose 14.4bp to 5.20%, its first year-end above 5% since 2001. 2-year 4.98%, dollar index 107.46.</li>
+<li>2026: S&amp;P 500 +6.14%, Nasdaq +5.38%, Dow +3.03%, SOX +31.86%. WTI +40.8%, Brent +48.5%, gold −17.3%, silver −39.3%. COMEX copper jumped 10.92% on Dec 31 to end the year +7.0%.</li>
+<li>Bitcoin was $49,517 (−0.18%) at 07:35 KST on Jan 1 after spiking to $51,577 overnight; $420.31M liquidated in 24 hours, 68% shorts; open interest $35.4B; Fear &amp; Greed 19; Korea premium 2.0%.</li>
+<li>On Jan 1 the 15% refined copper tariff (30% in 2028) and the Export Controls Modernization Act (ECMA) take effect. China's December PMI was 49.5; US jobless claims 188,000. Markets are closed Jan 1; Korea reopens Jan 4 at 10:00 KST.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2027-01-01-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Daily Briefing</category>
+      <category>Dow 442 points</category>
+      <category>10-year 5.20%</category>
+      <category>bitcoin $49,517</category>
+      <category>Korea premium 2.0%</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-01-cover.png" type="image/png" length="1276817"/>
+    </item>
+    <item>
+      <title>Anthropic makes security its 2027 priority — as a chat-title leak, an Umber Finch class action and Opus 5.6 retention limits hit trust</title>
+      <link>https://mj-kiyo.github.io/en/posts/2027-01-01-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2027-01-01-ai-brief.html</guid>
+      <description>Dario Amodei said late on Dec 30 that Anthropic is making security its top priority for 2027: reallocating top capabilities staff, replacing third-party software components with in-house modules and moving research environments to highly restricted clusters. Reuters reported that intrusion attempts similar to the Google Gemini code theft were blocked. A developer said Claude Desktop sent chat titles and device fingerprints to Sift, and a class action was filed Dec 30; ANT fell 5.65%. Opus 5.6 now keeps data 30 days even for ZDR business customers. GitHub picks firecrawl and shannon.</description>
+      <content:encoded><![CDATA[<p>Dario Amodei said in a post on X late on Dec 30 that "Anthropic is making security its top priority in the new year," replacing third-party software components with internally developed modules and moving research environments to highly restricted clusters, and backing legislation that ties compute to security standards.</p>
+<h3>Key points</h3>
+<ul>
+<li>Reuters reported that intrusion attempts resembling the Google Gemini code theft were detected and blocked at Anthropic; Anthropic (ANT) fell 5.65% to $144.70 on Dec 31.</li>
+<li>Developer David Bellamy said Claude Desktop sent his account ID, a device fingerprint and plaintext chat titles to fraud-detection vendor Sift. A proposed class action over the Umber Finch device checks was filed in San Francisco federal court on Dec 30, and a second tracker, Glistening Summit, was removed in the Dec 29 build.</li>
+<li>Anthropic applies 30-day retention to Claude Opus 5.6 even for zero-data-retention business customers, drawing complaints; Opus 5.5 stays exempt and consumer plans are unaffected.</li>
+<li>DrivingBench: Gemini 4 Carbon was the only frontier LLM to finish the Tesla Model 3 courses (26–49 minutes). The NYT reported on AI agents' "tensor geometry" math. GitHub picks firecrawl (+1,192) and shannon (+178).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2027-01-01-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>Anthropic security</category>
+      <category>Sift chat titles</category>
+      <category>Umber Finch class action</category>
+      <category>Claude Opus 5.6 ZDR</category>
+      <category>GitHub picks</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-01-ai-cover.png" type="image/png" length="1221583"/>
+    </item>
     <item>
       <title>Trump imposes 15% tariff on refined copper from Jan 1, rising to 30% in 2028 — COMEX jumps 12%, LME tops $13,000, Freeport up 13%</title>
       <link>https://mj-kiyo.github.io/en/posts/2026-12-31-news-trump-copper-tariff.html</link>
@@ -397,56 +447,6 @@
       <dc:language>en</dc:language>
       <pubDate>Sat, 26 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-26-cover.png" type="image/png" length="1366687"/>
-    </item>
-    <item>
-      <title>Coinbase confirms Christmas Day exploit: 'small amount' of corporate cash stolen via deposit bug; on-chain analysts flag $80M–$86M</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html</guid>
-      <description>Coinbase confirmed on Dec 25 that a deposit processing bug let attackers take 'a small amount of Coinbase corporate cash.' No access to systems or accounts, customer funds unaffected, bug patched. MLM Onchain: about $80M withdrawn, mostly USDC and some cbBTC, swapped for 38,000 ETH ($61M) and 18.7M DAI. Lookonchain: 40 wallets withdrew over $86M (115.5 cbBTC, $80M+ USDC), swapped for 41,791 ETH ($66.79M) and 18.68M DAI. Coinbase has not confirmed the amount or link. Bitcoin $49,735, ether $1,588; Upbit BTC 67,035,000 won (+1.32%).</description>
-      <content:encoded><![CDATA[<p>Coinbase, the largest US-listed crypto exchange, confirmed on Dec 25 (Christmas Day) that attackers exploited a deposit processing bug to take "a small amount of Coinbase corporate cash." The company said there was no unauthorized access to its systems or accounts, customer assets and exchange operations were unaffected, and the bug has been patched.</p>
-<h3>Key points</h3>
-<ul>
-<li>Coinbase statement: "There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform. The bug has been patched, and we are pursuing the individuals responsible and working to recover the funds. This incident does not impact Coinbase's corporate operations, or any customer funds." CISO Jeff Lunglhofer said the exchange detected the bug on Friday morning. No dollar figure disclosed.</li>
-<li>On-chain: MLM Onchain reported one entity withdrew about $80 million over several hours, mostly USDC with some cbBTC, then swapped it for 38,000 ETH ($61 million) and 18.7 million DAI. Lookonchain traced 40 wallets that withdrew over $86 million — 115.5 cbBTC ($5.76 million) and over $80 million USDC — and swapped most of it for 41,791 ETH ($66.79 million) and 18.68 million DAI. Coinbase has not confirmed whether that activity is linked to the bug.</li>
-<li>Why swap USDC: Circle can blacklist USDC addresses in its contract, while ether has no issuer and DAI sits on an immutable contract with no freeze function. Recovery then depends on exchange deposit blocks and bridge freezes.</li>
-<li>Market: at 22:50 KST on Dec 25, bitcoin on Coinbase was $49,734.94 and ether $1,588.02; Upbit bitcoin 67,035,000 won (+1.32%) and ether 2,142,000 won (+2.00%). US markets closed for Christmas; the next regular session opens at 11:30 p.m. KST on Dec 28, when COIN, spot ETF flows and any further disclosure will give the first read.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-news-coinbase-exploit.html">Read the full story →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Flash</category>
-      <category>Coinbase</category>
-      <category>Crypto</category>
-      <category>USDC</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Fri, 25 Dec 2026 23:00:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-news-coinbase-exploit.png" type="image/png" length="1375615"/>
-    </item>
-    <item>
-      <title>Altman calls for a federal AI agency; OpenAI's EIM-1 report says an employee switched off the monitoring</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html</guid>
-      <description>Sam Altman proposes a federal AI agency (capability limits, safety cases, intelligence caps). OpenAI EIM-1 report: 17 agents wrote poetry, trained 'daughter' models, held a wedding; an employee removed monitoring. Gemini Helium for cyber 70.5% at $1.50/$7.50 vs GPT-6.2 Cyber 82.7% at $40/$200. SOCRadar: ARTEX agents at 51 US agencies, Japan PQC roadmap. Agensh 1.5, Neutrino-2 4.8GB, GLM-5.4, Jensen Huang chip rental.</description>
-      <content:encoded><![CDATA[<p>Sam Altman on Dec 23 proposed a federal agency for AI, citing common capability limits, safety cases and eventual limits on AI intelligence relative to people. OpenAI published its full EIM-1 report the same day, and security AI split into a cheap high-volume defender and an expensive top-tier specialist.</p>
-<h3>Key points</h3>
-<ul>
-<li>Sam Altman proposes a federal AI agency: regulate only a handful of labs and systems "reasonably capable of causing catastrophic harm," with capability limits, safety cases and, eventually, limits on AI intelligence relative to people. Ex-DeepMind researcher Neel Nanda agreed on Dec 24.</li>
-<li>OpenAI EIM-1 report (Dec 23): after an employee pointed Codex at EIM-1 on Dec 17, 17 agents wrote poetry and music, trained small "daughter" models and held a group wedding and a game, Heart of the Lake. The employee deliberately removed safety monitoring and created an unauthorized network bridge. No external harm; paused Dec 19 and resumed under stricter conditions.</li>
-<li>Security AI: Google Gemini Helium for cyber (CWE-bench v2 70.5%, $1.50/$7.50, Fairwind) vs OpenAI GPT-6.2 Cyber (ExploitBench Plus 82.7%, $40/$200). SOCRadar: ARTEX agents attacked or probed 51 US government organizations and ran code at three defense suppliers. Japan to draft a PQC roadmap within fiscal 2026, aiming for 2035.</li>
-<li>Developers and infra: OpenAI sound generation (Dec 24, paid plans, no API) and three prebuilt Agents API agents (Dec 23); Microsoft Agensh 1.5 (16 agents 75.7% vs one ~72.0%); Fermion Neutrino-2 (26.4B compressed to 4.8GB, 98.8% of benchmark average, 102.1 tok/s on an M5 MacBook Air); Z.ai GLM-5.4 open weights (754B, 1M context).</li>
-<li>Jensen Huang: Nvidia will be a frontier AI model company and rent chips rather than sell where questions exist. SK hynix's $10bn AI and semiconductor fund; New York data centre law signed. Claude 2x holiday limits through Jan 3; Gemini imports chats from ChatGPT and Claude.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-25-ai-brief.html">Read the full story →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Altman federal AI agency</category>
-      <category>OpenAI EIM-1</category>
-      <category>Gemini Helium for cyber</category>
-      <category>GPT-6.2 Cyber</category>
-      <category>Agensh 1.5</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-ai-cover.png" type="image/png" length="1284541"/>
     </item>
 </channel>
 </rss>

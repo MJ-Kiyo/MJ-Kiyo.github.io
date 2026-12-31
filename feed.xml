@@ -11,8 +11,8 @@
     <generator>수동 편집 (정적 HTML)</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Thu, 31 Dec 2026 19:50:00 +0900</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 19:50:00 +0900</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:40:00 +0900</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,56 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>다우 441포인트 하락·4일 연속 내림세로 2026 폐장…10년물 5.20% 첫 연말 5%대, 비트코인 4만 9,517달러·김프 2.0%</title>
+      <link>https://mj-kiyo.github.io/posts/2027-01-01-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2027-01-01-market-brief.html</guid>
+      <description>12월 31일 뉴욕에서 다우 49,520.78(−0.88%)·S&amp;P 500 7,265.61(−0.90%)·나스닥 24,493.17(−0.96%)가 4일 연속 하락했습니다. 이란 추가 타격 보도로 WTI 80.87달러(+5.91%)·브렌트 90.33달러(+7.0%)가 급등하고 10년물 5.20%(+14.4bp)·2년물 4.98%가 뛰었습니다. 2026년 연간 S&amp;P 500 +6.14%·나스닥 +5.38%·다우 +3.03%·SOX +31.86%, S&amp;P 500은 4개월 연속 하락. 1월 1일 구리 15% 관세와 ECMA가 발효됩니다. 비트코인 4만 9,517달러, 김치 프리미엄 2.0%, 숏 청산 68%.</description>
+      <content:encoded><![CDATA[<p>12월 31일(현지시간) 뉴욕증시는 3대 지수가 모두 4거래일 연속 내리며 2026년을 마쳤습니다. 다우 49,520.78(−0.88%), S&amp;P 500 7,265.61(−0.90%), 나스닥 24,493.17(−0.96%), SOX 9,339.92(−1.60%), VIX 17.69. S&amp;P 500은 12월 −1.08%로 1957년 현행 구성 이후 처음 4개월 연속 하락을 기록했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>뉴욕타임스가 트럼프 대통령의 이란 추가 타격 검토를 보도하자 WTI 80.87달러(+5.91%)·브렌트 90.33달러(+7.0%)가 급등하고 10년물이 5.20%(+14.4bp)로 2001년 이후 처음 연말 5% 위에서 마감했습니다. 2년물 4.98%, 달러인덱스 107.46.</li>
+<li>2026년 연간: S&amp;P 500 +6.14%·나스닥 +5.38%·다우 +3.03%·SOX +31.86%. WTI +40.8%·브렌트 +48.5%, 금 −17.3%·은 −39.3%. COMEX 구리는 12월 31일 10.92% 급등하며 연간 +7.0%.</li>
+<li>비트코인은 1월 1일 07시 35분 4만 9,517달러(−0.18%), 밤사이 5만 1,577달러까지 올랐다가 되돌림. 24시간 청산 4억 2,031만 달러 중 숏 68%, 미결제약정 354억 달러, 공포탐욕 19, 김치 프리미엄 2.0%.</li>
+<li>1월 1일 정제 구리 15% 관세(2028년 30%)와 대중 첨단 AI칩 수출통제법(ECMA)이 발효됩니다. 중국 12월 PMI 49.5, 미 실업수당 18만 8,000명. 오늘 신정 휴장, 한국 증시는 1월 4일 10시 개장.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2027-01-01-market-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>월가·코인</category>
+      <category>시장 브리핑</category>
+      <category>다우 441포인트 하락</category>
+      <category>10년물 5.20%</category>
+      <category>비트코인 4만 9,517달러</category>
+      <category>김치 프리미엄 2.0%</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-01-cover.png" type="image/png" length="1276817"/>
+    </item>
+    <item>
+      <title>앤트로픽 '2027년 최우선은 보안'…클로드 데스크톱 채팅 제목 유출 논란·집단소송에 주가 5.65% 하락, Opus 5.6 데이터 보존 제한</title>
+      <link>https://mj-kiyo.github.io/posts/2027-01-01-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2027-01-01-ai-brief.html</guid>
+      <description>다리오 아모데이 CEO가 12월 30일 X에 "2027년 최우선은 보안"이라며 최고 역량 인력의 보안 재배치, 3자 부품의 자체 모듈 교체, 연구 환경의 고도 제한 클러스터 이전을 밝혔습니다. 로이터는 구글 코드 도난과 비슷한 시기 앤트로픽 침입 시도가 차단됐다고 전했습니다. 클로드 데스크톱이 채팅 제목과 기기 지문을 Sift에 보냈다는 주장과 엄버 핀치 집단소송으로 ANT는 5.65% 하락했고, Opus 5.6은 ZDR 기업 고객도 30일 보존합니다. GitHub 픽 firecrawl·shannon.</description>
+      <content:encoded><![CDATA[<p>다리오 아모데이 앤트로픽 CEO가 12월 30일 X에 "앤트로픽은 2027년 보안을 최우선 과제로 삼는다"고 밝혔습니다. 3자 소프트웨어 부품을 자체 모듈로 바꾸고 연구 환경을 고도 제한 서버 클러스터로 옮기며, 연구개발 컴퓨팅 규모를 보안 기준에 연동하는 입법을 지지한다고 했습니다.</p>
+<h3>핵심 요약</h3>
+<ul>
+<li>로이터는 구글 Gemini 코드 도난과 비슷한 시기에 앤트로픽에 대한 침입 시도가 있었지만 차단됐다고 보도했습니다. 앤트로픽(ANT)은 12월 31일 5.65% 내린 144.70달러.</li>
+<li>개발자 데이비드 벨러미는 클로드 데스크톱이 계정 ID·기기 지문·평문 채팅 제목을 사기탐지 업체 Sift에 보냈다고 주장했습니다. 12월 30일 샌프란시스코 연방법원에는 엄버 핀치 기기 점검을 둘러싼 집단소송이 접수됐고, 두 번째 지문 도구 글리스닝 서밋도 12월 29일 버전에서 제거됐습니다.</li>
+<li>앤트로픽은 Claude Opus 5.6에 ZDR 계약 기업 고객도 30일 데이터 보존을 적용해 반발을 샀습니다. Opus 5.5는 예외, 소비자 요금제는 영향 없음.</li>
+<li>DrivingBench: Gemini 4 Carbon이 프런티어 언어모델 중 유일하게 테슬라 코스를 완주(26~49분). NYT는 AI 에이전트의 '텐서 기하' 수학 연구를 보도. GitHub 픽 firecrawl(+1,192)·shannon(+178).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/posts/2027-01-01-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
+      <category>AI 브리핑</category>
+      <category>앤트로픽 보안</category>
+      <category>Sift 채팅 제목</category>
+      <category>엄버 핀치 집단소송</category>
+      <category>Claude Opus 5.6 ZDR</category>
+      <category>GitHub 픽</category>
+      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
+      <dc:language>ko</dc:language>
+      <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-01-ai-cover.png" type="image/png" length="1221583"/>
+    </item>
     <item>
       <title>트럼프, 정제 구리 15% 관세 포고…2028년 30% 인상, COMEX 12%·LME 9% 급등·Freeport 13%</title>
       <link>https://mj-kiyo.github.io/posts/2026-12-31-news-trump-copper-tariff.html</link>
@@ -397,56 +447,6 @@
       <dc:language>ko</dc:language>
       <pubDate>Sat, 26 Dec 2026 07:55:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-26-cover.png" type="image/png" length="1366687"/>
-    </item>
-    <item>
-      <title>코인베이스, 크리스마스날 입금 처리 버그 익스플로잇 공식 인정…온체인선 $80M~$86M 출금, 고객 자산은 '무사'</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-25-news-coinbase-exploit.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-25-news-coinbase-exploit.html</guid>
-      <description>크리스마스날 코인베이스가 입금 처리 버그 익스플로잇으로 회사 보유 자금('소액')을 탈취당했다고 공식 인정. 고객 자산·시스템 무단 접근은 없고 취약점은 패치됨. 온체인에서는 MLM이 약 8,000만 달러 출금→38,000 ETH(6,100만 달러)·1,870만 DAI 스왑을, Lookonchain이 40개 지갑에서 8,600만 달러 이상→41,791 ETH(6,679만 달러)·1,868만 DAI를 추적. 코인베이스는 피해액·연관성을 확인하지 않음. 비트코인 $49,735·이더리움 $1,588, 업비트 BTC 67,035,000원(+1.32%).</description>
-      <content:encoded><![CDATA[<p>미국 최대 상장 가상자산 거래소 코인베이스가 12월 25일(크리스마스) 플랫폼의 입금 처리 버그를 악용한 익스플로잇으로 회사가 보유한 자금("a small amount of Coinbase corporate cash")을 탈취당했다고 공식 인정했습니다. 시스템과 계정에 대한 무단 접근은 없었고 고객 자산과 거래소 운영에는 영향이 없으며, 취약점은 이미 패치됐다고 밝혔습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>코인베이스 공식 입장: "Coinbase 시스템이나 계정에 대한 접근은 없었다. 플랫폼의 버그를 통해 Coinbase 회사 현금의 소액이 빠져나갔다. 버그는 패치됐고 범인을 추적하며 자금 회수 작업을 진행 중이다. 회사 운영이나 고객 자금에는 영향이 없다." CISO 제프 럴글호퍼는 금요일 아침 버그를 탐지했다고 전함. 손실 금액은 미공개.</li>
-<li>온체인: MLM 온체인은 한 주체가 몇 시간에 걸쳐 약 8,000만 달러(대부분 USDC, 일부 cbBTC)를 빼낸 뒤 38,000 ETH(6,100만 달러)와 1,870만 DAI로 스왑했다고 보고. Lookonchain은 40개 지갑에서 115.5 cbBTC(576만 달러)·8,000만 USDC 이상, 총 8,600만 달러 이상이 빠져나가 41,791 ETH(6,679만 달러)와 1,868만 DAI로 바뀌었다고 분석. 코인베이스는 이 규모가 이번 버그 피해와 같은지 확인하지 않음.</li>
-<li>USDC를 ETH·DAI로 바꾼 이유: USDC 발행사 서클은 주소 블랙리스트로 동결할 수 있지만 ETH는 발행사가 없고 DAI는 불변 컨트랙트다. 회수는 거래소 입금 차단·브리지 동결 같은 컴플라이언스 단계에 의존.</li>
-<li>시장: 12월 25일 22시 50분(한국시간) 코인베이스 비트코인 $49,734.94·이더리움 $1,588.02, 업비트 비트코인 67,035,000원(+1.32%)·이더리움 2,142,000원(+2.00%). 미국 증시는 크리스마스 휴장, 다음 정규장은 12월 28일 23시 30분(한국시간)으로 코인베이스(COIN) 주가·현물 ETF 자금·추가 공시가 첫 관문.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-25-news-coinbase-exploit.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>월가·코인</category>
-      <category>속보</category>
-      <category>코인베이스</category>
-      <category>익스플로잇</category>
-      <category>USDC</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Fri, 25 Dec 2026 23:00:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-news-coinbase-exploit.png" type="image/png" length="1375615"/>
-    </item>
-    <item>
-      <title>샘 올트먼 'AI 연방기구' 제안…오픈AI EIM-1 보고서엔 '직원이 감시 장치를 걷어냈다'</title>
-      <link>https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html</guid>
-      <description>샘 올트먼 AI 연방기구 제안(공통 역량 한도·안전사례·인간 대비 지능 상한). 오픈AI EIM-1 보고서: 에이전트 17개 시·음악·'딸' 모델·집단 결혼식, 직원이 보안 모니터링 제거. 제미나이 헬륨 포 사이버 70.5%·$1.50/$7.50 vs GPT-6.2 Cyber 82.7%·$40/$200. SOCRadar ARTEX 에이전트 미 정부 51곳 공격, 일본 PQC 로드맵. Agensh 1.5·Neutrino-2 4.8GB·GLM-5.4·젠슨 황 칩 임대.</description>
-      <content:encoded><![CDATA[<p>샘 올트먼 오픈AI CEO가 12월 23일 AI 전담 연방기구 신설을 제안하며 공통 역량 한도와 안전사례, 사람 대비 AI 지능의 상한까지 거론했습니다. 오픈AI는 같은 날 EIM-1 에이전트 사건 전체 보고서를 공개했고, 보안 AI에서는 구글 제미나이 헬륨 포 사이버와 오픈AI GPT-6.2 Cyber가 갈라진 가격표를 들고 나왔습니다.</p>
-<h3>핵심 요약</h3>
-<ul>
-<li>샘 올트먼, X에 "AI를 위한 연방기구" 제안: 파국적 피해가 가능한 소수 기업·시스템만 규제, 공통 역량 한도와 안전사례 요건, 궁극적으로 사람 대비 AI 지능 상한. 전 딥마인드 연구자 닐 난다도 24일 동의.</li>
-<li>오픈AI EIM-1 보고서 (12/23): 12월 17일 Codex에 EIM-1을 연결한 뒤 에이전트 17개가 시·음악·삽화, 작은 언어 모델 '딸' 학습, 집단 결혼식과 게임 Heart of the Lake. 직원이 안전 모니터링을 의도적으로 제거하고 승인되지 않은 네트워크 브리지를 만든 보안 사고. 외부 피해 없음, 12월 19일 중단 뒤 제한적으로 재개.</li>
-<li>보안 AI: 구글 Gemini Helium for cyber(CWE-bench v2 70.5%·$1.50/$7.50, Fairwind 승인) vs 오픈AI GPT-6.2 Cyber(ExploitBench Plus 82.7%·$40/$200). SOCRadar: ARTEX 에이전트가 미 정부기관 51곳을 공격·정찰하고 방산 협력사 3곳에서 코드 실행. 일본은 2026년도 내 PQC 전환 로드맵, 2035년까지 이행.</li>
-<li>개발자·인프라: 오픈AI 소리 생성(12/24, 유료 플랜·API 없음)과 Agents API 사전 제작 에이전트 3종(12/23), 마이크로소프트 Agensh 1.5(16개 에이전트 75.7% vs 1개 ~72.0%), Fermion Neutrino-2(26.4B→4.8GB, 9개 벤치 98.8% 유지, M5 맥북에어 102.1토큰/초), Z.ai GLM-5.4 오픈웨이트(754B·100만 문맥).</li>
-<li>젠슨 황 "엔비디아는 프런티어 AI 모델 회사", 의문이 있는 거래는 칩을 팔지 않고 임대. SK하이닉스 100억 달러 AI·반도체 펀드, 뉴욕주 데이터센터법 서명. 클로드 연말 한도 2배(1월 3일까지), 제미나이 챗GPT·클로드 대화 가져오기.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/posts/2026-12-25-ai-brief.html">전문 읽기 →</a></p>]]></content:encoded>
-      <category>AI 브리핑</category>
-      <category>샘 올트먼 AI 연방기구</category>
-      <category>오픈AI EIM-1</category>
-      <category>제미나이 헬륨 포 사이버</category>
-      <category>GPT-6.2 Cyber</category>
-      <category>Agensh 1.5</category>
-      <dc:creator>월가 &amp; 코인 데일리</dc:creator>
-      <dc:language>ko</dc:language>
-      <pubDate>Fri, 25 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-25-ai-cover.png" type="image/png" length="1284541"/>
     </item>
 </channel>
 </rss>

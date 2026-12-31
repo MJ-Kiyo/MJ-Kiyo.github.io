@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2026-12-31 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2027-01-01 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -110,25 +110,65 @@
       ko: { title: '12월 8~9일 FOMC 의사록 (공개 완료)', desc: '결과: 25bp 인상(4.00~4.25%)은 12-0. \"a couple\"이 50bp 인상 장점도 봤으나 25bp로 결정, \"almost all\"이 추가 인상이 적절할 가능성이 크다고 판단, \"most\"는 물가 진전이 정체됐다고 평가, \"several\"은 중립금리를 상향. 데스크는 준비금관리매입을 다음 기간 100억 달러로 재개. 발표 뒤 2년물 4.845%(−약 2bp)·10년물 5.064%(보합)·30년물 5.479%, 1월 25bp 인상 확률 85%.' },
       en: { title: 'FOMC minutes for Dec 8–9 (released)', desc: 'Result: the 25bp hike to 4.00–4.25% was approved 12-0. A couple saw some merit in 50bp but went with 25bp; almost all judged further increases likely appropriate; most said progress on inflation had stalled; several raised neutral rate estimates. The desk returns to $10 billion of reserve management purchases. After the release: 2-year 4.845% (−~2bp), 10-year 5.064% (unchanged), 30-year 5.479%, January hike odds 85%.' }
     },
-    {
-      id: 'china-pmi', at: '2026-12-31T10:30:00+09:00', cat: 'data', imp: 'medium',
-      ko: { title: '중국 12월 제조업·비제조업 PMI', desc: '베이징 시간 12월 31일 09:30(한국시간 10:30) 발표. 미국 칩 수출통제법의 1월 1일 발효를 앞둔 중국 경기 지표입니다.' },
-      en: { title: 'China December manufacturing and non-manufacturing PMI', desc: 'Released 09:30 Beijing time (10:30 KST) on Dec 31, ahead of the US chip bill taking effect Jan 1.' }
+        {
+      id: 'china-pmi', at: '2026-12-31T10:30:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '중국 12월 제조업·비제조업 PMI (발표 완료)', desc: '결과: 제조업 49.5(전월 49.4, 로이터 예상 49.5 부합)로 3개월 연속 위축. 생산 51.2(3개월 최고), 신규 주문 49.3, 신규 수출 주문 48.5. 비제조업 50.0(전월 49.7), 합성 50.4. 대형 50.8·중형 48.1·소형 47.0, 장비제조 50.2·첨단기술 50.4. 구입가격 47.1·출하가격 45.2. 레이팅독 12월 PMI는 1월 4일 10:45 KST 발표(11월 51.6).' },
+      en: { title: 'China December manufacturing and non-manufacturing PMI (released)', desc: 'Result: manufacturing 49.5 (from 49.4, matching the 49.5 Reuters median), a third month below 50. Production 51.2 (three-month high), new orders 49.3, new export orders 48.5; non-manufacturing 50.0 (from 49.7), composite 50.4. Large firms 50.8, medium 48.1, small 47.0; equipment 50.2, high-tech 50.4. Input prices 47.1, output prices 45.2. The private RatingDog December PMI is due Jan 4, 10:45 KST (November 51.6).' }
     },
-    {
-      id: 'claims-dec31', at: '2026-12-31T22:30:00+09:00', cat: 'data', imp: 'medium',
-      ko: { title: '미 주간 신규 실업수당 청구 (12월 26일까지 한 주)', desc: '예상 18만 8,000~19만 명(전주 18만 1,000명, 연속 청구 전주 165만 2,000명).' },
-      en: { title: 'US weekly jobless claims (week to Dec 26)', desc: 'Expected 188,000–190,000 (prior 181,000; continuing claims prior 1.652 million).' }
+        {
+      id: 'claims-dec31', at: '2026-12-31T22:30:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '미 주간 신규 실업수당 청구 (발표 완료)', desc: '결과: 12월 26일까지 한 주 계절 조정 18만 8,000명(전주 18만 1,000명에서 18만 2,000명으로 상향, 예상 19만 명). 4주 평균 18만 6,250명, 계속 청구(12월 19일까지) 163만 7,000명으로 2023년 2월 이후 최저. 다만 17~18개 주 실업보험 포털 사이버 공격으로 수치가 왜곡됐을 수 있습니다.' },
+      en: { title: 'US weekly jobless claims (released)', desc: 'Result: 188,000 for the week ended Dec 26 (prior revised up from 181,000 to 182,000; 190,000 expected). Four-week average 186,250; continuing claims 1.637 million, the lowest since February 2023. Cyberattacks on unemployment portals in about 17–18 states may have distorted the figures.' }
     },
-    {
+        {
       id: 'us-close-2026', at: '2027-01-01T06:00:00+09:00', cat: 'market', imp: 'medium',
-      ko: { title: '미국 증시 2026년 마지막 장 마감 (정상 폐장 · 채권은 03:00 조기 마감)', desc: '현지 12월 31일은 조기 폐장 없이 정상(16:00 ET, 한국시간 1월 1일 06:00) 마감입니다. 채권시장은 SIFMA 권고로 14:00 ET(한국시간 1월 1일 03:00)에 먼저 닫습니다. 1월 1일 신정 휴장, 1월 4일 재개장.' },
-      en: { title: 'US stocks close 2026 (full session; bonds early at 03:00 KST)', desc: 'Dec 31 is a full session with no early stock close (16:00 ET, 06:00 KST Jan 1); SIFMA recommends bonds close at 14:00 ET (03:00 KST Jan 1). Jan 1 is a holiday and markets reopen Jan 4.' }
+      ko: { title: '미국 증시 2026년 마지막 장 마감 (4일 연속 하락)', desc: '결과: 다우 49,520.78(−441.73, −0.88%)·S&amp;P 500 7,265.61(−0.90%)·나스닥 24,493.17(−0.96%) 4거래일 연속 하락, SOX 9,339.92(−1.60%), VIX 17.69. 10년물 5.20%(+14.4bp), 2년물 4.98%, 달러인덱스 107.46. 이란 추가 타격 검토 보도로 WTI 80.87달러(+5.91%)·브렌트 90.33달러(+7.0%). 2026년 연간 S&amp;P 500 +6.14%·나스닥 +5.38%·다우 +3.03%·SOX +31.86%.' },
+      en: { title: 'US stocks close 2026 (fourth straight loss)', desc: 'Result: Dow 49,520.78 (−441.73, −0.88%), S&amp;P 500 7,265.61 (−0.90%) and Nasdaq 24,493.17 (−0.96%) fell a fourth straight session; SOX 9,339.92 (−1.60%), VIX 17.69. 10-year 5.20% (+14.4bp), 2-year 4.98%, dollar index 107.46. Reports of fresh Iran strikes lifted WTI to $80.87 (+5.91%) and Brent to $90.33 (+7.0%). For 2026: S&amp;P 500 +6.14%, Nasdaq +5.38%, Dow +3.03%, SOX +31.86%.' }
     },
     {
       id: 'chipbill', at: '2027-01-01T09:00:00+09:00', cat: 'geopolitics', imp: 'medium',
       ko: { title: '뉴욕증시 신정 휴장 · 칩 수출통제법, 서명 없이 자동 발효', desc: '현지 1월 1일. 트럼프 대통령이 12월 27일 서명하지 않겠다고 밝혔지만 거부권도 쓰지 않아, 12월 21일 송부된 수출통제현대화법이 일요일을 제외한 10일 뒤인 1월 1일 서명 없이 발효됩니다(상원 만장일치·하원 331-0). 중국은 반제를 경고했고, 삼성전자·SK하이닉스 중국 공장 연간 라이선스는 12월 31일 만료됩니다.' },
       en: { title: 'NYSE closed for New Year · chip export bill becomes law without a signature', desc: 'Jan 1 (US). Trump said on Dec 27 he would not sign the Export Controls Modernization Act but would not veto it, so the bill sent to him on Dec 21 becomes law automatically on Jan 1, ten days excluding Sundays after presentment (Senate unanimous, House 331–0). China has warned of countermeasures; Samsung and SK hynix China licences expire Dec 31.' }
+    },
+    {
+      id: 'kr-reopen', at: '2027-01-04T10:00:00+09:00', cat: 'market', imp: 'high',
+      ko: { title: '한국 증시 2027년 첫 거래일 (10:00 개장)', desc: '개장식 때문에 정규장이 평소보다 1시간 늦게 열립니다. 12월 30일 폐장 코스피 5,177.80·코스닥 779.11·원·달러 1,333.0원, 1월 1일 아침 역외 원·달러 1,330.3원. 같은 날 10:45 중국 12월 레이팅독 PMI도 나옵니다.' },
+      en: { title: "Korea's first 2027 session (opens 10:00 KST)", desc: "The regular market opens an hour late for the opening ceremony. Last closes: KOSPI 5,177.80, KOSDAQ 779.11 and USD/KRW 1,333.0 on Dec 30; offshore USD/KRW was 1,330.3 on the morning of Jan 1. RatingDog's December China PMI follows at 10:45 KST." }
+    },
+    {
+      id: 'ratingdog', at: '2027-01-04T10:45:00+09:00', cat: 'data', imp: 'medium',
+      ko: { title: '중국 12월 레이팅독 제조업 PMI', desc: '민간 조사(구 차이신 PMI). 11월 51.6, 로이터 설문 예상은 51.1 전후였습니다.' },
+      en: { title: 'RatingDog China December manufacturing PMI', desc: 'The private survey (formerly Caixin PMI). November 51.6; the Reuters poll had pointed to around 51.1.' }
+    },
+    {
+      id: 'us-reopen-2027', at: '2027-01-04T23:30:00+09:00', cat: 'market', imp: 'medium',
+      ko: { title: '미국 증시 2027년 첫 거래일', desc: '12월 31일 종가(다우 49,520.78·S&amp;P 500 7,265.61·나스닥 24,493.17)에서 출발합니다. 1월 1일 신정 휴장 뒤 재개장입니다.' },
+      en: { title: 'US markets reopen for 2027', desc: 'Starts from the Dec 31 closes (Dow 49,520.78, S&amp;P 500 7,265.61, Nasdaq 24,493.17) after the Jan 1 holiday.' }
+    },
+    {
+      id: 'jolts', at: '2027-01-06T00:00:00+09:00', cat: 'data', imp: 'low',
+      ko: { title: '미 11월 JOLTS 구인·이직 보고서', desc: '현지 1월 5일 10:00 ET(한국시간 1월 6일 00:00) 발표. 구인 수와 자발적 이직률로 노동시장 냉각 정도를 봅니다.' },
+      en: { title: 'US November JOLTS job openings', desc: '10:00 am ET on Jan 5 (00:00 KST Jan 6). Openings and quits gauge how far the labor market has cooled.' }
+    },
+    {
+      id: 'jobs-jan8', at: '2027-01-08T22:30:00+09:00', cat: 'data', imp: 'high',
+      ko: { title: '미 12월 고용보고서 (현지 1월 8일 08:30 ET)', desc: '11월 실업률 4.0%, 6개월 평균 비농업 고용 약 +6만 명. 1월 FOMC 전 마지막 고용 지표입니다.' },
+      en: { title: 'US December jobs report (8:30 am ET Jan 8)', desc: 'November unemployment was 4.0% with six-month average payroll growth of about +60,000. The last payrolls print before the January FOMC.' }
+    },
+    {
+      id: 'cpi-jan13', at: '2027-01-13T22:30:00+09:00', cat: 'inflation', imp: 'high',
+      ko: { title: '미 12월 소비자물가(CPI) (현지 1월 13일 08:30 ET)', desc: '11월 근원 PCE 3.4%·헤드라인 PCE 3.8%. 관세와 유가 급등의 소비자물가 전가 여부가 관건입니다.' },
+      en: { title: 'US December CPI (8:30 am ET Jan 13)', desc: 'November core PCE was 3.4% and headline PCE 3.8%. The question is how much of the tariffs and the oil spike is passing through to consumer prices.' }
+    },
+    {
+      id: 'ppi-jan14', at: '2027-01-14T22:30:00+09:00', cat: 'inflation', imp: 'low',
+      ko: { title: '미 12월 생산자물가(PPI)', desc: '현지 1월 14일 08:30 ET. 구리 관세와 에너지 가격의 생산 단계 전가를 봅니다.' },
+      en: { title: 'US December PPI', desc: '8:30 am ET Jan 14; looks at tariff and energy pass-through at the producer level.' }
+    },
+    {
+      id: 'q4gdp-pce', at: '2027-01-28T22:30:00+09:00', cat: 'data', imp: 'medium',
+      ko: { title: '미 4분기 GDP 속보치 · 12월 PCE 물가', desc: 'FOMC 다음 날인 현지 1월 28일 08:30 ET 발표. JP모건은 4분기 성장률을 2%로 추정했습니다(3분기 4.3%).' },
+      en: { title: 'US Q4 GDP advance estimate · December PCE', desc: '8:30 am ET Jan 28, the day after the FOMC. JPMorgan estimates Q4 growth at 2% after 4.3% in Q3.' }
     },
     {
       id: 'santa', at: '2027-01-05T09:00:00+09:00', cat: 'market', imp: 'low',
@@ -147,8 +187,8 @@
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 85%로 봅니다(CME 페드워치, 12월 30일).' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 85% chance of a 25bp move (CME FedWatch, Dec 30).' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 87%로 봅니다(CME 페드워치, 12월 31일; CNBC는 85% 이상).' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 87% chance of a 25bp move (CME FedWatch via ETF.net, Dec 31; CNBC says more than 85%).' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,

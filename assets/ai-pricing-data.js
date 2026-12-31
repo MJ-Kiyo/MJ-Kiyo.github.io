@@ -1,4 +1,4 @@
-/* AI 모델 API 단가 데이터 — 2026-12-31 확인(12-27 표 21개 유지, 신규 API 모델·단가 변동 없음; 12/29 OpenBMB MiniCPM-o 5.5 오픈웨이트 공개·VoxCPM2는 Apache 2.0·로컬 실행, 유료 API 단가 미확인; 12/28 Moonshot Kimi K3.2 Flash 자체 API 개통(입력 $0.30·출력 $1.20·캐시 입력 $0.006, 캐시 쓰기 5분 $0.30·1시간 $0.60, 최소 충전 $1, 가중치 미공개)은 표 단가와 동일; 12/29 Google Gemini 4 Hydrogen·Carbon 코드 도난 공시·AWS Bedrock Managed Agents for OpenAI 미리보기(미리보기 기간 별도 플랫폼 요금 없음)는 API 단가와 무관), USD / 1M tokens, Standard(리스트) 단가
+/* AI 모델 API 단가 데이터 — 2027-01-01 확인(12-27 표 21개 유지, 신규 API 모델·단가 변동 없음; 12/31~1/1 새 유료 API 모델·가격 변경 없음; GitHub 픽 firecrawl·shannon은 AI API가 아닌 개발 도구; 12/29 OpenBMB MiniCPM-o 5.5 오픈웨이트 공개·VoxCPM2는 Apache 2.0·로컬 실행, 유료 API 단가 미확인; 12/28 Moonshot Kimi K3.2 Flash 자체 API 개통(입력 $0.30·출력 $1.20·캐시 입력 $0.006, 캐시 쓰기 5분 $0.30·1시간 $0.60, 최소 충전 $1, 가중치 미공개)은 표 단가와 동일; 12/29 Google Gemini 4 Hydrogen·Carbon 코드 도난 공시·AWS Bedrock Managed Agents for OpenAI 미리보기(미리보기 기간 별도 플랫폼 요금 없음)는 API 단가와 무관), USD / 1M tokens, Standard(리스트) 단가
    · Google   https://ai.google.dev/gemini-api/docs/pricing  (Gemini Helium / 4 Neon / 4 Carbon)
    · Anthropic https://platform.claude.com/docs/en/about-claude/pricing (Fable 5.2 / Opus 5.6 / Sonnet 5.6 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
    · OpenAI   https://developers.openai.com/api/docs/pricing (GPT-6.3 Astra / 6.2 Cyber / 6.2 Sol / 6.1 Terra / 6 Luna)
@@ -225,6 +225,6 @@
     ratesFor: ratesFor,
     cost: cost,
     blended: blended,
-    checked: '2026-12-31'
+    checked: '2027-01-01'
   };
 })();
