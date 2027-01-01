@@ -1,5 +1,5 @@
 /* FOMC · PCE · 옵션 만기 매크로 캘린더 — 실시간 카운트다운
-   일정은 2027-01-01 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
+   일정은 2027-01-02 브리핑과 미국 공식 일정(동부시간 → 한국시간 환산) 기준.
    새 일정이 확정되면 아래 EVENTS 배열에 추가하면 두 언어 페이지에 함께 반영됩니다. */
 (function () {
   'use strict';
@@ -127,13 +127,13 @@
     },
     {
       id: 'chipbill', at: '2027-01-01T09:00:00+09:00', cat: 'geopolitics', imp: 'medium',
-      ko: { title: '뉴욕증시 신정 휴장 · 칩 수출통제법, 서명 없이 자동 발효', desc: '현지 1월 1일. 트럼프 대통령이 12월 27일 서명하지 않겠다고 밝혔지만 거부권도 쓰지 않아, 12월 21일 송부된 수출통제현대화법이 일요일을 제외한 10일 뒤인 1월 1일 서명 없이 발효됩니다(상원 만장일치·하원 331-0). 중국은 반제를 경고했고, 삼성전자·SK하이닉스 중국 공장 연간 라이선스는 12월 31일 만료됩니다.' },
-      en: { title: 'NYSE closed for New Year · chip export bill becomes law without a signature', desc: 'Jan 1 (US). Trump said on Dec 27 he would not sign the Export Controls Modernization Act but would not veto it, so the bill sent to him on Dec 21 becomes law automatically on Jan 1, ten days excluding Sundays after presentment (Senate unanimous, House 331–0). China has warned of countermeasures; Samsung and SK hynix China licences expire Dec 31.' }
+      ko: { title: '뉴욕증시 신정 휴장 · 칩 수출통제법(ECMA)·구리 15% 관세 발효', desc: '현지 1월 1일 발효. 트럼프 대통령이 서명도 거부권도 쓰지 않아 수출통제현대화법이 1월 1일 자동으로 법이 됐고, 정제 구리 15% 관세도 같은 날 0시 1분(동부시간)부터 부과됩니다. 중국은 보복을 경고했으나 구체적 조치를 내놓지 않았습니다. 1월 1일 뉴욕·서울 증시는 휴장이었고, 24시간 열린 크립토에서 비트코인이 이란 공습설 보도에 4만 7,764달러(−3.52%)까지 밀렸습니다.' },
+      en: { title: 'NYSE closed for New Year · ECMA and the 15% copper tariff take effect', desc: 'Effective Jan 1 US time. Trump neither signed nor vetoed the Export Controls Modernization Act, so it became law on Jan 1; the 15% refined copper tariff also applied from 00:01 ET. China has warned of countermeasures but announced no specific step. US and Korean equities were closed on Jan 1, and the only open market, crypto, slid as bitcoin fell to $47,764 (−3.52%) on Iran strike reports.' }
     },
     {
       id: 'kr-reopen', at: '2027-01-04T10:00:00+09:00', cat: 'market', imp: 'high',
-      ko: { title: '한국 증시 2027년 첫 거래일 (10:00 개장)', desc: '개장식 때문에 정규장이 평소보다 1시간 늦게 열립니다. 12월 30일 폐장 코스피 5,177.80·코스닥 779.11·원·달러 1,333.0원, 1월 1일 아침 역외 원·달러 1,330.3원. 같은 날 10:45 중국 12월 레이팅독 PMI도 나옵니다.' },
-      en: { title: "Korea's first 2027 session (opens 10:00 KST)", desc: "The regular market opens an hour late for the opening ceremony. Last closes: KOSPI 5,177.80, KOSDAQ 779.11 and USD/KRW 1,333.0 on Dec 30; offshore USD/KRW was 1,330.3 on the morning of Jan 1. RatingDog's December China PMI follows at 10:45 KST." }
+      ko: { title: '한국 증시 2027년 첫 거래일 (10:00 개장)', desc: '개장식 때문에 정규장이 평소보다 1시간 늦게 열립니다. 12월 30일 폐장 코스피 5,177.80·코스닥 779.11, 서울외환시장은 12월 31일 1,325.9원에 마감했습니다. 1월 1일 밤 이란 공습설 보도에 비트코인이 4만 7,764달러(−3.52%)로 밀린 만큼 주말 헤드라인과 유가·달러 흐름이 먼저 반영됩니다. 같은 날 10:45 중국 12월 레이팅독 PMI, 1월 3일에는 이란 주최 역내 외무장관 회의가 예정돼 있습니다.' },
+      en: { title: "Korea's first 2027 session (opens 10:00 KST)", desc: "The regular market opens an hour late for the opening ceremony. Last closes: KOSPI 5,177.80 and KOSDAQ 779.11 on Dec 30; the Seoul FX market finished 2026 at 1,325.9 won on Dec 31. Bitcoin slid to $47,764 (−3.52%) on Iran strike reports over the holiday, so weekend headlines, oil and the dollar will be priced first. RatingDog's December China PMI follows at 10:45 KST; Iran hosts regional foreign ministers on Jan 3." }
     },
     {
       id: 'ratingdog', at: '2027-01-04T10:45:00+09:00', cat: 'data', imp: 'medium',
@@ -142,8 +142,8 @@
     },
     {
       id: 'us-reopen-2027', at: '2027-01-04T23:30:00+09:00', cat: 'market', imp: 'medium',
-      ko: { title: '미국 증시 2027년 첫 거래일', desc: '12월 31일 종가(다우 49,520.78·S&amp;P 500 7,265.61·나스닥 24,493.17)에서 출발합니다. 1월 1일 신정 휴장 뒤 재개장입니다.' },
-      en: { title: 'US markets reopen for 2027', desc: 'Starts from the Dec 31 closes (Dow 49,520.78, S&amp;P 500 7,265.61, Nasdaq 24,493.17) after the Jan 1 holiday.' }
+      ko: { title: '미국 증시 2027년 첫 거래일', desc: '12월 31일 종가(다우 49,520.78·S&amp;P 500 7,265.61·나스닥 24,493.17)에서 출발합니다. CME 선물은 8:00 KST에 먼저 열리고, 1월 1일 휴장 사이 이란 공습설 보도로 비트코인이 3.5% 빠지고 유가가 이어서 올랐다는 점이 첫 반응에 반영됩니다.' },
+      en: { title: 'US markets reopen for 2027', desc: 'Starts from the Dec 31 closes (Dow 49,520.78, S&amp;P 500 7,265.61, Nasdaq 24,493.17) after the Jan 1 holiday. CME futures reopen earlier at 08:00 KST, with Iran strike reports over the holiday having pushed bitcoin down 3.5% while oil kept rising.' }
     },
     {
       id: 'jolts', at: '2027-01-06T00:00:00+09:00', cat: 'data', imp: 'low',
@@ -187,8 +187,8 @@
     },
     {
       id: 'fomc', at: '2027-01-28T04:00:00+09:00', cat: 'fomc', imp: 'high',
-      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 약 87%로 봅니다(CME 페드워치, 12월 31일; CNBC는 85% 이상).' },
-      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price about an 87% chance of a 25bp move (CME FedWatch via ETF.net, Dec 31; CNBC says more than 85%).' }
+      ko: { title: 'FOMC 기준금리 결정 — 현지 1월 27일 14:00 ET', desc: '한국시간 1월 28일 04:00 발표, 04:30 기자회견. 현재 기준금리 4.00~4.25%(12월 9일 25bp 인상), 점도표는 2027년 두 차례 추가 인상을 시사. 선물시장은 25bp 인상 확률을 87~88%로 봅니다(CME 페드워치 12월 31일 종가, Kalshi·폴리마켓은 89~91%). 3월 회의까지 추가 인상 확률은 71~74%입니다.' },
+      en: { title: 'FOMC rate decision — Jan 27, 2:00 pm ET', desc: 'Statement 04:00 KST Jan 28, press conference 04:30. Current target 4.00–4.25% after the Dec 9 hike; the dot plot points to two more hikes in 2027 and futures price an 87–88% chance of a 25bp move (CME FedWatch, Dec 31 closes; Kalshi and Polymarket 89–91%), with 71–74% for a further hike by March.' }
     },
     {
       id: 'fomc-mar', at: '2027-03-18T04:00:00+09:00', cat: 'fomc', imp: 'medium', tentative: true,

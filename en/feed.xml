@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 08:40:00 +0900</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 08:40:00 +0900</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:40:00 +0900</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 08:40:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,57 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Bitcoin falls to $47,764 as Iran strike reports wipe out $170M in longs in an hour — Korea premium 2.3%, 2026 ETF outflows $7.29B</title>
+      <link>https://mj-kiyo.github.io/en/posts/2027-01-02-market-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2027-01-02-market-brief.html</guid>
+      <description>At 07:35 KST on Jan 2 bitcoin traded at $47,764 (−3.52%) after touching $47,406. Reports that Trump had decided on new strikes on Iran wiped out $170 million of longs in one hour on Jan 1, when equities were closed. Upbit 64,941,000 won (−2.71%), Korea premium about 2.3%, Fear and Greed 19, BTC open interest $33.63B (−4.7%) with funding at −0.0010%. US spot bitcoin ETFs ended 2026 with $7.29 billion of net outflows. Canada auto tariffs rise to 35%; copper 15% tariff and ECMA took effect Jan 1; DEATH BETS Act signed. Korea reopens Jan 4 at 10:00 KST; jobs report Jan 8, CPI Jan 13, FOMC Jan 28.</description>
+      <content:encoded><![CDATA[<p>With US and Korean stock markets shut for New Year's Day, crypto was the only big market open — and it absorbed the whole hit. After the New York Post reported, citing three sources, that President Trump had decided on fresh strikes on Iran, bitcoin fell from about $49,100 to $47,550 in under two hours on Jan 1. CoinGlass counted $170 million of liquidations in a single hour, more than $159 million of it longs.</p>
+<h3>Key points</h3>
+<ul>
+<li>Bitcoin $47,764 (−3.52%) at 07:35 KST Jan 2; 24h range $47,560–$49,599 (CoinGlass $47,406–$49,680). $170M liquidated in one hour (longs $159M+); 24h BTC liquidations $148.25M (90% longs); open interest $33.63B (−4.71%); funding −0.0010%.</li>
+<li>Korea premium about 2.3% (ECB USD/KRW 1,328.35) · Upbit BTC 64,941,000 won, ETH 2,135,000, XRP 1,000, SOL 80,600, DOGE 60.2, USDT 1,356 · Fear and Greed 19 · total market value $1.7846T.</li>
+<li>US spot bitcoin ETFs ended 2026 with $7.29B of net outflows, their first annual outflow (Dec 31 −$32.4M; December −$1.543B; cumulative +$49.30B). Ether ETFs: Dec 31 −$19.4M, cumulative +$10.61B.</li>
+<li>DEATH BETS Act (signed Dec 28) bans CFTC-registered prediction markets from war, assassination, US military operations, terrorism and death contracts. Canada auto tariff raised 25% to 35%; copper 15% tariff and ECMA effective Jan 1. Relay Protocol exploit about $10.9M; Ethereum post-quantum testnet orb-devnet-2 live. Korea reopens 10:00 KST Jan 4; jobs report Jan 8, CPI Jan 13, FOMC Jan 28.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2027-01-02-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Daily Briefing</category>
+      <category>Bitcoin $47,764</category>
+      <category>Iran strike reports</category>
+      <category>long liquidations</category>
+      <category>Korea premium 2.3%</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 02 Jan 2027 08:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-02-cover.png" type="image/png" length="1339810"/>
+    </item>
+    <item>
+      <title>Gemini 3.8 Flash API prices double on Jan 1 — Grok 5 beta, New York's RAISE Act goes live, Anthropic admits the Sift sharing, and the week's top 3 rising AI repos</title>
+      <link>https://mj-kiyo.github.io/en/posts/2027-01-02-ai-brief.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2027-01-02-ai-brief.html</guid>
+      <description>Google doubled standard API prices for Gemini 3.8 Flash and 3.6 Flash on Jan 1 ($0.75 to $1.50 input, $3.75 to $7.50 output, cached $0.075 to $0.15). New York's RAISE Act and Illinois' AI law took effect Jan 1: six frontier developers must report critical safety incidents within 72 hours. Anthropic admitted and apologized for sending Claude chat titles and some location data to Sift for 2.5 years; OpenAI confirmed a Codex desktop bug uploaded local Git diffs with analytics off. SpaceXSI's Grok 5 beta (1.8T parameters, $2/$6), Apodex Flash 1.0, River-1-Base and China's 81-article draft AI law round out the briefing. Weekend special: the week's top 3 rising AI open-source repos — Orca, REA and mattpocock/skills.</description>
+      <content:encoded><![CDATA[<p>Google doubled standard API prices for Gemini 3.8 Flash and 3.6 Flash on Jan 1: $0.75 to $1.50 per million input tokens, $3.75 to $7.50 output, and $0.075 to $0.15 for cached input. The same day New York's RAISE Act and Illinois' AI law took effect, requiring Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence to report critical safety incidents within 72 hours.</p>
+<h3>Key points</h3>
+<ul>
+<li>Gemini 3.8 and 3.6 Flash standard API prices doubled Jan 1: input $0.75→$1.50, output $3.75→$7.50, cached $0.075→$0.15, cache storage $0.50→$1.00. Batch 50% discount and Flex unchanged (new batch rate = old standard rate). The New Stack: 10,000 CI fixes a day adds $67,500 a month. DeepSeek V4 Pro $1.32/$3.96, V4.1 Flash $0.30/$1.20 at peak.</li>
+<li>New York's RAISE Act and Illinois' AI law took effect Jan 1: six companies registered, critical incidents reported within 72 hours and imminent danger within 24. Anthropic's Help Center confirmed chat, project and artifact titles and some mobile location data went to Sift from June 2024 to December 2026; Rahul Patil apologized. OpenAI confirmed a Codex desktop bug sent local Git diffs (up to 1 MiB) with analytics off.</li>
+<li>SpaceXSI Grok 5 beta (1.8T-parameter looped transformer, $2/$6 list, 50% off in beta, TeslaBench 85.3% vs Opus 5.6 82.7% as company claims), Apodex Flash 1.0 (200B MoE, $0.15/$0.60), River-1-Base (2.66T open weights, $1/M input). China published an 81-article draft AI Law for comment through Jan 29.</li>
+<li>Weekend special GitHub top 3: Orca (+16,493, MIT, coding-agent orchestrator), REA (+8,543, reverse-engineering MCP), mattpocock/skills (+7,026, engineering skills).</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2027-01-02-ai-brief.html">Read the full briefing →</a></p>]]></content:encoded>
+      <category>AI Briefing</category>
+      <category>AI</category>
+      <category>Gemini 3.8 Flash price doubles</category>
+      <category>Grok 5 beta</category>
+      <category>New York RAISE Act</category>
+      <category>Anthropic Sift admission</category>
+      <category>open-source top 3</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 02 Jan 2027 08:40:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-02-ai-cover.png" type="image/png" length="1183759"/>
+    </item>
     <item>
       <title>Dow falls 442 points and the 10-year ends 2026 at 5.20%, its first year-end above 5% since 2001 — S&amp;P 500 gains 6.14%, bitcoin at $49,517 with Korea premium 2.0%</title>
       <link>https://mj-kiyo.github.io/en/posts/2027-01-01-market-brief.html</link>
@@ -396,57 +447,6 @@
       <dc:language>en</dc:language>
       <pubDate>Sun, 27 Dec 2026 08:10:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-27-cover.png" type="image/png" length="1366636"/>
-    </item>
-    <item>
-      <title>Kimi K3.2 Flash, Ling 3.3 Flash and Hy4.1 flash: the open-weight 'Flash' rush; Musk swaps Grok 4.8 to a 1.8T looped model — plus the weekend GitHub AI trending top 3</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-26-ai-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-26-ai-brief.html</guid>
-      <description>Kimi K3.2 Flash $0.30/$1.20, 1M context, native image and video (OpenRouter Dec 25); Ling-3.3-flash 560B/25B MIT, AA Intelligence Index 41; Hy4.1 flash 220B/12B open weights; Cascade-3 30B-A3B. Grok 4.8 moves to a 1.8T looped model (beta shortly after Christmas) and a 3.6T run has started. Claude Projects cross-project messaging beta; Anthropic 14-day wait cut capabilities use ~98%. Weekend GitHub AI trending top 3: anarlog (+3,757), cinetic (+9,476), reverse-api-engineer (+3,416).</description>
-      <content:encoded><![CDATA[<p>Cheap open-weight "Flash" models arrived over the Christmas break. Moonshot's Kimi K3.2 Flash appeared on OpenRouter on Dec 25 at $0.30 input and $1.20 output; inclusionAI released Ling-3.3-flash (560B total, 25B active, MIT) and Tencent opened Hy4.1 flash (220B total, 12B active). On Dec 24 Musk said Grok 4.8 will use xAI's 1.8T looped model, with a beta shortly after Christmas, and that a 3.6T looped model has started training.</p>
-<h3>Key points</h3>
-<ul>
-<li>Kimi K3.2 Flash: $0.30/$1.20, $0.006 cached, 1M context, native image and video. Moonshot's own API is still contact-sales; OpenRouter listed it Dec 25 (1.60s latency, 114 tok/s); weights promised in the coming weeks.</li>
-<li>Ling-3.3-flash: 560B total, 25B active, MIT, 566.7GB FP8 on Hugging Face; AA Intelligence Index v5.1.1 41 (from 30), hallucination rate 34.7%→20.8%. OpenRouter $0.35/$1.40 (cache $0.035); 195k output tokens per task raise cost per task. Hy4.1 flash (220B/12B, Tencent Hy License) scores 74.9% on OSWorld 2.1. Cascade-3 30B-A3B: 75.7% SWE Verified, BF16 63.2GB.</li>
-<li>Musk (Dec 24): Grok 4.8 uses the 1.8T looped model instead of the 1.7T unlooped; it is in RL and a beta comes "shortly after Christmas". The 3.6T looped (k=2) run trains on ~130T tokens with 220k GB300s in about 20 days. No benchmarks, pricing or date yet.</li>
-<li>Anthropic: Claude Projects can message each other in beta (Pro, Max, Ultra; Allow once / Always allow / Deny); its 14-day wait cut Model 8's capabilities-research use from 12% to 0.3% (~98%). The White House SI Force memo points agencies to existing law rather than a new agency.</li>
-<li>GitHub AI trending picks, top 3 (weekly): anarlog 14,450 (+3,757; replaces Granola at $14/mo; local SQLite, Whisper, MIT), cinetic 12,861 (+9,476; motion-design skill for coding agents; Python + FFmpeg, MIT), reverse-api-engineer 11,414 (+3,416; websites to typed API clients; Ollama option; MIT).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-26-ai-brief.html">Read the full story →</a></p>]]></content:encoded>
-      <category>AI Briefing</category>
-      <category>Kimi K3.2 Flash</category>
-      <category>Ling-3.3-flash</category>
-      <category>Grok 4.8 1.8T looped</category>
-      <category>GitHub AI trending</category>
-      <category>Claude Projects messaging</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Sat, 26 Dec 2026 08:05:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-26-ai-cover.png" type="image/png" length="1169149"/>
-    </item>
-    <item>
-      <title>Bitcoin touches $50,000, then Deribit's Christmas expiry settles at $49,697 — $10,300 below max pain; Coinbase's $80M exploit and the Dec 28 restart</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-26-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-26-market-brief.html</guid>
-      <description>As of 07:35 KST Dec 26. Bitcoin $49,871 (+1.25%) after a $50,633 high, its first move above $50,000 since Dec 10. Deribit's ~$10bn expiry settled at $49,697.15, $302.85 below the $50,000 strike and $10,303 below the $60,000 max pain; all calls at or above $50,000 expired worthless. $272.93M liquidated in 24h, 67.1% shorts; Korea premium 1.1%, Fear &amp; Greed 15. Coinbase $80M exploit follow-up; COIN $101.72. Dec 24 BTC ETF +$281.7M, ETH ETF +$36.4M. Dec 28 restart and record date.</description>
-      <content:encoded><![CDATA[<p>Bitcoin cleared $50,000 on Christmas Day for the first time since Dec 10 and then gave it back, while Deribit's roughly $10 billion quarterly expiry settled at $49,697.15 — wiping out every call at or above $50,000 and finishing $10,303 below the $60,000 max pain. Coinbase confirmed a deposit-bug exploit and has still not disclosed the loss, and US and Korean markets, closed on Dec 25, reopen on Dec 28.</p>
-<h3>Key points</h3>
-<ul>
-<li>Crypto (07:35 KST Dec 26, CoinGecko): bitcoin $49,871 (+1.25%, 24h range $49,011–$50,633), ether $1,591.89 (+1.82%), XRP $0.817726, Solana $61.44, dogecoin $0.050288. Upbit bitcoin 67,325,000 won (+1.75%); Korea premium 1.14% on the ECB Dec 24 cross of 1,334.75 won; Fear &amp; Greed 15; total value $1.8325 trillion, BTC dominance 54.52%.</li>
-<li>Deribit Dec 25 expiry: BTC settled at $49,697.15 (from $47,772.01), ETH at $1,572.20. $302.85 below the $50,000 strike, $10,303 below max pain. About 195,000 BTC ($9.6–10.1bn) plus ~$1.3bn of ETH. At $50,000, 2,563 BTC of calls expired worthless and 4,667 BTC of puts paid $302.85/BTC (~$1.4M). After expiry BTC hit $50,681 before falling back into the $49,000s.</li>
-<li>Liquidations and ETFs: CoinGlass 24h $272.93M (67.1% shorts), largest single order a $32.13M Hyperliquid BTC short at $50,206. Farside Dec 24: US spot BTC ETFs +$281.7M (IBIT +$135.7M, FBTC +$140.8M), ETH ETFs +$36.4M.</li>
-<li>Coinbase follow-up: loss and culprits still undisclosed. CoinDesk: "more than $80 million"; Lookonchain: $85.6M across 40 wallets → 42,454 ETH and 18.68M DAI. COIN closed $101.72 on Dec 24 and first trades on the news Dec 28.</li>
-<li>Calendar: Dec 28 restart and KOSPI record date; Dec 29 ex-dividend; Dec 30 Chicago PMI and FOMC minutes (04:00 KST Dec 31); Dec 31 jobless claims; Jan 1 US holiday and chip-bill deadline; FOMC 04:00 KST Jan 28 (85–86% odds of a hike).</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-26-market-brief.html">Read the full story →</a></p>]]></content:encoded>
-      <category>Markets &amp; Crypto</category>
-      <category>Daily Briefing</category>
-      <category>Deribit options expiry</category>
-      <category>Coinbase</category>
-      <category>Korea premium</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Sat, 26 Dec 2026 07:55:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-26-cover.png" type="image/png" length="1366687"/>
     </item>
 </channel>
 </rss>
