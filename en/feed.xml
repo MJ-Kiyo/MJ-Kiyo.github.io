@@ -11,8 +11,8 @@
     <generator>Hand-edited static HTML</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <lastBuildDate>Sat, 02 Jan 2027 08:40:00 +0900</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 08:40:00 +0900</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:05:00 +0900</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 09:05:00 +0900</pubDate>
     <atom:link href="https://mj-kiyo.github.io/en/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://mj-kiyo.github.io/assets/images/logo-144.png</url>
@@ -21,6 +21,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+    <item>
+      <title>Trump strikes Iran and warns any attack on regional energy will be 'simultaneously obliterated' — Brent $90, bitcoin slides to $47,359</title>
+      <link>https://mj-kiyo.github.io/en/posts/2027-01-02-trump-iran-strikes.html</link>
+      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2027-01-02-trump-iran-strikes.html</guid>
+      <description>President Donald Trump said in a Truth Social statement on the evening of Jan 1 (US Eastern) that the United States struck Iran in a missile, aerial and drone attack, and warned that any attack on regional energy would mean Iran's energy, infrastructure and economy are simultaneously obliterated. Israel's military named the joint operation with US forces Operation True Alliance, and Iranian state media reported explosions in Tehran, Mashhad and other cities and an Iranian response. With markets closed for New Year's Day, bitcoin was the only live signal: $47,359 (−3.98%) globally and 64.382M won on Upbit (−3.54%) at 08:54 KST Jan 2. On Dec 31, Brent settled at $90.33 (+7.1%), the 10-year at 5.20% and the dollar index at 107.46.</description>
+      <content:encoded><![CDATA[<p>President Donald Trump posted on Truth Social at 6:17 p.m. ET on Jan 1 (8:17 a.m. KST Jan 2) that "this evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack," and warned that "if Iran, in any way, shape, or form, attacks regional energy, their energy, and other elements of the Iranian infrastructure and economy, will be simultaneously obliterated."</p>
+<h3>Key points</h3>
+<ul>
+<li>Statement (08:17 KST): US confirms missile, aerial and drone strikes on Iran and warns of "simultaneous obliteration" if regional energy is attacked. Justifications cited include 47 years of attacks, the June 2025 B-2 Operation Midnight Hammer, Hormuz mining and closure, chemical weapons and a renewed nuclear drive, and 75,000 protesters killed; much of this is the speaker's claim without independent verification.</li>
+<li>Cross-check: Israel's military named the joint operation with US forces Operation True Alliance, hitting commanders, missile launch sites and air defenses. The US ambassador to Israel told embassy staff the US and Israel had "launched major combat operations" (CNBC). Iranian state media reported blasts in Tehran, Mashhad, Karaj and Isfahan and said Iran's forces began firing; sirens sounded across Israel and Israel closed its airspace. An AP source said Saudi Arabia's Mohammed bin Salman discouraged Trump from new strikes.</li>
+<li>Markets: Dec 31 New York close had Brent $90.33 (+7.1%), WTI $80.87 (+5.9%), S&amp;P 500 7,265.61 (−0.90%), 10-year 5.20% (+14.4bp) and dollar index 107.46 (52-week high). With Jan 1 a holiday, only crypto traded: at 08:54 KST Jan 2 bitcoin $47,359 (−3.98%), Upbit 64.382M won (−3.54%), ether $1,550.23 (−2.90%), XRP 992 won (−0.90%).</li>
+<li>Background and calendar: the war began Feb 28, 2026, paused with an April ceasefire and reopened after a gap of more than three months. Kpler put Hormuz crude at 9.5 million bpd (70% of pre-war). Korea reopens 10:00 KST Jan 4, New York 23:30 KST Jan 4, US December jobs report Jan 8, FOMC Jan 26–27.</li>
+</ul>
+<p><a href="https://mj-kiyo.github.io/en/posts/2027-01-02-trump-iran-strikes.html">Read the full story →</a></p>]]></content:encoded>
+      <category>Markets &amp; Crypto</category>
+      <category>Flash</category>
+      <category>Trump Iran strikes</category>
+      <category>Strait of Hormuz</category>
+      <category>Brent $90</category>
+      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
+      <dc:language>en</dc:language>
+      <pubDate>Sat, 02 Jan 2027 09:05:00 +0900</pubDate>
+      <enclosure url="https://mj-kiyo.github.io/assets/images/2027-01-02-trump-iran-strikes.png" type="image/png" length="1254604"/>
+    </item>
     <item>
       <title>Bitcoin falls to $47,764 as Iran strike reports wipe out $170M in longs in an hour — Korea premium 2.3%, 2026 ETF outflows $7.29B</title>
       <link>https://mj-kiyo.github.io/en/posts/2027-01-02-market-brief.html</link>
@@ -421,32 +445,6 @@
       <dc:language>en</dc:language>
       <pubDate>Sun, 27 Dec 2026 08:20:00 +0900</pubDate>
       <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-27-ai-cover.png" type="image/png" length="1346195"/>
-    </item>
-    <item>
-      <title>Bitcoin slips back below $50,000 to $49,146 — 69.4% of $105M in liquidations were longs; Israel strike on Hezbollah's chief of staff, Coinbase's $86M loss and the Dec 28 restart</title>
-      <link>https://mj-kiyo.github.io/en/posts/2026-12-27-market-brief.html</link>
-      <guid isPermaLink="true">https://mj-kiyo.github.io/en/posts/2026-12-27-market-brief.html</guid>
-      <description>Bitcoin was $49,146 (−1.37%) at 07:45 KST on Dec 27 after a 24-hour range of $48,698–$50,078. Liquidations over 24 hours were $105.11 million, 69.4% longs — a reversal from yesterday's 67.1% shorts — and the Fear &amp;amp; Greed Index is 15. Over the weekend Israel struck Hezbollah chief of staff Bilal Abu Issa south of Beirut; Coinbase's Christmas exploit is counted at $86 million on-chain and Bybit froze about 604,095 USDC; WSJ reported North Korean hackers breached five Binance employees. US spot bitcoin ETFs are headed for their first annual net outflow, down $7.45 billion through Dec 24. US and Korean markets reopen on Dec 28; FOMC minutes land at 04:00 KST on Dec 31.</description>
-      <content:encoded><![CDATA[<p>Bitcoin pushed to $50,078 in the past 24 hours, fell as low as $48,698, and was back at $49,146 (−1.37%) at 07:45 KST on Dec 27, or 66,428,000 won (−1.23%) on Upbit. Of $105.11 million liquidated over 24 hours, 69.4% were longs — a flip from yesterday's 67.1% shorts. Over the weekend Israel struck Hezbollah chief of staff Bilal Abu Issa south of Beirut, Coinbase's Christmas exploit was counted at $86 million on-chain with about 604,095 USDC frozen at Bybit, and China warned of "resolute countermeasures" if Trump signs the chip export bill. US and Korean markets reopen on Dec 28; the week's main event is the Dec 8–9 FOMC minutes at 04:00 KST on Dec 31.</p>
-<h3>Key points</h3>
-<ul>
-<li>Bitcoin $49,146 (−1.37%), 24h range $48,698–$50,078. Upbit 66,428,000 won (−1.23%), Coinbase $49,159. Total market value $1.7835T (−2.7%), bitcoin dominance 55.26%, Fear &amp; Greed 15. Korea premium 1.24% (ECB Dec 24 cross of 1,334.75).</li>
-<li>$105.11M liquidated in 24h, 69.4% longs ($72.91M), 38,334 traders. BTC $53.69M (72.6% longs), ETH $18.76M (63.1%). Largest single order a Binance BTC long of $1.91M at $48,849. BTC open interest $35.36B (−1.99%), funding 0.0054%. Ether −1.05%, Solana −2.55%, XRP −1.81%, dogecoin −2.98%.</li>
-<li>Weekend: Israel struck Hezbollah chief of staff Bilal Abu Issa in Dohat al-Hoss south of Beirut, the first near Beirut since the June ceasefire. Oil closed at Brent $90.80 and WTI $80.93 from Dec 24. Coinbase exploit counted at $86M across 43 wallets; Bybit froze 604,095 USDC. WSJ: North Korean hackers breached five Binance employees including two executives.</li>
-<li>Regulation and chips: Trump says he will sign the chip bill; China's MOFCOM vows "resolute countermeasures" and weighs rare-earth curbs. Samsung Xi'an and SK hynix Wuxi exist under the bill's carve-out, but their 2026 annual licences expire Dec 31 and the 2027 review is pending. 2026 bitcoin ETFs −$7.45B through Dec 24, the first annual outflow; XRP and Solana ETFs +$1.22B.</li>
-<li>Calendar: Dec 28 US and Korean reopen and KOSPI record date; Dec 29 ex-dividend and Case-Shiller; Dec 30 final Korean session and Chicago PMI; Dec 31 04:00 KST FOMC minutes and jobless claims (185,000 expected); Jan 4 Korea opens at 10:00. December consumer confidence at 92.2 was already released Dec 22.</li>
-</ul>
-<p><a href="https://mj-kiyo.github.io/en/posts/2026-12-27-market-brief.html">Read the full briefing →</a></p>]]></content:encoded>
-      <category>Daily Briefing</category>
-      <category>Bitcoin</category>
-      <category>Hezbollah strike</category>
-      <category>Coinbase exploit</category>
-      <category>Bitcoin ETF</category>
-      <category>FOMC minutes</category>
-      <dc:creator>WallSt &amp; Coin Daily</dc:creator>
-      <dc:language>en</dc:language>
-      <pubDate>Sun, 27 Dec 2026 08:10:00 +0900</pubDate>
-      <enclosure url="https://mj-kiyo.github.io/assets/images/2026-12-27-cover.png" type="image/png" length="1366636"/>
     </item>
 </channel>
 </rss>
